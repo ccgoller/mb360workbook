@@ -4,7 +4,9 @@ numbered: false
 unnumbered: true
 number-sections: false
 about:
-  template: broadside
+  template: trestles
+  image: images/about/camila-loyola-portrait.jpg
+  image-alt: "Portrait of Camila Loyola"
   image-shape: rounded
 ---
 
