@@ -80,6 +80,9 @@ book:
           href: slides/module-07-slides.html
         - text: "Module 8 Slides"
           href: slides/module-08-slides.html
+      - text: "Virtual Labs"
+        href: https://mb360lab.ai.studio
+        target: _blank
       - text: "Resources"
         menu:
         - text: "Supplies and Reagents"
