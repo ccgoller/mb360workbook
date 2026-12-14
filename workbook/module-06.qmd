@@ -2,6 +2,7 @@
 
 :::{.slide-link}
 [View Slide Deck](slides/module-06-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 6 (opens in a new tab)"}
+[Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Labs for Module 6 (opens in a new tab)"}
 :::
 
 ## Background

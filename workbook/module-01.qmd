@@ -2,6 +2,7 @@
 
 :::{.slide-link}
 [View Slide Deck](slides/module-01-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 1 (opens in a new tab)"}
+[Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Labs for Module 1 (opens in a new tab)"}
 :::
 
 ![Micropipette volume display used for introductory pipetting practice. Created with BioRender.com.](images/module-01/micropipette-volume-display.png){#fig-module1-pipette fig-alt="Illustration of a micropipette with the volume display highlighted."}
