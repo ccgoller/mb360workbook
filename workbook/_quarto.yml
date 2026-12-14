@@ -134,6 +134,7 @@ book:
     type: overlay
 
 bibliography: references.bib
+lang: en
 
 execute:
   freeze: auto
