@@ -525,3 +525,59 @@ body.quarto-dark .page-navigation .nav-page-text,
 body.quarto-dark .page-navigation .pagination-link {
   color: #c4c4c4;
 }
+
+/* Visible keyboard focus for links, buttons, and form controls */
+body.quarto-light a:focus-visible,
+body.quarto-light button:focus-visible,
+body.quarto-light input:focus-visible {
+  outline: 3px solid #990000;
+  outline-offset: 2px;
+}
+
+body.quarto-dark a:focus-visible,
+body.quarto-dark button:focus-visible,
+body.quarto-dark input:focus-visible {
+  outline: 3px solid #fac800;
+  outline-offset: 2px;
+}
+
+/* Let wide tables scroll sideways on small screens instead of overflowing */
+main table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* Larger touch targets for quiz options and pagination on phones */
+@media (max-width: 767.98px) {
+  .knowledge-check-question label {
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .knowledge-check-question input {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: 0;
+  }
+
+  .knowledge-check-question .btn-primary {
+    min-height: 44px;
+    width: 100%;
+  }
+
+  .page-navigation .pagination-link {
+    padding: 0.75rem 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
