@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -405,6 +424,10 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Supplies and Reagents</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="./glossary.html">
+ <span class="dropdown-text">Glossary</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="./references.html">
  <span class="dropdown-text">References</span></a>
   </li>  
@@ -586,6 +609,12 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./references.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References</span></a>
   </div>
@@ -686,7 +715,7 @@ Figure&nbsp;8.1: Capstone module banner illustrating streaked bacterial colonies
 </section>
 <section id="background" class="level2">
 <h2 class="anchored" data-anchor-id="background">Background</h2>
-<p>Write a short paragraph describing your strain, the experiment your team will perform, the science behind it, and how the experiment supports your final research goal.</p>
+<p>Write a short paragraph describing your strain (e.g., <em>Delftia acidovorans</em> <span class="citation" data-cites="wen1999delftia">(<a href="references.html#ref-wen1999delftia" role="doc-biblioref">Wen et al. 1999</a>)</span> or your environmental isolate), the experiment your team will perform, the science behind it, and how the experiment supports your final research goal.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -848,7 +877,7 @@ Note
 <section id="discussion" class="level2">
 <h2 class="anchored" data-anchor-id="discussion">Discussion</h2>
 <ol type="1">
-<li>What did you learn from exploring your genome assembly and annotation with BV-BRC and SeqHub?</li>
+<li>What did you learn from exploring your genome assembly and annotation with BV-BRC <span class="citation" data-cites="olson2023bvbrc">(<a href="references.html#ref-olson2023bvbrc" role="doc-biblioref">Olson et al. 2023</a>)</span> and SeqHub <span class="citation" data-cites="seqhub">(<a href="references.html#ref-seqhub" role="doc-biblioref">SeqHub 2024</a>)</span>?</li>
 <li>Were you able to conduct and repeat your proposed experiment at least once? Why or why not?</li>
 <li>What findings did you obtain, and what are their implications?</li>
 <li>What experiment would you do next, and why?</li>
@@ -878,6 +907,17 @@ Note
 </ul>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-olson2023bvbrc" class="csl-entry" role="listitem">
+Olson, Robert D., Rida Assaf, Thomas Brettin, et al. 2023. <span>“Introducing the Bacterial and Viral Bioinformatics Resource Center (<span>BV-BRC</span>): A Resource Combining <span>PATRIC</span>, <span>IRD</span> and <span>ViPR</span>.”</span> <em>Nucleic Acids Research</em> 51 (D1): D678–89. <a href="https://doi.org/10.1093/nar/gkac1003">https://doi.org/10.1093/nar/gkac1003</a>.
+</div>
+<div id="ref-seqhub" class="csl-entry" role="listitem">
+SeqHub. 2024. <em><span>SeqHub</span>: Genome Exploration and Annotation Platform</em>. <a href="https://seqhub.org/">https://seqhub.org/</a>.
+</div>
+<div id="ref-wen1999delftia" class="csl-entry" role="listitem">
+Wen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 1999. <span>“Phylogenetic Relationships Among Members of the <em>Comamonadaceae</em>, and Description of <em>Delftia <span class="nocase">acidovorans</span></em> (<span class="nocase">den Dooren de Jong</span> 1926 and <span class="nocase">Tamaoka et al.</span> 1987) <span class="nocase">gen. nov., comb. nov.</span>”</span> <em>International Journal of Systematic Bacteriology</em> 49 (2): 567–76. <a href="https://doi.org/10.1099/00207713-49-2-567">https://doi.org/10.1099/00207713-49-2-567</a>.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
@@ -977,6 +1017,42 @@ Note
         if (!visible) return;
         const direction = link.closest(".nav-page-previous") ? "Previous" : link.closest(".nav-page-next") ? "Next" : "";
         link.setAttribute("aria-label", direction ? `${direction}: ${visible}` : visible);
+      });
+
+      // Ensure external new-tab links in navbar/footer announce opening in a new tab and protect opener.
+      document.querySelectorAll('#quarto-header .navbar a[target="_blank"]').forEach((link) => {
+        if (!link.getAttribute("rel")) {
+          link.setAttribute("rel", "noopener noreferrer");
+        }
+        const label = link.textContent.trim().replace(/\s+/g, " ");
+        if (label && !link.getAttribute("aria-label")) {
+          link.setAttribute("aria-label", `${label} (opens in a new tab)`);
+        }
+      });
+
+      // Make module Checklist Before Submission interactive and remember student checkmarks locally.
+      document.querySelectorAll('#checklist-before-submission ul.task-list input[type="checkbox"]').forEach((cb, idx) => {
+        cb.removeAttribute("disabled");
+        cb.disabled = false;
+        if (!cb.id) {
+          cb.id = `submission-check-${idx + 1}`;
+        }
+        const label = cb.closest("label");
+        if (label && !label.htmlFor) {
+          label.htmlFor = cb.id;
+        }
+        if (cb.dataset.checklistBound) return;
+        cb.dataset.checklistBound = "true";
+        const storageKey = `mb360-checklist:${window.location.pathname}:${idx}`;
+        try {
+          const saved = window.localStorage.getItem(storageKey);
+          if (saved === "true") cb.checked = true;
+        } catch (err) {}
+        cb.addEventListener("change", () => {
+          try {
+            window.localStorage.setItem(storageKey, String(cb.checked));
+          } catch (err) {}
+        });
       });
     };
 

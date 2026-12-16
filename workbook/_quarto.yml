@@ -87,6 +87,8 @@ book:
         menu:
         - text: "Supplies and Reagents"
           href: appendix-supplies-reagents.qmd
+        - text: "Glossary"
+          href: glossary.qmd
         - text: "References"
           href: references.qmd
         - text: "Figures Index"
@@ -127,6 +129,7 @@ book:
     - module-08.qmd
     - knowledge-check-08.qmd
     - appendix-supplies-reagents.qmd
+    - glossary.qmd
     - references.qmd
     - part: "About the Authors"
       chapters:

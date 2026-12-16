@@ -51,13 +51,16 @@ This repository contains a Quarto book for the MB 360 ELN Workbook.
 10. Appendix A: Supplies and Reagents  
     Source: [workbook/appendix-supplies-reagents.qmd](workbook/appendix-supplies-reagents.qmd)  
     Web: https://ccgoller.github.io/mb360workbook/appendix-supplies-reagents.html
-11. References  
+11. Glossary  
+    Source: [workbook/glossary.qmd](workbook/glossary.qmd)  
+    Web: https://ccgoller.github.io/mb360workbook/glossary.html
+12. References  
     Source: [workbook/references.qmd](workbook/references.qmd)  
     Web: https://ccgoller.github.io/mb360workbook/references.html
-12. About the authors: Carlos C. Goller & Camila Loyola  
+13. About the authors: Carlos C. Goller & Camila Loyola  
     Sources: [workbook/about.qmd](workbook/about.qmd), [workbook/about-camila.qmd](workbook/about-camila.qmd)  
     Web: https://ccgoller.github.io/mb360workbook/about.html, https://ccgoller.github.io/mb360workbook/about-camila.html
-13. Figures index  
+14. Figures index  
     Source: [workbook/figures.qmd](workbook/figures.qmd)  
     Web: https://ccgoller.github.io/mb360workbook/figures.html
 

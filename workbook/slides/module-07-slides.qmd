@@ -16,6 +16,7 @@ format:
     progress: true
     transition: fade
     center: false
+    auto-stretch: false
     margin: 0.1
     width: 1600
     height: 900
@@ -31,9 +32,9 @@ format:
 :::{.overview-summary}
 **Weeks 13–14** · Genome assembly · Annotation review · Comparative analysis · Phenotype connection
 
-- Submit an assembly job to BV-BRC
-- Apply bioinformatics tools to assemble and annotate genomes
-- Connect genomic results back to phenotypic evidence
+- Submit a hybrid genome assembly and annotation job to BV-BRC
+- Compare isolate genomes against *Delftia acidovorans* SPH-1 and public genomes
+- Connect genomic features in SeqHub back to Biolog GEN III and growth phenotypes
 :::
 
 ## Learning Outcomes
@@ -41,7 +42,7 @@ format:
 - **Explain** the purpose of bioinformatics tools and workflows used
 - **Discuss** the significance of genome assembly
 - **Practice** using web-based bioinformatics tools
-- **Explore** genome assemblies and annotations
+- **Explore** genome assemblies and gene annotations
 - **Collect** and **interpret** genomic data in the context of phenotypic analyses
 - **Revise** the draft for the individual and group projects
 
@@ -53,7 +54,7 @@ format:
 Skills
 :::
 
-- Perform sequence-read quality review
+- Perform sequence-read quality control (trimming/filtering)
 - Assemble microbial genomes
 - Annotate and explore genome content
 :::
@@ -64,16 +65,24 @@ Knowledge
 :::
 
 - Steps required to assemble a microbial genome
-- Tools for filtering, assembly, annotation, and metabolic modelling
+- Tools for filtering, assembly, annotation, and metabolic modeling
 - Cloud-based bioinformatics workflow submission
 :::
 :::
 
-## Background
+## Background: Analysis Pipeline
 
-![Sequencing-analysis pipeline for genome assembly and comparative interpretation.](../images/module-06/nanopore-sequencing-analysis-workflow.png){fig-alt="Workflow diagram showing how sequencing data moves into assembly, annotation, and comparative analysis." style="max-height:260px; display:block; margin:0 auto;"}
+:::{.columns}
+:::{.column width="50%"}
+- **BV-BRC Comprehensive Genome Analysis (CGA):** assembles long reads with **Flye**, evaluates assembly quality with **QUAST**, and annotates genes with **RASTtk**
+- **Comparative Genomics:** **Similar Genome Finder** computes **Mash** distances; **Genome Alignment** uses **progressiveMauve**
+- **SeqHub:** interactive gene, hypothetical protein, PPI network, and AI-agent exploration
+:::
 
-Compare your isolate to *Delftia acidovorans* SPH-1 and related public genomes to identify genetic features that explain observed growth and metabolic behaviour.
+:::{.column width="50%"}
+![Sequencing-analysis pipeline for genome assembly and comparative interpretation.](../images/module-06/nanopore-sequencing-analysis-workflow.png){fig-alt="Workflow diagram showing how sequencing data move into assembly, annotation, and comparative analysis."}
+:::
+:::
 
 ## Lab Safety
 
@@ -81,16 +90,51 @@ This is a **bioinformatics lab** — no live organisms or chemicals are used tod
 
 ## Methods: Genome Assembly (BV-BRC)
 
-1. Access the shared BV-BRC workspace
-2. Obtain the concatenated read files for your isolate
-3. Run the **Comprehensive Genome Analysis** workflow  
-   (long-read + paired short-read data)
-4. Create an output folder labelled with the isolate name
-5. Submit the job and monitor the results
-6. Upload the assembled FASTA file to **SeqHub**
+1. Access the shared **BV-BRC** workspace and obtain concatenated read files for your isolate
+2. Open the **Comprehensive Genome Analysis** service
+3. Specify Nanopore reads (**single read**) and paired Illumina reads (**R1 & R2**, **paired reads**); leave assembly parameters on **auto**
+4. Create an output folder labeled with your **isolate's name** and submit the job (~30 min to overnight)
+5. Download the assembled **FASTA** file once complete and upload it to **SeqHub**
 
 ## Methods: Genome Comparisons
 
-- Use **Similar Genome Finder** in BV-BRC
-- Compare your isolate against representative and public genomes
-- Save result tables and pie-chart images
+- **Similar Genome Finder:** compare your isolate against **Reference & Representative Genomes** and all **Public Genomes**; save result tables and pie-chart images
+- **Genome Alignment:** align your isolate's assembled genome against closely related *Delftia* genomes identified above to inspect synteny, rearrangements, and unique regions
+
+## Methods: Annotation Review & SeqHub
+
+:::{.columns}
+:::{.column}
+:::{.column-label}
+BV-BRC CGA Report
+:::
+
+- Open the **annotation report** and record **coding sequences (CDS)** and genome features
+- Identify the most abundant **metabolic pathways**
+- Relate predicted functions to **Biolog GEN III** carbon-source results
+- Check for predicted **plasmids** and **antibiotic-resistance genes**
+:::
+
+:::{.column}
+:::{.column-label}
+SeqHub Exploration
+:::
+
+- Inspect **low-confidence annotations** (possible novel genes) and **hypothetical genes**
+- Explore the **Predicted Protein Interactions (PPI)** network
+- Query the **SeqHub AI Agent** about your isolate's metabolic potential
+- Identify candidate proteins for **protein folding** predictions
+:::
+:::
+
+## Results & Discussion
+
+- Summarize assembly quality metrics (number of contigs, contig sizes, completeness) and compare genome size across class isolates
+- Explain how your isolate compares genetically with *Delftia acidovorans* SPH-1
+- Connect predicted metabolic genes, resistance determinants, or PPI networks directly to your phenotypic behavior data
+
+## Reflection Questions
+
+1. How did BV-BRC assemble your genome, and what metrics indicate how "good" the assembly is?
+2. What biological or technical factors affect assembly quality and relative genome size?
+3. Beyond basic research, what applications use gene prediction, annotation, and PPI networks?

@@ -16,6 +16,7 @@ format:
     progress: true
     transition: fade
     center: false
+    auto-stretch: false
     margin: 0.1
     width: 1600
     height: 900
@@ -85,28 +86,61 @@ Knowledge
 
 ## Methods: Pipetting Practice
 
-![Micropipette volume display for introductory pipetting practice.](../images/module-01/micropipette-volume-display.png){fig-alt="Illustration of a micropipette with the volume display highlighted for reading the setting." style="max-height:260px; display:block; margin:0 auto;"}
-
+:::{.columns}
+:::{.column width="56%"}
 - Add the correct volume to each circle — keep drops within the circle
-- Have each group member try at least two different volumes
-- Practice picking up the entire drop without leaving liquid behind
-- Compare several 5 µL drops and test four 4 µL additions (16 µL total recovery)
+- Have each group member test at least two different volumes
+- Practice recovering the entire drop without leaving liquid behind
+- Compare several **5 µL** drops for visual uniformity
+- Combine **four 4 µL additions** into one spot (**16 µL total**) and test full recovery
+:::
+
+:::{.column width="44%"}
+![Micropipette volume display for introductory pipetting practice.](../images/module-01/micropipette-volume-display.png){fig-alt="Illustration of a micropipette with the volume display highlighted for reading the setting."}
+:::
+:::
 
 ## Methods: Volume Challenge
 
-- Use blue-, yellow-, and red-dyed water on the Pipette Practice Card (dots A–F)
-- **Mix at the first stop:** draw slowly and repeat until colors blend evenly
-- Finish by dispensing to the second stop and removing the tip cleanly
-- Execute transfers (**2–6 µL**) and calculate the final volume on each dot
+:::{.columns}
+:::{.column width="48%"}
+:::{.column-label}
+Mixing With a Micropipette
+:::
+
+- Press only to the **first stop** when adding a second dye to a dot
+- Release slowly to draw the same volume back up
+- Repeat gentle up-and-down pipetting until colors blend evenly
+- Finish by pressing to the **second stop** and removing the tip cleanly
+:::
+
+:::{.column width="52%"}
+:::{.column-label}
+Dye Additions & Transfers (Dots A–F)
+:::
+
+1. Add **13.5 µL** blue (A), **17.5 µL** yellow (C), and **17 µL** red (E)
+2. Transfer **2 µL** A → F, **4.5 µL** C → B, and **3 µL** E → D
+3. Mix **6 µL** E → F, **3.5 µL** A → B, and **5 µL** C → D
+4. Calculate the predicted final volume on each dot A–F
+:::
+:::
 
 ## Methods: Crystal Violet Serial Dilution
 
-![Serial dilution overview showing stepwise dilution from a concentrated starting sample.](../images/module-01/serial-dilution-overview.jpg){fig-alt="Diagram showing a serial dilution sequence from a concentrated source through progressively diluted samples." style="max-height:240px; display:block; margin:0 auto;"}
+:::{.columns}
+:::{.column width="56%"}
+1. Add **50 µL water** across Row A of a 96-well plate; add **50 µL crystal violet** to **A1**
+2. Mix gently at the **first stop** and transfer **50 µL** serially A1 → A12 (**1:2 dilution** per step)
+3. After mixing **A12**, draw **50 µL** and discard into waste
+4. Repeat across Rows B, C, and D with partner swaps; add **100 µL water** to **H12** (negative control)
+5. Compare rows visually and measure absorbance on the plate reader
+:::
 
-- Add **50 µL water** across Row A of a 96-well microplate; add **50 µL crystal violet** to well A1
-- Mix gently at the first stop and transfer **50 µL** serially across A1 → A12 (1:2 dilution per step; discard final 50 µL)
-- Repeat for Rows B, C, and D across partners; add **100 µL water** to **H12** (negative control)
-- Compare rows visually and measure absorbance on the microplate reader
+:::{.column width="44%"}
+![Serial dilution overview showing stepwise dilution from a concentrated starting sample.](../images/module-01/serial-dilution-overview.jpg){fig-alt="Diagram showing a serial dilution sequence from a concentrated source through progressively diluted samples."}
+:::
+:::
 
 ## Results & Discussion
 
@@ -119,4 +153,3 @@ Knowledge
 1. Why is reproducibility important when setting up 96-well plate assays?
 2. What is the dilution factor per step in the 96-well crystal violet serial dilution?
 3. Did your plate-reader readings match your visual shading predictions, and why?
-

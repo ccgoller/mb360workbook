@@ -16,6 +16,7 @@ format:
     progress: true
     transition: fade
     center: false
+    auto-stretch: false
     margin: 0.1
     width: 1600
     height: 900
@@ -31,9 +32,9 @@ format:
 :::{.overview-summary}
 **Weeks 2–3** · Plate streaking · Colony observation · Liquid cultures
 
-- Recover and propagate *Delftia acidovorans* from colonies
+- Recover and propagate *Delftia acidovorans* (including reference strain SPH-1) from colonies
 - Observe colony morphology and start liquid cultures
-- Review safety procedures for live microbial isolates
+- Maintain containment and biosafety practices for environmental isolates that may carry natural antibiotic resistance
 :::
 
 ## Learning Outcomes
@@ -56,7 +57,7 @@ Skills
 
 - Work safely with bacterial growth on agar plates
 - Document protocols and results clearly
-- Interpret colony morphology and growth in TSB medium
+- Interpret colony morphology and growth in liquid Tryptic Soy Broth (TSB) medium
 - Propagate bacteria in liquid culture
 :::
 
@@ -102,30 +103,43 @@ Knowledge
 **Important:** We are working with live microbial isolates today — follow all safety protocols.
 :::
 
-- Obtain a TSA plate containing colonies of your isolate
+- Obtain a Tryptic Soy Agar (TSA) plate containing colonies of your isolate
 - Observe colony appearance **without opening the plate**
-- Record: size, shape, colour, texture, any other visible features
-- Photograph the plate on the black background
+- Record: color, size range, shape, edges, texture or sheen, and other observations
+- Photograph the plate against a black background and compare with your partner
 
 ## Methods: Streak Plating
 
-![Single-colony transfer onto a fresh TSA plate for streaking practice.](../images/PlateStreaking.png){fig-alt="Diagram showing a sterile loop transferring a single colony onto a fresh agar plate for streaking." style="max-height:260px; display:block; margin:0 auto;"}
-
-1. Sterilise the inoculation loop in the flame until glowing red
+:::{.columns}
+:::{.column width="56%"}
+1. Sterilize the inoculation loop in the flame until glowing red
 2. Cool the loop briefly on the unused edge of the agar
 3. Pick a single colony from the original plate
 4. Streak zone 1 (≈ 5 parallel lines) across one-quarter of a fresh TSA plate
-5. Sterilise the loop; rotate the plate 90°; streak zone 2 from the end of zone 1
+5. Sterilize the loop; rotate the plate 90°; streak zone 2 from the end of zone 1
 6. Repeat to create zone 3 and zone 4 for maximum dilution
-7. Invert and incubate at 30 °C for 48 h
+7. Invert, label, and incubate at **30 °C for 48 h**
+:::
+
+:::{.column width="44%"}
+![Single-colony transfer onto a fresh TSA plate for streaking practice.](../images/PlateStreaking.png){fig-alt="Diagram showing a sterile loop transferring a single colony onto a fresh agar plate for streaking."}
+:::
+:::
 
 ## Methods: Plate Labeling
 
-![Correct placement of labels on the bottom of a TSA plate.](../images/PlateLabeling.png){fig-alt="Diagram showing how to label the bottom of an agar plate with isolate name, class section, and date." style="max-height:260px; display:block; margin:0 auto;"}
-
+:::{.columns}
+:::{.column width="56%"}
 - Write on the **bottom** of the plate with a permanent marker
-- Include isolate name, class section, group number, and date
+- Include **isolate name, class section, group number, and date**
 - Keep labels near the edge so they do not obscure the agar surface
+- Photograph the labeled bottom for your ELN record
+:::
+
+:::{.column width="44%"}
+![Correct placement of labels on the bottom of a TSA plate.](../images/PlateLabeling.png){fig-alt="Diagram showing how to label the bottom of an agar plate with isolate name, class section, and date."}
+:::
+:::
 
 ## Methods: Liquid Culture Inoculation
 
@@ -133,7 +147,7 @@ Knowledge
    - **TSB Control**, **your isolate**, and ***Delftia acidovorans* SPH-1**
 2. Pick one well-isolated colony with a sterile loop and swirl in TSB (keep control sterile)
 3. Cap to the **first stop** so tubes jiggle slightly without coming off
-4. Incubate at **30 °C with shaking** for **24 hours**; compare with static growth next session
+4. Incubate at **30 °C with shaking** for **24 hours**; repeat statically next session to compare
 
 ## Results & Discussion
 
@@ -143,6 +157,6 @@ Knowledge
 
 ## Reflection Questions
 
-1. Why do we sterilise the loop between zones during streak plating?
+1. Why do we sterilize the loop between zones during streak plating?
 2. What is the difference between a pure culture and a mixed culture?
 3. How does liquid culture growth differ visually from growth on solid media?

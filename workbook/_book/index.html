@@ -423,6 +423,10 @@ div.csl-indent {
  <span class="dropdown-text">Supplies and Reagents</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="./glossary.html">
+ <span class="dropdown-text">Glossary</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="./references.html">
  <span class="dropdown-text">References</span></a>
   </li>  
@@ -604,6 +608,12 @@ div.csl-indent {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./references.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References</span></a>
   </div>
@@ -733,6 +743,7 @@ div.csl-indent {
 <li>background and procedures</li>
 <li>results, analysis, and discussion prompts</li>
 </ul>
+<p>Each module links directly to its companion slides, interactive knowledge check, and virtual lab. Additional reference sections include <a href="./appendix-supplies-reagents.html">Appendix A: Supplies and Reagents</a>, the <a href="./glossary.html">Glossary</a>, and <a href="./references.html">References</a>.</p>
 </section>
 <section id="module-sequence" class="level2">
 <h2 class="anchored" data-anchor-id="module-sequence">Module Sequence</h2>
@@ -857,6 +868,42 @@ Auchincloss, Lisa Corwin, Sandra L. Laursen, Janet L. Branchaw, et al. 2014. <sp
         if (!visible) return;
         const direction = link.closest(".nav-page-previous") ? "Previous" : link.closest(".nav-page-next") ? "Next" : "";
         link.setAttribute("aria-label", direction ? `${direction}: ${visible}` : visible);
+      });
+
+      // Ensure external new-tab links in navbar/footer announce opening in a new tab and protect opener.
+      document.querySelectorAll('#quarto-header .navbar a[target="_blank"]').forEach((link) => {
+        if (!link.getAttribute("rel")) {
+          link.setAttribute("rel", "noopener noreferrer");
+        }
+        const label = link.textContent.trim().replace(/\s+/g, " ");
+        if (label && !link.getAttribute("aria-label")) {
+          link.setAttribute("aria-label", `${label} (opens in a new tab)`);
+        }
+      });
+
+      // Make module Checklist Before Submission interactive and remember student checkmarks locally.
+      document.querySelectorAll('#checklist-before-submission ul.task-list input[type="checkbox"]').forEach((cb, idx) => {
+        cb.removeAttribute("disabled");
+        cb.disabled = false;
+        if (!cb.id) {
+          cb.id = `submission-check-${idx + 1}`;
+        }
+        const label = cb.closest("label");
+        if (label && !label.htmlFor) {
+          label.htmlFor = cb.id;
+        }
+        if (cb.dataset.checklistBound) return;
+        cb.dataset.checklistBound = "true";
+        const storageKey = `mb360-checklist:${window.location.pathname}:${idx}`;
+        try {
+          const saved = window.localStorage.getItem(storageKey);
+          if (saved === "true") cb.checked = true;
+        } catch (err) {}
+        cb.addEventListener("change", () => {
+          try {
+            window.localStorage.setItem(storageKey, String(cb.checked));
+          } catch (err) {}
+        });
       });
     };
 

@@ -1,0 +1,200 @@
+# Glossary {.unnumbered}
+
+This glossary defines key experimental, microbiological, molecular, and bioinformatic terms and abbreviations used across Modules 1–8. Terms are grouped by theme and linked back to the modules where they are introduced or applied.
+
+## Course and Foundational Lab Terms
+
+Aseptic technique
+: Practices that prevent microbial contamination of cultures, sterile media, surfaces, and personnel, such as sterilizing inoculation loops, keeping plates and tubes closed when not actively transferring liquid, and disinfecting benches with 70% ethanol ([Module 2](module-02.qmd), [Module 3](module-03.qmd)).
+
+Biological replicate vs. technical replicate
+: Biological replicates are independent cultures or colonies grown from separate preparations to capture biological variability, whereas technical replicates are repeated measurements or wells seeded from the same culture tube to assess pipetting or instrument precision ([Module 1](module-01.qmd), [Module 5](module-05.qmd)).
+
+CURE (Course-based Undergraduate Research Experience)
+: A laboratory course model in which students address authentic, open-ended research questions and generate novel data rather than repeating predetermined cookbook exercises ([Preface](index.qmd)).
+
+Diluent
+: The sterile liquid (such as water or broth) added to reduce the concentration of a solute or microbial culture during a dilution ([Module 1](module-01.qmd), [Module 3](module-03.qmd)).
+
+Dilution factor
+: The ratio of transferred sample volume to total final volume at each dilution step (for example, 1 mL sample into 9 mL broth gives a 1:10 dilution factor; 50 µL into 50 µL gives a 1:2 dilution factor) ([Module 1](module-01.qmd)).
+
+Electronic Lab Notebook (ELN)
+: The structured digital record used throughout MB 360 to document experimental plans, protocol deviations, raw data, analyses, figures, and reflections ([Module 1](module-01.qmd)).
+
+Micropipette (First Stop and Second Stop)
+: A precision liquid-handling instrument where pressing to the **first stop** draws or dispenses the calibrated target volume and mixes liquids cleanly, while pressing through to the **second stop** expels any remaining liquid from the tip ([Module 1](module-01.qmd)).
+
+Multichannel pipette
+: A micropipette fitted with 8 (or 12) parallel tip cones that transfers identical volumes simultaneously across rows or columns of a 96-well microplate ([Module 1](module-01.qmd), [Module 3](module-03.qmd), [Module 4](module-04.qmd)).
+
+Negative control
+: A sterile, uninoculated control (such as sterile water in a dye assay or sterile Tryptic Soy Broth in growth and biofilm assays) used to verify absence of contamination and measure background absorbance ([Module 1](module-01.qmd), [Module 2](module-02.qmd), [Module 3](module-03.qmd)).
+
+Personal Protective Equipment (PPE)
+: Protective barriers required in the microbiology laboratory—lab coat, safety goggles, and nitrile gloves—worn to prevent exposure to biological and chemical hazards ([Module 1](module-01.qmd), [Module 2](module-02.qmd)).
+
+Positive control
+: A well-characterized reference condition expected to yield a known positive response—such as *Delftia acidovorans* SPH-1 in growth, biofilm, and co-culture assays—used to confirm that media and assay conditions support expected growth ([Module 2](module-02.qmd), [Module 3](module-03.qmd), [Module 5](module-05.qmd)).
+
+Serial dilution
+: Stepwise dilution of a concentrated stock or culture using a constant dilution factor at each step to span a wide concentration range or obtain isolated colonies ([Module 1](module-01.qmd), [Module 3](module-03.qmd)).
+
+## Media, Culture, and Growth Assays
+
+96-peg lid assay
+: A specialized microplate lid with 96 protruding pegs that dip into inoculated wells so bacteria form surface-attached biofilms directly on the pegs before washing and viability staining ([Module 3](module-03.qmd)).
+
+Breathe-Easy sealing film
+: A gas-permeable, sterile adhesive membrane placed over 96-well microplates to permit O~2~, CO~2~, and water vapor exchange while preventing evaporation and cross-contamination during kinetic plate-reader runs ([Module 3](module-03.qmd), [Module 4](module-04.qmd)).
+
+Colony morphology
+: Visible macroscopic features of bacterial colonies growing on solid agar—including color, size range, shape, margin (edges), elevation, and surface texture or sheen ([Module 2](module-02.qmd)).
+
+Defined, complex, selective, enriched, and differential media
+: Classifications of microbial growth media based on known chemical composition (*defined*) vs. nutrient-rich digests (*complex*), inhibition of unwanted organisms (*selective*), added growth factors such as blood (*enriched*), or visual indicators distinguishing biochemical traits (*differential*) ([Module 2](module-02.qmd)).
+
+*Delftia acidovorans* and strain SPH-1
+: A Gram-negative bacterium in the family *Comamonadaceae* used as the focal organism in MB 360; *D. acidovorans* SPH-1 serves as the well-characterized reference strain alongside student-characterized environmental isolates ([Module 2](module-02.qmd), [Module 5](module-05.qmd), [Module 7](module-07.qmd)).
+
+*Delftia tsuruhatensis*
+: A closely related species in the genus *Delftia* compared with *D. acidovorans* and student isolates in growth and biofilm experiments ([Module 3](module-03.qmd)).
+
+Extracellular polymeric substances (EPS)
+: The hydrated matrix of polysaccharides, proteins, extracellular DNA, and lipids secreted by biofilm-forming microbes to anchor cells to surfaces and shield them from antimicrobials and desiccation ([Module 3](module-03.qmd)).
+
+Growth curve phases (lag, exponential/log, stationary, death)
+: Characteristic stages of batch bacterial population dynamics: adaptation without net division (*lag*), rapid doubling (*exponential/log*), growth arrest as nutrients deplete or wastes accumulate (*stationary*), and loss of viability (*death*) ([Module 2](module-02.qmd), [Module 3](module-03.qmd)).
+
+Optical density (OD600 / OD450)
+: Light attenuation (absorbance/scattering) measured by a spectrophotometer or plate reader; **OD600** (600 nm) tracks turbidity as a proxy for bacterial cell density, whereas **OD450** (450 nm) quantifies water-soluble formazan dye produced in the WST biofilm viability assay ([Module 3](module-03.qmd), [Module 4](module-04.qmd), [Module 5](module-05.qmd)).
+
+Phosphate-buffered saline (PBS)
+: An isotonic, pH-buffered salt solution used in the biofilm assay to gently rinse loosely attached planktonic cells from the 96-peg lid without lysing biofilm cells ([Module 3](module-03.qmd)).
+
+Planktonic vs. sessile (biofilm) cells
+: Free-swimming bacteria suspended in liquid medium (*planktonic*) compared with surface-attached, matrix-embedded multicellular communities (*sessile* biofilms) ([Module 3](module-03.qmd)).
+
+Pure culture
+: A microbial population derived from a single cell or well-isolated colony containing only one strain or species, free of detectable contaminants ([Module 2](module-02.qmd), [Module 4](module-04.qmd)).
+
+Static vs. shaking incubation
+: Liquid cultivation without agitation (*static*, creating oxygen gradients and surface/bottom growth differences) compared with continuous orbital agitation (*shaking*, e.g., 200–250 RPM, maintaining uniform aeration and suspension) ([Module 2](module-02.qmd), [Module 3](module-03.qmd)).
+
+Streak plating
+: An agar-surface dilution method that spreads a single colony across successive quadrants with intermittent loop sterilization to separate cells into isolated colonies ([Module 2](module-02.qmd)).
+
+Tryptic Soy Agar (TSA)
+: A general-purpose, nutrient-rich complex solid medium solidified with agar used for growing and isolating bacterial colonies ([Module 2](module-02.qmd)).
+
+Tryptic Soy Broth (TSB)
+: A general-purpose complex liquid medium formulated with enzymatic digests of casein and soybean meal used for overnight cultures, 96-well growth curves, and co-cultures ([Module 2](module-02.qmd), [Module 3](module-03.qmd), [Module 5](module-05.qmd)).
+
+WST biofilm viability assay
+: A colorimetric assay (Dojindo B603) in which metabolically active biofilm cells reduce a tetrazolium salt (WST) in the presence of an electron mediator to produce an orange formazan product quantified at 450 nm ([Module 3](module-03.qmd)).
+
+## Metabolism and Microbial Interactions
+
+BUG (Biolog Universal Growth) agar
+: A specialized medium (supplemented with 5% sheep blood in Module 4) used to standardize bacterial physiology before inoculating Biolog GEN III MicroPlates ([Module 4](module-04.qmd)).
+
+Cerillo Duet system
+: A microplate co-culture system containing paired adjacent wells separated by a semipermeable membrane that allows small-molecule metabolite exchange while physically separating the two microbial populations ([Module 5](module-05.qmd)).
+
+Co-culture
+: Simultaneous cultivation of two or more microbial strains in a shared chemical environment to evaluate how secreted metabolites or nutrient competition affect growth ([Module 5](module-05.qmd)).
+
+IF-A (Inoculating Fluid A)
+: Biolog's standard suspending solution used to prepare uniform bacterial cell suspensions at a defined transmittance prior to loading a GEN III MicroPlate ([Module 4](module-04.qmd)).
+
+Mutualism, commensalism, competition, and inhibition
+: Ecological interaction outcomes observed in co-culture: both partners benefit (*mutualism*), one benefits without affecting the other (*commensalism*), partners draw down shared limiting nutrients (*competition*), or one strain suppresses another via secreted compounds (*inhibition*) ([Module 5](module-05.qmd)).
+
+Phenotype MicroArray (Biolog GEN III MicroPlate)
+: A 96-well high-throughput assay panel containing 94 biochemical tests (71 carbon-source utilization wells and 23 chemical sensitivity assays) plus negative and positive control wells to profile bacterial metabolism ([Module 4](module-04.qmd)).
+
+Tetrazolium redox dye chemistry
+: Colorimetric indicator chemistry inside Biolog GEN III wells in which cellular respiration transfers electrons to reduce a colorless tetrazolium dye into a purple formazan color ([Module 4](module-04.qmd)).
+
+Turbidimeter and percent transmittance (%T)
+: An optical instrument that measures light passing straight through a culture tube; adjusting swabbed colonies in IF-A to **95%T** standardizes starting cell density for Biolog GEN III assays ([Module 4](module-04.qmd)).
+
+## DNA Extraction, Sequencing, and Bioinformatics
+
+Basecalling
+: The computational step that converts raw electrical ionic-current signals (squiggles) from an Oxford Nanopore flow cell into nucleotide sequence reads (FASTQ format) ([Module 6](module-06.qmd)).
+
+BV-BRC (Bacterial and Viral Bioinformatics Resource Center)
+: A cloud bioinformatics platform combining PATRIC, IRD, and ViPR resources that provides Comprehensive Genome Analysis (CGA), Similar Genome Finder, and Genome Alignment workflows ([Module 6](module-06.qmd), [Module 7](module-07.qmd), [Module 8](module-08.qmd)).
+
+Coding sequence (CDS)
+: A predicted DNA region within an assembled genome bounded by start and stop codons that encodes a protein ([Module 7](module-07.qmd)).
+
+Comprehensive Genome Analysis (CGA)
+: An integrated BV-BRC pipeline that performs read quality control, genome assembly, assembly assessment, automated gene annotation, and subsystem/AMR reporting ([Module 6](module-06.qmd), [Module 7](module-07.qmd)).
+
+Contig and N50
+: A **contig** is a contiguous consensus DNA sequence assembled from overlapping sequencing reads; **N50** is the contig length at which 50% of the total assembled genome bases are contained in contigs of that length or longer, measuring assembly continuity ([Module 7](module-07.qmd)).
+
+CTAB (cetyltrimethylammonium bromide) buffer
+: A cationic detergent lysis buffer used in the NO-MISS DNA extraction workflow to help disrupt cells and remove polysaccharides and proteins, improving long-read sequencing yield ([Module 6](module-06.qmd)).
+
+DNA Integrity Number (DIN)
+: A numeric score (1–10) reflecting genomic DNA fragment intactness and size distribution; values near **9** indicate intact high-molecular-weight DNA suitable for long-read sequencing ([Module 6](module-06.qmd)).
+
+Flye
+: A long-read de novo genome assembler built on repeat graphs that reconstructs bacterial chromosomes and plasmids from Nanopore reads inside BV-BRC ([Module 7](module-07.qmd)).
+
+High-molecular-weight (HMW) genomic DNA (gDNA)
+: Intact, minimally sheared chromosomal (and plasmid) DNA with long fragment lengths needed to generate long Oxford Nanopore sequencing reads that span repetitive genomic regions ([Module 6](module-06.qmd)).
+
+Hybrid genome assembly
+: Reconstructing a complete or near-complete bacterial genome by combining long Oxford Nanopore reads (which span repeats) with accurate paired-end short Illumina reads (R1 and R2) ([Module 6](module-06.qmd), [Module 7](module-07.qmd)).
+
+Hypothetical protein
+: An open reading frame predicted computationally to encode a protein whose biochemical function has not yet been experimentally characterized or confidently matched to known families ([Module 7](module-07.qmd)).
+
+Lysozyme
+: An enzyme that hydrolyzes peptidoglycan glycosidic bonds in bacterial cell walls to aid gentle cell lysis prior to DNA binding ([Module 6](module-06.qmd)).
+
+Mash distance (Similar Genome Finder)
+: A rapid k-mer MinHash similarity metric used by BV-BRC's Similar Genome Finder to identify the closest reference and public genomes to an assembled isolate ([Module 7](module-07.qmd)).
+
+NO-MISS workflow (Nanopore-only Microbial Isolate Sequencing Solution)
+: Oxford Nanopore Technologies' standardized protocol pairing CTAB/Monarch high-molecular-weight DNA extraction with rapid barcoding library preparation (`SQK-RBK114`) for bacterial isolates ([Module 6](module-06.qmd)).
+
+Oxford Nanopore Technologies (ONT) sequencing
+: A single-molecule, real-time long-read sequencing technology in which DNA strands pass through biological nanopores (such as on `FLO-MIN114` flow cells) and changes in ionic current identify bases ([Module 6](module-06.qmd)).
+
+Predicted Protein Interactions (PPI)
+: Computational network predictions in SeqHub highlighting proteins likely to interact physically or functionally, helping generate hypotheses about pathways linked to phenotype ([Module 7](module-07.qmd), [Module 8](module-08.qmd)).
+
+progressiveMauve (Genome Alignment)
+: A multiple genome alignment tool integrated into BV-BRC that detects locally collinear blocks, rearrangements, and gene gain/loss across related bacterial genomes ([Module 7](module-07.qmd)).
+
+Proteinase K
+: A broad-spectrum serine protease added during lysis to digest cellular proteins—including endogenous nucleases—that could otherwise degrade genomic DNA or inhibit sequencing ([Module 6](module-06.qmd)).
+
+QUAST (Quality Assessment Tool for Genome Assemblies)
+: Software run within BV-BRC CGA to report assembly statistics including total length, GC content, contig count, and N50 ([Module 7](module-07.qmd)).
+
+Qubit fluorometer (dsDNA HS assay)
+: A fluorometer that measures double-stranded DNA concentration specifically using a dsDNA-selective fluorescent dye (High Sensitivity assay), avoiding interference from RNA or free nucleotides ([Module 6](module-06.qmd)).
+
+Rapid Barcoding Kit (`SQK-RBK114`)
+: An Oxford Nanopore transposase-based library preparation kit that fragments genomic DNA and attaches sequencing adapters and sample barcodes (~200 ng input in 10 µL) ([Module 6](module-06.qmd)).
+
+RASTtk (Rapid Annotations using Subsystems Technology toolkit)
+: The genome annotation engine inside BV-BRC that calls protein-coding genes, tRNAs, and rRNAs and assigns functional subsystems ([Module 7](module-07.qmd)).
+
+RNase A
+: An endoribonuclease added during DNA extraction to degrade single-stranded RNA so that purified DNA quantification reflects gDNA rather than contaminating RNA ([Module 6](module-06.qmd)).
+
+SeqHub
+: A web-based genome exploration and annotation platform used to upload assembled FASTA genomes, inspect hypothetical and low-confidence genes, query an AI agent, and examine predicted protein interactions and folding candidates ([Module 6](module-06.qmd), [Module 7](module-07.qmd), [Module 8](module-08.qmd)).
+
+Silica spin-column purification
+: Solid-phase extraction method (using Monarch Spin Columns) in which genomic DNA binds selectively to silica in chaotropic binding buffer, washes clean of impurities without vortexing, and elutes in preheated low-salt buffer ([Module 6](module-06.qmd)).
+
+TE buffer (Tris-EDTA)
+: A standard buffered solution containing Tris (maintains pH) and EDTA (chelates divalent cations such as Mg^2+^ needed by DNases) used to resuspend cell pellets and stabilize genomic DNA ([Module 6](module-06.qmd)).

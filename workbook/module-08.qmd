@@ -16,7 +16,7 @@ Figure @fig-module8-capstone-banner provides a visual divider for the capstone w
 
 ## Background
 
-Write a short paragraph describing your strain, the experiment your team will perform, the science behind it, and how the experiment supports your final research goal.
+Write a short paragraph describing your strain (e.g., *Delftia acidovorans* [@wen1999delftia] or your environmental isolate), the experiment your team will perform, the science behind it, and how the experiment supports your final research goal.
 
 ::: {.callout-note}
 Add background here.
@@ -113,7 +113,7 @@ Replace the note with your result analysis.
 
 ## Discussion
 
-1. What did you learn from exploring your genome assembly and annotation with BV-BRC and SeqHub?
+1. What did you learn from exploring your genome assembly and annotation with BV-BRC [@olson2023bvbrc] and SeqHub [@seqhub]?
 2. Were you able to conduct and repeat your proposed experiment at least once? Why or why not?
 3. What findings did you obtain, and what are their implications?
 4. What experiment would you do next, and why?

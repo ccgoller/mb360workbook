@@ -210,3 +210,12 @@ After you've measured your plate with the plate reader, answer the following que
 - Did the numerical (quantitative) data obtained from the plate reader match your visual (qualitative) observations? Why or why not?
 
 You can assess how well you performed your serial dilutions by measuring whether each subsequent well shows a decrease in optical density. Do you have any surprises?
+
+## Checklist Before Submission
+
+- [ ] All sections completed
+- [ ] Images pasted and labeled
+- [ ] Discussion questions answered
+- [ ] Reflection written
+- [ ] Notebook saved and pushed to GitHub
+

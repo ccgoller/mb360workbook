@@ -51,6 +51,7 @@ jobs:
           done
           test -s "workbook/_book/MB-360-Lab-Workbook.pdf"
           test -s "workbook/_book/appendix-supplies-reagents.pdf"
+          test -s "workbook/_book/glossary.html"
 
       - name: Set up Pages
         uses: actions/configure-pages@v5

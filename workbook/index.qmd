@@ -28,6 +28,8 @@ Each module is structured as a working lab-book chapter with the same core parts
 - background and procedures
 - results, analysis, and discussion prompts
 
+Each module links directly to its companion slides, interactive knowledge check, and virtual lab. Additional reference sections include [Appendix A: Supplies and Reagents](appendix-supplies-reagents.qmd), the [Glossary](glossary.qmd), and [References](references.qmd).
+
 ## Module Sequence
 
 1. [Module 1: Getting Started](module-01.qmd) — Lab safety, pipetting, and serial dilutions ([Knowledge Check 1](knowledge-check-01.qmd)[ | [Module 1 Slides](slides/module-01-slides.html){target="_blank" rel="noopener noreferrer" aria-label="Module 1 Slides (opens in a new tab)"}]{.content-visible when-format="html"})

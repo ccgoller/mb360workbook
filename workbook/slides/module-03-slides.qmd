@@ -16,6 +16,7 @@ format:
     progress: true
     transition: fade
     center: false
+    auto-stretch: false
     margin: 0.1
     width: 1600
     height: 900
@@ -31,7 +32,9 @@ format:
 :::{.overview-summary}
 **Weeks 4–5** · Growth assays in 96-well plates · Biofilm formation · Kinetic measurements
 
-- Investigate biofilm formation differences among isolates
+- Compare *Delftia acidovorans* SPH-1, *Delftia tsuruhatensis*, and student isolates
+- Measure 48 h kinetic **OD600** growth curves (lag, exponential, stationary phases)
+- Quantify surface-attached biofilm viability (**OD450**) with the Dojindo B603 WST assay
 :::
 
 ## Learning Outcomes
@@ -71,33 +74,41 @@ Knowledge
 
 ## Lab Safety
 
-- Wear required PPE
-- Clean the bench and pipettors with 70% ethanol
-- Treat all tips as biohazards
-- Dispose of plates and gloves in the correct waste streams
+- Wear required PPE (lab coat, goggles, gloves)
+- Clean the bench and pipettors with 70% ethanol before and after work
+- Treat all tips and cultures as potential biohazards
+- Decontaminate liquid cultures with bleach; dispose of plates and gloves in biohazard bins
 
-## Methods: Liquid Culture Setup
+## Methods: Liquid Culture & Growth Assay Setup
 
-1. Isolated colonies were transferred to liquid medium
-2. Inoculated tubes were grown **overnight at 30 °C** with shaking at 200–250 RPM
+:::{.columns}
+:::{.column width="56%"}
+1. Grow overnight colonies in TSB at **30 °C** with shaking (**200–250 RPM**)
+2. Prepare **1:1000 dilutions** (**25 µL** overnight culture in **25 mL** fresh TSB) for **SPH-1**, **your isolate**, and **TSB negative control**
+3. Mix and pour controls and cultures into separate sterile reservoirs
+4. Pipette **100 µL/well** with a multichannel pipette per the slide plate map; keep lid on between steps
+5. Seal with **Breathe-Easy** film, label plate side, and load into **Agilent BioTek LogPhase 600** (**A1 top right**) at **30 °C** for **48 h**
+:::
 
-## Methods: Growth Assay Setup
-
-![Blank 96-well plate layout for planning growth-curve wells and controls.](../images/module-03/growth-curve-96well-layout.png){fig-alt="Blank 96-well plate diagram for organizing growth-curve and control conditions." style="max-height:240px; display:block; margin:0 auto;"}
-
-- Prepare 1:1000 dilutions of overnight cultures
-- Use positive and negative controls
-- Add 100 µL per well with multichannel pipette
-- Seal with breathable seal; load into plate reader at 30 °C for 48 h
+:::{.column width="44%"}
+![Blank 96-well plate layout for planning growth-curve wells and controls.](../images/module-03/growth-curve-96well-layout.png){fig-alt="Blank 96-well plate diagram for organizing growth-curve and control conditions."}
+:::
+:::
 
 ## Methods: Biofilm Viability Assay
 
-![Biofilm viability workflow using wash plates and detection reagent.](../images/module-03/biofilm-viability-workflow.png){fig-alt="Workflow diagram showing peg-lid washing in saline Plates 2 and 3 and detection reagent in Plate 4." style="max-height:230px; display:block; margin:0 auto;"}
-
-1. Seed 96-well plate (**180 µL/well**: TSB in cols 1 & 12, SPH-1 in cols 2–6, isolate in cols 7–11); cover with 96-peg lid and incubate **48 h at 30 °C**
-2. Wash the 96-peg lid gently in **Plates 2 & 3** containing **200 µL sterile PBS/saline**
+:::{.columns}
+:::{.column width="56%"}
+1. Seed 96-well plate (**180 µL/well**: TSB in cols 1 & 12, SPH-1 in cols 2–6, isolate in cols 7–11); cover with **96-peg lid** and incubate **48 h at 30 °C**
+2. Soak the 96-peg lid **gently** in **Plates 2 & 3** containing **200 µL sterile PBS/saline** (do not shake vigorously)
 3. Mix **990 µL WST** + **110 µL Electron Mediator** + **20.9 mL TSB**; add **200 µL/well** to **Plate 4**
 4. Incubate peg lid on Plate 4 at **37 °C**, remove lid, and measure absorbance at **450 nm**
+:::
+
+:::{.column width="44%"}
+![Biofilm viability workflow using wash plates and detection reagent.](../images/module-03/biofilm-viability-workflow.png){fig-alt="Workflow diagram showing peg-lid washing in saline Plates 2 and 3 and detection reagent in Plate 4."}
+:::
+:::
 
 ## Results & Discussion
 
@@ -108,6 +119,6 @@ Knowledge
 
 ## Reflection Questions
 
-1. Why are positive and negative controls essential for growth-curve experiments?
-2. What could cause a flat growth curve even when viable cells were added?
-3. How does biofilm formation relate to antibiotic resistance or environmental persistence?
+1. Biofilms resist antibiotics and often require physical removal — how do their structure and behavior explain this?
+2. Why are positive and negative controls essential for growth-curve experiments?
+3. What results do you expect from your growth curves, and what could cause a flat curve?

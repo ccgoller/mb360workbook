@@ -56,8 +56,12 @@ $borderRadius: 10px;
   padding: 0.35rem 0.9rem;
 }
 
-.reveal .slides section > :is(h1, h2, h3, h4, p, ul, ol, blockquote, table, pre, .callout, .columns) {
+.reveal .slides section > :is(h1, h3, h4, p, ul, ol, blockquote, table, pre, .callout) {
   max-width: 42em;
+}
+
+.reveal .slides section > :is(h2, .columns) {
+  max-width: 100%;
 }
 
 .slide-skip-link {
@@ -85,8 +89,17 @@ $borderRadius: 10px;
 
 // Title slide: generated from title-slide.html with the module title and logo.
 // Clean white background with a red accent bar and gray supporting text.
-.reveal .slides section#title-slide {
+.reveal .slides section[hidden]:not(.present) {
+  display: none !important;
+}
+
+.reveal .slides section#title-slide.present,
+.reveal.print-pdf .slides section#title-slide,
+.reveal .slides .pdf-page section#title-slide {
   display: flex !important;
+}
+
+.reveal .slides section#title-slide {
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
@@ -234,20 +247,23 @@ $borderRadius: 10px;
 }
 
 // Numbered procedure steps: badge-style markers so each step is easy to follow.
-.reveal .slides section > ol {
+.reveal .slides section > ol,
+.reveal .slides section .columns .column > ol {
   list-style: none;
   counter-reset: step;
   padding-left: 0;
 }
 
-.reveal .slides section > ol > li {
+.reveal .slides section > ol > li,
+.reveal .slides section .columns .column > ol > li {
   counter-increment: step;
   position: relative;
   padding-left: 1.7em;
-  margin-top: 0.38em;
+  margin-top: 0.34em;
 }
 
-.reveal .slides section > ol > li::before {
+.reveal .slides section > ol > li::before,
+.reveal .slides section .columns .column > ol > li::before {
   content: counter(step);
   position: absolute;
   left: 0;
@@ -282,14 +298,21 @@ $borderRadius: 10px;
   color: $mb360-primary-bright;
 }
 
-// Figures: framed on a light card with a muted caption.
+// Figures: framed on a light card with a muted caption, constrained to prevent overflow.
 .reveal .slides section figure,
 .reveal .slides section .quarto-figure {
-  margin: 0.3em auto 0.6em;
+  margin: 0.25em auto 0.45em;
   text-align: center;
 }
 
 .reveal .slides section img:not(.title-logo):not(.slide-logo):not(.closing-logo) {
+  display: block;
+  box-sizing: border-box;
+  max-height: 320px;
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+  object-fit: contain;
   background: $mb360-white;
   border: 1px solid rgba($mb360-border, 0.95);
   border-radius: $borderRadius;
@@ -297,13 +320,17 @@ $borderRadius: 10px;
   box-shadow: 0 2px 10px rgba($mb360-ink, 0.08);
 }
 
+.reveal .slides section .columns .column img:not(.title-logo):not(.slide-logo):not(.closing-logo) {
+  max-height: 440px;
+}
+
 .reveal figcaption,
 .reveal .quarto-figure figcaption,
 .reveal .slides section p.caption {
   color: $mb360-muted;
-  font-size: 0.6em;
+  font-size: 0.58em;
   line-height: 1.3;
-  margin: 0.3em auto 0.5em;
+  margin: 0.35em auto 0.45em;
   text-align: center;
 }
 
@@ -376,6 +403,12 @@ $borderRadius: 10px;
 .reveal .columns .column {
   flex: 1 1 0;
   min-width: 0;
+
+  > h3:first-child,
+  > figure:first-child,
+  > .quarto-figure:first-child {
+    margin-top: 0;
+  }
 }
 
 .reveal .columns .column-label {
@@ -458,14 +491,17 @@ $borderRadius: 10px;
 .reveal .footer {
   color: $mb360-muted;
   font-size: 0.52em;
-  background: $mb360-white;
+  background: transparent;
+  z-index: 2;
 }
 
 .reveal .slide-logo {
-  max-height: 44px;
-  right: 14px;
-  bottom: 12px;
-  opacity: 0.88;
+  max-height: 44px !important;
+  width: auto !important;
+  right: 16px !important;
+  bottom: 10px !important;
+  z-index: 10 !important;
+  opacity: 0.92;
 }
 
 .reveal .slide-number {
@@ -537,7 +573,8 @@ $borderRadius: 10px;
   }
 
   .reveal .slides section.overview-slide .overview-summary > p:first-child,
-  .reveal .slides section > ol > li::before {
+  .reveal .slides section > ol > li::before,
+  .reveal .slides section .columns .column > ol > li::before {
     background: $mb360-primary !important;
     color: $mb360-white !important;
   }

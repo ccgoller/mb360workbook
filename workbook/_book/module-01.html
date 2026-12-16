@@ -424,6 +424,10 @@ div.csl-indent {
  <span class="dropdown-text">Supplies and Reagents</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="./glossary.html">
+ <span class="dropdown-text">Glossary</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="./references.html">
  <span class="dropdown-text">References</span></a>
   </li>  
@@ -605,6 +609,12 @@ div.csl-indent {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./references.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References</span></a>
   </div>
@@ -670,6 +680,7 @@ div.csl-indent {
   <li><a href="#background-1" id="toc-background-1" class="nav-link" data-scroll-target="#background-1">Background</a></li>
   <li><a href="#protocol" id="toc-protocol" class="nav-link" data-scroll-target="#protocol">Protocol</a></li>
   </ul></li>
+  <li><a href="#checklist-before-submission" id="toc-checklist-before-submission" class="nav-link" data-scroll-target="#checklist-before-submission">Checklist Before Submission</a></li>
   </ul>
 </nav>
     </div>
@@ -937,15 +948,25 @@ Figure&nbsp;1.3: Top rows of a 96-well microplate used to plan the serial diluti
 <li>Did the numerical (quantitative) data obtained from the plate reader match your visual (qualitative) observations? Why or why not?</li>
 </ul>
 <p>You can assess how well you performed your serial dilutions by measuring whether each subsequent well shows a decrease in optical density. Do you have any surprises?</p>
+</section>
+</section>
+</section>
+<section id="checklist-before-submission" class="level2">
+<h2 class="anchored" data-anchor-id="checklist-before-submission">Checklist Before Submission</h2>
+<ul class="task-list">
+<li><label><input type="checkbox">All sections completed</label></li>
+<li><label><input type="checkbox">Images pasted and labeled</label></li>
+<li><label><input type="checkbox">Discussion questions answered</label></li>
+<li><label><input type="checkbox">Reflection written</label></li>
+<li><label><input type="checkbox">Notebook saved and pushed to GitHub</label></li>
+</ul>
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
 <div id="ref-wen1999delftia" class="csl-entry" role="listitem">
-Wen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 1999. <span>“Phylogenetic Relationships Among Members of the <em>Comamonadaceae</em>, and Description of <em>Delftia Acidovorans</em> (Den Dooren de Jong 1926 and Tamaoka Et Al. 1987) Gen. Nov., Comb. Nov.”</span> <em>International Journal of Systematic Bacteriology</em> 49 (2): 567–76. <a href="https://doi.org/10.1099/00207713-49-2-567">https://doi.org/10.1099/00207713-49-2-567</a>.
+Wen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 1999. <span>“Phylogenetic Relationships Among Members of the <em>Comamonadaceae</em>, and Description of <em>Delftia <span class="nocase">acidovorans</span></em> (<span class="nocase">den Dooren de Jong</span> 1926 and <span class="nocase">Tamaoka et al.</span> 1987) <span class="nocase">gen. nov., comb. nov.</span>”</span> <em>International Journal of Systematic Bacteriology</em> 49 (2): 567–76. <a href="https://doi.org/10.1099/00207713-49-2-567">https://doi.org/10.1099/00207713-49-2-567</a>.
 </div>
 </div>
-</section>
-</section>
 </section>
 
 </main> <!-- /main -->
@@ -1045,6 +1066,42 @@ Wen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 
         if (!visible) return;
         const direction = link.closest(".nav-page-previous") ? "Previous" : link.closest(".nav-page-next") ? "Next" : "";
         link.setAttribute("aria-label", direction ? `${direction}: ${visible}` : visible);
+      });
+
+      // Ensure external new-tab links in navbar/footer announce opening in a new tab and protect opener.
+      document.querySelectorAll('#quarto-header .navbar a[target="_blank"]').forEach((link) => {
+        if (!link.getAttribute("rel")) {
+          link.setAttribute("rel", "noopener noreferrer");
+        }
+        const label = link.textContent.trim().replace(/\s+/g, " ");
+        if (label && !link.getAttribute("aria-label")) {
+          link.setAttribute("aria-label", `${label} (opens in a new tab)`);
+        }
+      });
+
+      // Make module Checklist Before Submission interactive and remember student checkmarks locally.
+      document.querySelectorAll('#checklist-before-submission ul.task-list input[type="checkbox"]').forEach((cb, idx) => {
+        cb.removeAttribute("disabled");
+        cb.disabled = false;
+        if (!cb.id) {
+          cb.id = `submission-check-${idx + 1}`;
+        }
+        const label = cb.closest("label");
+        if (label && !label.htmlFor) {
+          label.htmlFor = cb.id;
+        }
+        if (cb.dataset.checklistBound) return;
+        cb.dataset.checklistBound = "true";
+        const storageKey = `mb360-checklist:${window.location.pathname}:${idx}`;
+        try {
+          const saved = window.localStorage.getItem(storageKey);
+          if (saved === "true") cb.checked = true;
+        } catch (err) {}
+        cb.addEventListener("change", () => {
+          try {
+            window.localStorage.setItem(storageKey, String(cb.checked));
+          } catch (err) {}
+        });
       });
     };
 

@@ -95,6 +95,42 @@
         const direction = link.closest(".nav-page-previous") ? "Previous" : link.closest(".nav-page-next") ? "Next" : "";
         link.setAttribute("aria-label", direction ? `${direction}: ${visible}` : visible);
       });
+
+      // Ensure external new-tab links in navbar/footer announce opening in a new tab and protect opener.
+      document.querySelectorAll('#quarto-header .navbar a[target="_blank"]').forEach((link) => {
+        if (!link.getAttribute("rel")) {
+          link.setAttribute("rel", "noopener noreferrer");
+        }
+        const label = link.textContent.trim().replace(/\s+/g, " ");
+        if (label && !link.getAttribute("aria-label")) {
+          link.setAttribute("aria-label", `${label} (opens in a new tab)`);
+        }
+      });
+
+      // Make module Checklist Before Submission interactive and remember student checkmarks locally.
+      document.querySelectorAll('#checklist-before-submission ul.task-list input[type="checkbox"]').forEach((cb, idx) => {
+        cb.removeAttribute("disabled");
+        cb.disabled = false;
+        if (!cb.id) {
+          cb.id = `submission-check-${idx + 1}`;
+        }
+        const label = cb.closest("label");
+        if (label && !label.htmlFor) {
+          label.htmlFor = cb.id;
+        }
+        if (cb.dataset.checklistBound) return;
+        cb.dataset.checklistBound = "true";
+        const storageKey = `mb360-checklist:${window.location.pathname}:${idx}`;
+        try {
+          const saved = window.localStorage.getItem(storageKey);
+          if (saved === "true") cb.checked = true;
+        } catch (err) {}
+        cb.addEventListener("change", () => {
+          try {
+            window.localStorage.setItem(storageKey, String(cb.checked));
+          } catch (err) {}
+        });
+      });
     };
 
     enhance();

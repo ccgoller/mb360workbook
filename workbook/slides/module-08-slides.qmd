@@ -16,6 +16,7 @@ format:
     progress: true
     transition: fade
     center: false
+    auto-stretch: false
     margin: 0.1
     width: 1600
     height: 900
@@ -28,12 +29,20 @@ format:
 
 ## Overview {.overview-slide}
 
+:::{.columns}
+:::{.column width="55%"}
 :::{.overview-summary}
 **Week 15 — Capstone Module**
 
 - Design or repeat an experiment focused on your bacterial strain
 - Analyze results in the context of the semester's genomic and phenotypic findings
 - Connect everything back to your overall research goal
+:::
+:::
+
+:::{.column width="41%"}
+![Capstone module banner illustrating streaked bacterial colonies on agar.](../images/template/image6.png){fig-alt="Banner photo of bacterial colonies streaked across an agar plate."}
+:::
 :::
 
 ## Learning Outcomes
@@ -43,7 +52,8 @@ format:
 - **Repeat** experiments to improve consistency and reproducibility
 - **Describe** the purpose, methods, and results of your team's designed experiment
 - **Interpret** genomic data, gene annotations, and protein interaction predictions
-- **Revise** the draft for the individual and group projects
+- **Revise** the draft for your individual and group projects
+- **Analyze** how this experiment contributes to your overall experimental goal
 
 ## Skills & Knowledge
 
@@ -71,20 +81,32 @@ Specify concepts, tools, and analysis techniques reinforced.
 :::
 :::
 
-## Experiment Goals
+## Experiment Goals & Background
 
-State at least two specific goals for your final experiment.
+:::{.columns}
+:::{.column}
+:::{.column-label}
+Experiment Goals
+:::
+
+State at least two specific, testable goals for your final experiment:
 
 1. *(Add goal here)*
 2. *(Add goal here)*
+:::
 
-## Background
+:::{.column}
+:::{.column-label}
+Background
+:::
 
-Write a short description of:
+Summarize for your team's notebook:
 
-- Your strain and the experiment your team will perform
-- The science behind the experiment
-- How the experiment supports your final research goal
+- Your *Delftia* strain and the experiment your team will perform
+- The biological rationale behind the experiment
+- How it supports your final research goal
+:::
+:::
 
 ## Lab Safety
 
@@ -115,31 +137,40 @@ Write a short description of:
 
 Write your methods so **another group could reproduce the experiment**, including:
 
-- Setup and controls
+- Setup, strains, media, and positive/negative controls
 - Measurements and data-collection plan
-- Data-analysis plan
+- Quantitative data-analysis plan
 
 ## Results & Analysis
 
+:::{.columns}
+:::{.column}
 ### Collect
 
 - Raw data files from your designed experiment
 - Plate-reader exports, images, or observation notes
-- Any quality-control checks performed
+- Quality-control checks performed
+:::
 
-### Analyse
+:::{.column}
+### Analyze
 
-- Apply methods consistent with earlier modules (growth curves, biofilm values, etc.)
-- Identify patterns that confirm or contradict earlier findings
-- Note any unexpected results and consider confounding factors
+- Apply consistent methods (growth curves, biofilm values, etc.)
+- Identify patterns confirming or contradicting earlier data
+- Note unexpected outcomes and potential confounds
+:::
 
+:::{.column}
 ### Interpret
 
-- Connect experimental results to genomic and phenotypic evidence gathered this semester
-- Summarise what the designed experiment adds to your overall research narrative
+- Connect results to genomic and phenotypic evidence from this semester
+- Summarize what the designed experiment adds to your research narrative
+:::
+:::
 
 ## Reflection Questions
 
-1. How did your experimental design account for variability or potential confounds?
-2. What would you change if you repeated the experiment with unlimited time and resources?
-3. What is the single most important finding from your semester of research?
+1. What did you learn from exploring your genome assembly and annotation with **BV-BRC** and **SeqHub**?
+2. Were you able to conduct and repeat your proposed experiment at least once? Why or why not?
+3. What findings did you obtain, and what are their broader implications?
+4. What experiment would you perform next, and why?

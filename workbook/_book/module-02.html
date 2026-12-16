@@ -424,6 +424,10 @@ div.csl-indent {
  <span class="dropdown-text">Supplies and Reagents</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="./glossary.html">
+ <span class="dropdown-text">Glossary</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="./references.html">
  <span class="dropdown-text">References</span></a>
   </li>  
@@ -605,6 +609,12 @@ div.csl-indent {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./references.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References</span></a>
   </div>
@@ -727,7 +737,7 @@ div.csl-indent {
 <ul>
 <li>Work safely with bacterial growth on agar plates.</li>
 <li>Document protocols and results clearly.</li>
-<li>Interpret colony morphology and growth in liquid TSB medium.</li>
+<li>Interpret colony morphology and growth in liquid Tryptic Soy Broth (TSB) medium.</li>
 <li>Propagate bacteria in liquid culture.</li>
 </ul>
 </section>
@@ -798,7 +808,7 @@ Caution
 <h3 class="anchored" data-anchor-id="methods-observe-colony-morphology">Methods: Observe Colony Morphology</h3>
 <ol type="1">
 <li>Place the plate on a bench that has been wiped with 70% ethanol.</li>
-<li>Obtain a TSA plate with colonies of your isolate.</li>
+<li>Obtain a Tryptic Soy Agar (TSA) plate with colonies of your isolate.</li>
 <li>Observe colonies without opening the plate and record notes.</li>
 <li>Photograph the plate using a black background if provided.</li>
 <li>Share images with your partner and compare observations.</li>
@@ -974,7 +984,7 @@ Note
 Schleheck, David, Thomas P. Knepper, Klaus Fischer, and Alasdair M. Cook. 2004. <span>“Mineralization of Individual Congeners of Linear Alkylbenzenesulfonate by Defined Pairs of Heterotrophic Bacteria.”</span> <em>Applied and Environmental Microbiology</em> 70 (7): 4053–63. <a href="https://doi.org/10.1128/AEM.70.7.4053-4063.2004">https://doi.org/10.1128/AEM.70.7.4053-4063.2004</a>.
 </div>
 <div id="ref-wen1999delftia" class="csl-entry" role="listitem">
-Wen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 1999. <span>“Phylogenetic Relationships Among Members of the <em>Comamonadaceae</em>, and Description of <em>Delftia Acidovorans</em> (Den Dooren de Jong 1926 and Tamaoka Et Al. 1987) Gen. Nov., Comb. Nov.”</span> <em>International Journal of Systematic Bacteriology</em> 49 (2): 567–76. <a href="https://doi.org/10.1099/00207713-49-2-567">https://doi.org/10.1099/00207713-49-2-567</a>.
+Wen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 1999. <span>“Phylogenetic Relationships Among Members of the <em>Comamonadaceae</em>, and Description of <em>Delftia <span class="nocase">acidovorans</span></em> (<span class="nocase">den Dooren de Jong</span> 1926 and <span class="nocase">Tamaoka et al.</span> 1987) <span class="nocase">gen. nov., comb. nov.</span>”</span> <em>International Journal of Systematic Bacteriology</em> 49 (2): 567–76. <a href="https://doi.org/10.1099/00207713-49-2-567">https://doi.org/10.1099/00207713-49-2-567</a>.
 </div>
 </div>
 </section>
@@ -1076,6 +1086,42 @@ Wen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 
         if (!visible) return;
         const direction = link.closest(".nav-page-previous") ? "Previous" : link.closest(".nav-page-next") ? "Next" : "";
         link.setAttribute("aria-label", direction ? `${direction}: ${visible}` : visible);
+      });
+
+      // Ensure external new-tab links in navbar/footer announce opening in a new tab and protect opener.
+      document.querySelectorAll('#quarto-header .navbar a[target="_blank"]').forEach((link) => {
+        if (!link.getAttribute("rel")) {
+          link.setAttribute("rel", "noopener noreferrer");
+        }
+        const label = link.textContent.trim().replace(/\s+/g, " ");
+        if (label && !link.getAttribute("aria-label")) {
+          link.setAttribute("aria-label", `${label} (opens in a new tab)`);
+        }
+      });
+
+      // Make module Checklist Before Submission interactive and remember student checkmarks locally.
+      document.querySelectorAll('#checklist-before-submission ul.task-list input[type="checkbox"]').forEach((cb, idx) => {
+        cb.removeAttribute("disabled");
+        cb.disabled = false;
+        if (!cb.id) {
+          cb.id = `submission-check-${idx + 1}`;
+        }
+        const label = cb.closest("label");
+        if (label && !label.htmlFor) {
+          label.htmlFor = cb.id;
+        }
+        if (cb.dataset.checklistBound) return;
+        cb.dataset.checklistBound = "true";
+        const storageKey = `mb360-checklist:${window.location.pathname}:${idx}`;
+        try {
+          const saved = window.localStorage.getItem(storageKey);
+          if (saved === "true") cb.checked = true;
+        } catch (err) {}
+        cb.addEventListener("change", () => {
+          try {
+            window.localStorage.setItem(storageKey, String(cb.checked));
+          } catch (err) {}
+        });
       });
     };
 

@@ -8,7 +8,7 @@
 
 ## Background
 
-This module connects phenotype to genotype by sequencing the genome of the isolate. DNA is extracted using the NO-MISS workflow [@ont_nomiss_extraction; @ont_nomiss_library], quantified with a Qubit fluorometer [@thermo_qubit_hs], and analyzed with Oxford Nanopore long-read sequencing [@wang2021nanopore; @wick2017minion] and downstream genome assembly tools in BV-BRC [@olson2023bvbrc].
+This module connects phenotype to genotype by sequencing the genome of the isolate. DNA is extracted using the NO-MISS workflow [@ont_nomiss_extraction; @ont_nomiss_library], quantified with a Qubit fluorometer [@thermo_qubit_hs], and analyzed with Oxford Nanopore long-read sequencing [@wang2021nanopore; @wick2017minion] and downstream genome assembly tools in the Bacterial and Viral Bioinformatics Resource Center (BV-BRC) [@olson2023bvbrc].
 
 Figure @fig-module6-sequencing-overview summarizes the sequencing and downstream analysis pipeline from isolate DNA to annotated genome.
 
@@ -105,15 +105,15 @@ This module will also help you become familiar with the following important cont
 
 : Enzyme digestion reaction mix {#tbl-module6-enzyme-mix}
 
-7. Vortexing your sample before adding the **CTAB buffer allows the enzymes to fully mix with the bacterial cells, as the mixture can become viscous.**
-8. Add 200 µL of CTAB buffer and mix by vortexing. Extractions performed using the CTAB buffer improve sequencing health and output compared to using NEB Lysis Buffer from the Monarch Spin gDNA Extraction Kit.
+7. Vortexing your sample before adding the **CTAB (cetyltrimethylammonium bromide) buffer allows the enzymes to fully mix with the bacterial cells, as the mixture can become viscous.**
+8. Add 200 µL of CTAB buffer and mix by vortexing. Extractions performed using the CTAB buffer improve sequencing health and output compared to using NEB Lysis Buffer from the Monarch Spin gDNA Extraction Kit [@neb_monarch_gdna].
 
     a. **IMPORTANT:** The full 30-minute incubation must be completed to ensure Proteinase K and RNase A activity occurs, regardless of turbidity.
 
 9. Incubate at 56°C for 30 minutes in a thermomixer at 1,000 RPM.
 
     a. **Note:** Depending on the bacterial input, the solution may become fully transparent or may remain hazy.
-    b. **INFO:** The Monarch Spin gDNA Extraction Kit is used for gDNA extraction. The remainder of this method is written following the Genomic DNA Binding and Elution protocol with our recommended alterations.
+    b. **INFO:** The Monarch Spin gDNA Extraction Kit [@neb_monarch_gdna] is used for gDNA extraction. The remainder of this method is written following the Genomic DNA Binding and Elution protocol with our recommended alterations.
 
 10. Preheat the Monarch® gDNA Elution Buffer to 60°C for later use.
 
@@ -189,7 +189,7 @@ Figure @fig-module6-library-prep summarizes the rapid barcoding library-preparat
 
 6. **Submit the job.**
 7. Wait ~30 minutes to overnight, depending on server load.
-8. Create a free [SeqHub](https://seqhub.org/) account.
+8. Create a free [SeqHub](https://seqhub.org/) [@seqhub] account.
 9. Upload the assembled genome FASTA file from [BV-BRC.org](https://www.bv-brc.org/) Comprehensive Genome Analysis Service to annotate and explore in SeqHub.
 
 ## Data/Results

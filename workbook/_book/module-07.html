@@ -424,6 +424,10 @@ div.csl-indent {
  <span class="dropdown-text">Supplies and Reagents</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="./glossary.html">
+ <span class="dropdown-text">Glossary</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="./references.html">
  <span class="dropdown-text">References</span></a>
   </li>  
@@ -605,6 +609,12 @@ div.csl-indent {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./references.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References</span></a>
   </div>
@@ -692,7 +702,7 @@ div.csl-indent {
 <p><a href="slides/module-07-slides.html" class="btn" target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 7 (opens in a new tab)">View Slide Deck</a> <a href="./knowledge-check-07.html" class="btn btn-outline" aria-label="Take Knowledge Check for Module 7">Take Knowledge Check</a> <a href="https://mb360lab.ai.studio" class="btn" target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Lab for Module 7 (opens in a new tab)">Open Virtual Lab</a></p>
 <section id="background" class="level2">
 <h2 class="anchored" data-anchor-id="background">Background</h2>
-<p>Students now use sequence data generated earlier in the course to compare isolates with <em>Delftia acidovorans</em> SPH-1 and other related genomes. The goal is to identify genetic features that explain the observed phenotype. The BV-BRC Comprehensive Genome Analysis service <span class="citation" data-cites="olson2023bvbrc">(<a href="references.html#ref-olson2023bvbrc" role="doc-biblioref">Olson et al. 2023</a>)</span> assembles long reads with Flye <span class="citation" data-cites="kolmogorov2019flye">(<a href="references.html#ref-kolmogorov2019flye" role="doc-biblioref">Kolmogorov et al. 2019</a>)</span>, evaluates assembly quality with QUAST <span class="citation" data-cites="gurevich2013quast">(<a href="references.html#ref-gurevich2013quast" role="doc-biblioref">Gurevich et al. 2013</a>)</span>, and annotates genomes with RASTtk <span class="citation" data-cites="brettin2015rasttk">(<a href="references.html#ref-brettin2015rasttk" role="doc-biblioref">Brettin et al. 2015</a>)</span>. The Similar Genome Finder uses Mash distances <span class="citation" data-cites="ondov2016mash">(<a href="references.html#ref-ondov2016mash" role="doc-biblioref">Ondov et al. 2016</a>)</span>, and the Genome Alignment tool is built on progressiveMauve <span class="citation" data-cites="darling2010progressivemauve">(<a href="references.html#ref-darling2010progressivemauve" role="doc-biblioref">Darling et al. 2010</a>)</span>. Annotated genomes can then be explored interactively in SeqHub <span class="citation" data-cites="seqhub">(<a href="references.html#ref-seqhub" role="doc-biblioref">SeqHub 2024</a>)</span>.</p>
+<p>Students now use sequence data generated earlier in the course to compare isolates with <em>Delftia acidovorans</em> SPH-1 and other related genomes. The goal is to identify genetic features that explain the observed phenotype. The Bacterial and Viral Bioinformatics Resource Center (BV-BRC) Comprehensive Genome Analysis (CGA) service <span class="citation" data-cites="olson2023bvbrc">(<a href="references.html#ref-olson2023bvbrc" role="doc-biblioref">Olson et al. 2023</a>)</span> assembles long reads with Flye <span class="citation" data-cites="kolmogorov2019flye">(<a href="references.html#ref-kolmogorov2019flye" role="doc-biblioref">Kolmogorov et al. 2019</a>)</span>, evaluates assembly quality with QUAST <span class="citation" data-cites="gurevich2013quast">(<a href="references.html#ref-gurevich2013quast" role="doc-biblioref">Gurevich et al. 2013</a>)</span>, and annotates genomes with RASTtk <span class="citation" data-cites="brettin2015rasttk">(<a href="references.html#ref-brettin2015rasttk" role="doc-biblioref">Brettin et al. 2015</a>)</span>. The Similar Genome Finder uses Mash distances <span class="citation" data-cites="ondov2016mash">(<a href="references.html#ref-ondov2016mash" role="doc-biblioref">Ondov et al. 2016</a>)</span>, and the Genome Alignment tool is built on progressiveMauve <span class="citation" data-cites="darling2010progressivemauve">(<a href="references.html#ref-darling2010progressivemauve" role="doc-biblioref">Darling et al. 2010</a>)</span>. Annotated genomes can then be explored interactively in SeqHub <span class="citation" data-cites="seqhub">(<a href="references.html#ref-seqhub" role="doc-biblioref">SeqHub 2024</a>)</span>.</p>
 <p>Figure <a href="#fig-module7-sequencing-overview" class="quarto-xref">Figure&nbsp;<span>7.1</span></a> is reused from the sequencing workflow to anchor where assembly, annotation, and comparative analysis fit into the broader pipeline.</p>
 <div id="fig-module7-sequencing-overview" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Workflow diagram showing how sequencing data feed into genome assembly and annotation.">
 <figure class="quarto-float quarto-float-fig figure">
@@ -920,7 +930,7 @@ Olson, Robert D., Rida Assaf, Thomas Brettin, et al. 2023. <span>“Introducing 
 Ondov, Brian D., Todd J. Treangen, Páll Melsted, et al. 2016. <span>“Mash: Fast Genome and Metagenome Distance Estimation Using <span>MinHash</span>.”</span> <em>Genome Biology</em> 17: 132. <a href="https://doi.org/10.1186/s13059-016-0997-x">https://doi.org/10.1186/s13059-016-0997-x</a>.
 </div>
 <div id="ref-seqhub" class="csl-entry" role="listitem">
-SeqHub. 2024. <em><span>SeqHub</span>: Genome Exploration and Annotation Platform</em>. <a href="https://seqhub.org/" class="uri">Https://seqhub.org/</a>.
+SeqHub. 2024. <em><span>SeqHub</span>: Genome Exploration and Annotation Platform</em>. <a href="https://seqhub.org/">https://seqhub.org/</a>.
 </div>
 </div>
 </section>
@@ -1022,6 +1032,42 @@ SeqHub. 2024. <em><span>SeqHub</span>: Genome Exploration and Annotation Platfor
         if (!visible) return;
         const direction = link.closest(".nav-page-previous") ? "Previous" : link.closest(".nav-page-next") ? "Next" : "";
         link.setAttribute("aria-label", direction ? `${direction}: ${visible}` : visible);
+      });
+
+      // Ensure external new-tab links in navbar/footer announce opening in a new tab and protect opener.
+      document.querySelectorAll('#quarto-header .navbar a[target="_blank"]').forEach((link) => {
+        if (!link.getAttribute("rel")) {
+          link.setAttribute("rel", "noopener noreferrer");
+        }
+        const label = link.textContent.trim().replace(/\s+/g, " ");
+        if (label && !link.getAttribute("aria-label")) {
+          link.setAttribute("aria-label", `${label} (opens in a new tab)`);
+        }
+      });
+
+      // Make module Checklist Before Submission interactive and remember student checkmarks locally.
+      document.querySelectorAll('#checklist-before-submission ul.task-list input[type="checkbox"]').forEach((cb, idx) => {
+        cb.removeAttribute("disabled");
+        cb.disabled = false;
+        if (!cb.id) {
+          cb.id = `submission-check-${idx + 1}`;
+        }
+        const label = cb.closest("label");
+        if (label && !label.htmlFor) {
+          label.htmlFor = cb.id;
+        }
+        if (cb.dataset.checklistBound) return;
+        cb.dataset.checklistBound = "true";
+        const storageKey = `mb360-checklist:${window.location.pathname}:${idx}`;
+        try {
+          const saved = window.localStorage.getItem(storageKey);
+          if (saved === "true") cb.checked = true;
+        } catch (err) {}
+        cb.addEventListener("change", () => {
+          try {
+            window.localStorage.setItem(storageKey, String(cb.checked));
+          } catch (err) {}
+        });
       });
     };
 

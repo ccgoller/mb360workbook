@@ -16,6 +16,7 @@ format:
     progress: true
     transition: fade
     center: false
+    auto-stretch: false
     margin: 0.1
     width: 1600
     height: 900
@@ -33,7 +34,7 @@ format:
 
 - Evaluate microbial interactions through co-culture of different isolates
 - Observe growth while maintaining fluidic contact across a membrane
-- Analyze inhibition or facilitation patterns
+- Analyze inhibition, competition, or facilitation patterns
 :::
 
 ## Learning Outcomes
@@ -41,10 +42,10 @@ format:
 - **List** safety considerations for propagating microbes
 - **Explain** the purpose of Duet wells and co-culture assays
 - **Discuss** the significance of microbial fluid interactions
-- **Practice** diluting cultures to a target value
-- **Seed** wells consistently without contamination
+- **Practice** diluting cultures to a target value and seeding wells consistently
 - **Collect** and **interpret** co-culture growth data
 - **Revise** the draft for the individual and group projects
+- **Analyze** how this experiment contributes to your overall experimental goal
 
 ## Skills & Knowledge
 
@@ -56,7 +57,7 @@ Skills
 
 - Follow lab safety and PPE protocols
 - Use Cerillo vertical membrane co-culture systems correctly
-- Analyze co-culture growth data
+- Analyze growth data for co-cultures
 :::
 
 :::{.column}
@@ -72,38 +73,44 @@ Knowledge
 
 ## Background: Cerillo Duet System
 
-Adjacent chambers separated by a **membrane** allow exchange of metabolites without direct mixing of cells.
+Adjacent chambers separated by a **semipermeable membrane** allow exchange of metabolites without direct mixing of cells.
 
 Questions this module addresses:
 
 - Does *Delftia acidovorans* SPH-1 support, suppress, or reshape your isolate's growth?
-- What metabolites or resources might explain the observed pattern?
+- What diffusing metabolites or shared resources might explain the observed growth curve?
 
 ## Lab Safety
 
-- Wear required PPE; clean benches and pipettors with 70% ethanol
-- Treat all tips as biohazards
-- Decontaminate liquids, glass, and work surfaces after lab
+- Wear required PPE; clean benches and pipettors with 70% ethanol before and after lab
+- Treat all tips as potential biohazards
+- Decontaminate bacterial liquids in bleach; discard plates, gloves, and glass appropriately
 
 ## Methods: Day of the Lab
 
-![Cerillo Duet co-culture layout with isolate-only, control, and co-culture conditions.](../images/module-05/cerillo-duet-coculture-layout.png){fig-alt="Diagram of a Cerillo Duet co-culture plate with paired chambers for isolate-only controls, SPH-1 comparison controls, and co-culture conditions." style="max-height:210px; display:block; margin:0 auto;"}
-
+:::{.columns}
+:::{.column width="62%"}
 1. Dilute overnight culture **1:1000** into fresh TSB (**10 µL** in **10 mL** TSB)
-2. **Isolate-only growth controls:** pipette **800 µL** diluted isolate into one chamber + **800 µL** fresh TSB into the adjacent paired chamber (triplicate)
-3. **Co-culture assays:** pipette **800 µL** diluted isolate into one chamber + **800 µL** 1:1000-diluted *Delftia acidovorans* SPH-1 into the adjacent paired chamber (triplicate)
-4. Seal the co-culture wells with sealing tape; incubate with shaking at **30 °C** for **24–48 h**
+2. **Isolate-only controls:** **800 µL** diluted isolate + **800 µL** fresh TSB in paired chambers (triplicate; plus **SPH-1 + TSB**)
+3. **Co-culture assays:** **800 µL** diluted isolate + **800 µL** 1:1000 *D. acidovorans* SPH-1 in paired chambers (triplicate)
+4. Seal wells with tape; incubate shaking at **30 °C** for **24–48 h**
 5. Record **OD600** every **5 min** across biological replicates
+:::
+
+:::{.column width="36%"}
+![Cerillo Duet co-culture layout with isolate-only, control, and co-culture conditions.](../images/module-05/cerillo-duet-coculture-layout.png){fig-alt="Diagram of a Cerillo Duet co-culture plate with paired chambers for isolate-only controls, SPH-1 comparison controls, and co-culture conditions."}
+:::
+:::
 
 ## Results & Discussion
 
-- Export raw OD600 readings and apply blank correction
+- Export raw **OD600** readings and apply blank correction
 - Plot growth curves for isolate-only, SPH-1-only, and co-culture conditions
-- Identify whether the interaction is neutral, mutualistic, or inhibitory
-- Connect the observed pattern to possible metabolite exchange or competition
+- Identify whether the interaction appears neutral, mutualistic, commensal, competitive, or inhibitory
+- Connect the observed pattern to possible metabolite exchange or nutrient competition
 
 ## Reflection Questions
 
 1. What is the purpose of the membrane in the Cerillo Duet system?
-2. How would you distinguish a mutualistic interaction from a commensal one in these data?
-3. What follow-up experiment would you design to test your hypothesis about the interaction?
+2. What beneficial metabolites or competing resources could explain growth differences in co-culture?
+3. Name one intentional or accidental protocol deviation — how could it impact your results?

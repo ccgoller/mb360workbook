@@ -16,6 +16,7 @@ format:
     progress: true
     transition: fade
     center: false
+    auto-stretch: false
     margin: 0.1
     width: 1600
     height: 900
@@ -32,8 +33,8 @@ format:
 **Weeks 11–12** · DNA isolation · Quantification · Sequencing preparation · Early genome analysis
 
 - Connect phenotype to genotype by sequencing the isolate genome
-- Use the NO-MISS workflow for DNA extraction
-- Analyse with Oxford Nanopore sequencing, BV-BRC, and SeqHub
+- Use the NO-MISS workflow for high-molecular-weight DNA extraction
+- Analyze with Oxford Nanopore sequencing, BV-BRC, and SeqHub
 :::
 
 ## Learning Outcomes
@@ -55,7 +56,7 @@ Skills
 
 - Follow lab safety and PPE procedures
 - Extract and quantify microbial DNA
-- Analyse microbial DNA sequence data
+- Analyze microbial DNA sequence data
 :::
 
 :::{.column}
@@ -65,49 +66,80 @@ Knowledge
 
 - PPE requirements for DNA isolation
 - DNA extraction and quantification methods
-- Oxford Nanopore Technologies sequencing workflows
+- Oxford Nanopore Technologies (ONT) DNA sequencing
 :::
 :::
 
 ## Background: Sequencing Pipeline
 
-![Nanopore sequencing and downstream analysis workflow.](../images/module-06/nanopore-sequencing-analysis-workflow.png){fig-alt="Workflow diagram showing nanopore sequencing followed by basecalling, assembly, and genome exploration." style="max-height:280px; display:block; margin:0 auto;"}
+:::{.columns}
+:::{.column width="50%"}
+- **NO-MISS extraction:** yields intact high-molecular-weight genomic DNA using CTAB + Monarch Spin Columns
+- **Qubit dsDNA HS:** quantifies double-stranded DNA yield prior to barcoding
+- **ONT SQK-RBK114 + BV-BRC + SeqHub:** converts sequence reads into assembled, annotated genomes
+:::
 
-**NO-MISS extraction → Nanopore sequencing → BV-BRC assembly → SeqHub annotation**
+:::{.column width="50%"}
+![Nanopore sequencing and downstream analysis workflow.](../images/module-06/nanopore-sequencing-analysis-workflow.png){fig-alt="Workflow diagram showing nanopore sequencing followed by basecalling, assembly, and genome exploration."}
+:::
+:::
 
 ## Lab Safety
 
 - Wear lab coat, goggles, and gloves
-- Clean benches and pipettors with 70% ethanol
+- Clean benches and pipettors with 70% ethanol before and after work
 - Treat all culture-associated materials as biohazards
-- Decontaminate liquids, plates, and work areas at the end of the session
+- Decontaminate liquids with bleach; discard plates, gloves, and glass correctly
 
-## Methods: DNA Extraction
+## Methods: DNA Extraction (NO-MISS)
 
-1. Pellet 1.0 mL of culture in a DNA LoBind tube (`12,000 × g`, 1 min)
-2. Resuspend in 100 µL TE buffer with **10 µL lysozyme** (37 °C, 10 min)
-3. Add **10 µL Proteinase K** and **3 µL RNase A**; vortex
-4. Add **200 µL CTAB buffer**; incubate at **56 °C for 30 min**
-5. Mix 200 µL lysate with **400 µL Monarch gDNA Binding Buffer** (2:1)
-6. Bind on **Monarch Spin Column**; wash with **500 µL Wash Buffer** (×2, do not vortex)
-7. Elute with **100 µL warm elution buffer** (preheated to **60 °C**); pass eluate through column a second time
+1. Pellet **1.0 mL** overnight TSB culture in a DNA LoBind tube (`12,000 × g`, 1 min)
+2. Resuspend in **100 µL TE buffer** + **10 µL freshly prepared lysozyme** (10 mg/mL; **37 °C, 10 min**, 500 RPM)
+3. Add **10 µL Proteinase K** + **3 µL RNase A** (**113 µL** total); vortex thoroughly
+4. Add **200 µL CTAB buffer**, vortex, and incubate at **56 °C for 30 min** (1,000 RPM)
+5. Mix **200 µL lysate** + **400 µL Monarch gDNA Binding Buffer** (**2:1** ratio) until homogeneous
+6. Bind (`1,000 × g` 3 min, then `> 12,000 × g` 1 min); wash ×2 with **500 µL Wash Buffer** (**do not vortex**)
+7. Elute with **100 µL preheated elution buffer (60 °C)** after 1 min RT; pass eluate through column twice
 
 ## Methods: DNA Quantification (Qubit)
 
-1. Prepare **199 µL** of 1X Qubit **dsDNA HS Assay** mix per sample tube
-2. Add **1 µL** of eluted gDNA sample to the 199 µL working mix
-3. Mix and read on the Qubit fluorometer alongside calibration standards
-4. Record concentration (expected **~15–20 ng/µL**, DIN ~9)
+:::{.columns}
+:::{.column width="56%"}
+1. Prepare **199 µL** of 1X Qubit **dsDNA HS** working mix per tube
+2. Add **1 µL** of eluted gDNA sample to the 199 µL mix
+3. Read on the Qubit fluorometer alongside calibration standards
+4. Record concentration (expected **~15–20 ng/µL**, **DIN ~9**)
 5. Store eluted DNA at **4 °C or -20 °C** until library preparation
+:::
+
+:::{.column width="44%"}
+![Qubit fluorometer workflow for DNA quantification.](../images/module-06/qubit-dna-quantification-workflow.png){fig-alt="Workflow diagram showing preparation of a Qubit assay tube and fluorometer-based DNA quantification."}
+:::
+:::
+
+## Methods: Library Prep & Genome Analysis
+
+:::{.columns}
+:::{.column width="56%"}
+- Follow **NO-MISS** rapid barcoding (**SQK-RBK114**) using **10 µL** DNA containing **≥ 200 ng** total gDNA
+- Concatenate isolate reads in the shared **BV-BRC** workspace
+- Run **Comprehensive Genome Analysis** (Nanopore single reads + paired Illumina **R1/R2** reads; auto parameters)
+- Upload the assembled genome FASTA file to **SeqHub** for annotation exploration
+:::
+
+:::{.column width="44%"}
+![Nanopore rapid barcoding workflow for sequencing library preparation.](../images/module-06/nanopore-rapid-barcoding-workflow.png){fig-alt="Workflow diagram showing the rapid barcoding steps used to prepare DNA for nanopore sequencing."}
+:::
+:::
 
 ## Results & Discussion
 
-- Record Qubit concentration and total DNA yield
-- Verify ≥ **200 ng** DNA in **10 µL** for **SQK-RBK114** rapid barcoding library prep
-- Note any low-yield samples and discuss likely causes (incomplete lysis, column binding, or elution temperature)
+- Record Qubit concentration, total DNA yield, and whether ≥ **200 ng** in **10 µL** was met
+- Evaluate factors affecting yield (lysis completeness, 2:1 binding homogenization, 60 °C elution)
+- Discuss what makes Oxford Nanopore sequencing different from short-read sequencing platforms
 
 ## Reflection Questions
 
 1. Why is high-molecular-weight DNA important for long-read nanopore sequencing?
 2. What role does the CTAB buffer play in the NO-MISS extraction workflow?
-3. How would you troubleshoot a Qubit reading of 0 ng/µL?
+3. Identify one protocol variation or accident — how did or could it impact your DNA yield or assembly?

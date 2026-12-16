@@ -779,6 +779,100 @@ main table {
   .page-navigation .pagination-link {
     padding: 0.75rem 0;
   }
+
+  #checklist-before-submission ul.task-list label {
+    display: flex;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  #checklist-before-submission ul.task-list input[type="checkbox"] {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: 0;
+  }
+}
+
+/* Glossary definition lists */
+main dl {
+  margin: 1rem 0 2rem;
+}
+
+main dt {
+  margin-top: 1.15rem;
+  font-weight: 700;
+  font-size: 1.05rem;
+  line-height: 1.4;
+}
+
+body.quarto-light main dt {
+  color: #990000;
+}
+
+body.quarto-dark main dt {
+  color: #fac800;
+}
+
+main dd {
+  margin: 0.35rem 0 0.75rem 0;
+  padding: 0.35rem 0 0.35rem 1rem;
+  border-left: 3px solid #d4d4d4;
+  line-height: 1.55;
+}
+
+body.quarto-dark main dd {
+  border-left-color: #555555;
+}
+
+/* Interactive module submission checklist */
+#checklist-before-submission ul.task-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+#checklist-before-submission ul.task-list label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 36px;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#checklist-before-submission ul.task-list label:hover {
+  background-color: #f8f4f4;
+}
+
+body.quarto-dark #checklist-before-submission ul.task-list label:hover {
+  background-color: #2f2f2f;
+}
+
+#checklist-before-submission ul.task-list input[type="checkbox"] {
+  flex: 0 0 auto;
+  width: 1.05rem;
+  height: 1.05rem;
+  accent-color: #990000;
+  cursor: pointer;
+}
+
+body.quarto-dark #checklist-before-submission ul.task-list input[type="checkbox"] {
+  accent-color: #fac800;
+}
+
+/* Inline code contrast in light and dark modes */
+body.quarto-light :not(pre) > code {
+  color: #990000;
+  background-color: #f8f4f4;
+  padding: 0.12em 0.35em;
+  border-radius: 4px;
+}
+
+body.quarto-dark :not(pre) > code {
+  color: #fff2b3;
+  background-color: #2b2b2b;
+  padding: 0.12em 0.35em;
+  border-radius: 4px;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -803,6 +897,10 @@ main table {
   .slide-link a.btn.btn-outline,
   .knowledge-check-feedback {
     border: 2px solid ButtonText;
+  }
+
+  main dd {
+    border-left: 3px solid CanvasText;
   }
 
   a:focus-visible,

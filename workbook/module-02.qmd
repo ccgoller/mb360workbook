@@ -33,7 +33,7 @@ Weeks 2 and 3 focus on plate streaking, colony observation, and starting liquid 
 
 - Work safely with bacterial growth on agar plates.
 - Document protocols and results clearly.
-- Interpret colony morphology and growth in liquid TSB medium.
+- Interpret colony morphology and growth in liquid Tryptic Soy Broth (TSB) medium.
 - Propagate bacteria in liquid culture.
 
 ### Knowledge
@@ -82,7 +82,7 @@ Note that we will be working with live microbial isolates today. Please follow a
 ### Methods: Observe Colony Morphology
 
 1. Place the plate on a bench that has been wiped with 70% ethanol.
-2. Obtain a TSA plate with colonies of your isolate.
+2. Obtain a Tryptic Soy Agar (TSA) plate with colonies of your isolate.
 3. Observe colonies without opening the plate and record notes.
 4. Photograph the plate using a black background if provided.
 5. Share images with your partner and compare observations.

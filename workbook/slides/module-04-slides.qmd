@@ -16,6 +16,7 @@ format:
     progress: true
     transition: fade
     center: false
+    auto-stretch: false
     margin: 0.1
     width: 1600
     height: 900
@@ -31,20 +32,20 @@ format:
 :::{.overview-summary}
 **Weeks 6–7** · Biolog GEN III phenotypic characterization · Growth measurements · Metabolic interpretation
 
-- Evaluate bacterial growth across many chemical and environmental conditions
-- Perform metabolic profiling with GEN III MicroPlates
-- Connect phenotypic data to the overall research question
+- Evaluate bacterial growth across 94 chemical and environmental conditions simultaneously
+- Adjust cell suspensions in IF-A inoculating fluid to 95% transmittance
+- Connect high-throughput metabolic phenotypes to the overall research question
 :::
 
 ## Learning Outcomes
 
 - **List** safety considerations for propagating microbes
 - **Explain** the purpose of GEN III Biolog plates and metabolic tests
-- **Describe** the features of biofilms
-- **Discuss** the significance of growth curves
-- **Practice** multichannel pipetting; use a turbidimeter to adjust inoculum density
+- **Describe** the features of biofilms and **discuss** growth curves
+- **Practice** multichannel pipetting and using a turbidimeter to adjust inoculum density
 - **Collect** and **interpret** growth data from Biolog GEN III plates
 - **Create** a draft for the individual and group projects
+- **Analyze** how this experiment contributes to your overall experimental goal
 
 ## Skills & Knowledge
 
@@ -73,10 +74,17 @@ Knowledge
 
 ## Background: Biolog GEN III
 
-![Biolog GEN III plate layout with carbon-source and control wells.](../images/module-04/biolog-geniii-layout.png){fig-alt="Biolog GEN III plate layout showing the distribution of test conditions across the wells." style="max-height:260px; display:block; margin:0 auto;"}
+:::{.columns}
+:::{.column width="50%"}
+- **BUG Agar** (Biolog Universal Growth agar with 5% sheep blood) standardizes isolate growth overnight at **33 °C**
+- **GEN III MicroPlates** test growth and biochemical respiration across **94 conditions** simultaneously
+- Tetrazolium metabolic dye turns purple when cells actively respire a carbon source or tolerate a chemical stressor
+:::
 
-Biolog Blood Universal Growth (BUG) agar + GEN III MicroPlates  
-→ test bacterial growth across **94 conditions** at once using metabolic dye chemistry
+:::{.column width="50%"}
+![Biolog GEN III plate layout with carbon-source and control wells.](../images/module-04/biolog-geniii-layout.png){fig-alt="Biolog GEN III plate layout showing the distribution of test conditions across the wells."}
+:::
+:::
 
 ## Lab Safety
 
@@ -89,45 +97,59 @@ Biolog Blood Universal Growth (BUG) agar + GEN III MicroPlates
 
 **During Lab**
 
-- Treat all tips as biohazards
+- Treat all tips as potential biohazards
+- Handle glass IF-A tubes carefully
 - Remove PPE when leaving the lab
 :::
 
 :::{.column}
 **After Lab**
 
-- Clean work areas and personal items with ethanol
-- Dispose of liquids, plates, gloves, and glass using the assigned workflow
+- Clean work areas and personal items with 70% ethanol
+- Dispose of liquids in bleach beaker; discard plates, gloves, and glass properly
 - Return reusable materials and wash hands
 :::
 :::
 
-## Methods: Activity 1, Turbidimeter
+## Methods: Turbidimeter Standardization
 
-- Blank the turbidimeter with uninoculated IF-A fluid
-- Swab bacteria from the BUG agar plate into IF-A inoculating fluid
-- Mix gently and measure turbidity
-- Adjust the inoculum to **95% transmittance**
+1. Wipe an uninoculated glass **IF-A** tube clean of fingerprints and blank each tube individually to **100%T** on the Biolog turbidimeter
+2. Swab bacteria gently from the **BUG agar** plate into the IF-A tube without gouging the agar
+3. Swirl the swab for **15 seconds**, cap the glass tube, and invert gently **3 times** (avoid bubbles)
+4. Add bacteria with a clean swab as needed until transmittance reaches **95%T**
 
-## Methods: Activity 2, Biolog Plate Preparation
+## Methods: Biolog Plate Preparation
 
-![Loading a Biolog GEN III plate with a multichannel pipette.](../images/module-04/biolog-geniii-loading-pattern.png){fig-alt="Illustration showing a multichannel pipette transferring inoculum into a Biolog plate." style="max-height:260px; display:block; margin:0 auto;"}
+:::{.columns}
+:::{.column width="56%"}
+1. Pour the **95%T** suspension into a multichannel reservoir
+2. Pipette **100 µL** into every well of the GEN III MicroPlate (replace tips if any tip touches a well)
+3. Verify all **96 wells** contain liquid and replace the lid (apply Breathe-Easy film if used)
+4. Incubate **1–2 days at 33 °C**: kinetic **600 nm** readings every **15 min** in the **Agilent BioTek LogPhase 600** plus a duplicate static plate
+:::
 
-- Pour the prepared cell suspension into a multichannel reservoir
-- Add **100 µL** to each well of the GEN III plate with the multichannel pipette
-- Replace tips whenever contamination is possible
-- Confirm that every well contains liquid before incubation
-- Incubate in the plate reader and statically at **33 °C** for 1 to 2 days
+:::{.column width="44%"}
+![Loading a Biolog GEN III plate with a multichannel pipette.](../images/module-04/biolog-geniii-loading-pattern.png){fig-alt="Illustration showing a multichannel pipette transferring inoculum into a Biolog plate."}
+:::
+:::
 
 ## Results & Discussion
 
-- Save and share the raw **600 nm** readings
-- Export the **Blank 600** table as a CSV (`Time` + wells `A1`–`H12`)
-- Plot growth curves and interpret wells with or without growth
-- Identify carbon sources that appear supportive and conditions that inhibited the isolate
+:::{.columns}
+:::{.column width="56%"}
+- Save raw **600 nm** data and export the **Blank 600** table as a `.csv` (`Time` column + `A1`–`H12`, no header metadata rows)
+- Plot and compare growth curves across wells and isolates
+- Identify carbon sources showing color development vs. inhibitory conditions
+- Relate pure-culture inoculation technique and BUG media choice to data quality
+:::
+
+:::{.column width="44%"}
+![Biolog GEN III plate after incubation with visible growth response.](../images/module-04/biolog-geniii-incubation-results.png){fig-alt="Illustration of a Biolog GEN III plate after incubation with visible color development in positive wells."}
+:::
+:::
 
 ## Reflection Questions
 
 1. What does a turbidimeter measure, and why is it important for this assay?
 2. Why are BUG-grown bacteria used instead of TSA-grown bacteria?
-3. How has your multichannel technique changed over the semester?
+3. How do you ensure a pure culture during inoculation, and how has your multichannel technique improved?
