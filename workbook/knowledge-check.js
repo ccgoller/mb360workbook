@@ -63,15 +63,27 @@ questions.forEach((section, index) => {
     const selected = form.querySelector("input:checked");
     if (!selected) return;
     const correct = answers[index];
+    const isCorrect = Number(selected.value) === correct;
     const answer = options[correct - 1].textContent.trim();
-    feedback.textContent = Number(selected.value) === correct
-      ? `Correct! ${answer}`
-      : `Not quite. The correct answer is: ${answer}`;
+    feedback.classList.toggle("is-correct", isCorrect);
+    feedback.classList.toggle("is-incorrect", !isCorrect);
+    feedback.replaceChildren();
+    const icon = document.createElement("span");
+    icon.setAttribute("aria-hidden", "true");
+    icon.className = "knowledge-check-icon";
+    icon.textContent = isCorrect ? "✓ " : "! ";
+    const message = document.createTextNode(
+      isCorrect
+        ? `Correct! ${answer}`
+        : `Not quite. The correct answer is: ${answer}`
+    );
+    feedback.append(icon, message);
     feedback.hidden = false;
   });
 
   form.addEventListener("change", () => {
     feedback.hidden = true;
+    feedback.classList.remove("is-correct", "is-incorrect");
     feedback.textContent = "";
   });
 });

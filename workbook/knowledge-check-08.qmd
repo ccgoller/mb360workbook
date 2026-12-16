@@ -9,7 +9,12 @@ format:
 
 # Module 8 Knowledge Check {.unnumbered}
 
-This knowledge check covers the key learning outcomes from Module 8: Share Your Results. Test your understanding of experimental design, data interpretation, and scientific communication.
+:::{.slide-link .content-visible when-format="html"}
+[Return to Module 8](module-08.qmd){.btn .btn-outline aria-label="Return to Module 8"}
+[View Slide Deck](slides/module-08-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 8 (opens in a new tab)"}
+:::
+
+This knowledge check covers the key learning outcomes from [Module 8: Share Your Results](module-08.qmd). Test your understanding of experimental design, data interpretation, and scientific communication.
 
 ## Question 1: Experimental Design Review
 
@@ -81,4 +86,4 @@ Throughout this course, you have studied microbial metabolism, genomics, and int
 - Interpret genomic data, including gene annotations and protein interaction predictions
 - Analyze how your experiment contributes to your overall research goal
 
-**Next Steps:** If you found any questions challenging, revisit the experimental design and scientific communication sections as you finalize your capstone project.
+**Next Steps:** If you found any questions challenging, revisit the experimental design and scientific communication sections in [Module 8](module-08.qmd) as you finalize your capstone project.

@@ -2,6 +2,22 @@
 
 This Quarto book reorganizes the MB 360 schedule and ELN outline into eight modules that follow the flow of the course from basic lab technique to final project design. The course is structured as a course-based undergraduate research experience (CURE) [@auchincloss2014cure].
 
+**Recommended background:** Prior or current enrollment in MB 352 or MB 354.
+
+## Course Outcomes
+
+Upon completion of this course, students will be able to:
+
+- **CO 1:** Formulate meaningful and testable scientific questions and hypotheses
+- **CO 2:** Design experimental tests to answer scientific questions, including appropriate controls and variable manipulation
+- **CO 3:** Create detailed experimental plans
+- **CO 4:** Design and prepare all materials required to carry out an experimental plan
+- **CO 5:** Carry out experiments according to plan
+- **CO 6:** Collect and critically interpret experimental data
+- **CO 7:** Use data interpretation to refine or formulate new scientific questions or hypotheses
+- **CO 8:** Maintain an appropriate and organized laboratory notebook
+- **CO 9:** Summarize work and communicate findings through written and oral presentations
+
 ## How To Use This Book
 
 Each module is structured as a working lab-book chapter with the same core parts:
@@ -14,14 +30,14 @@ Each module is structured as a working lab-book chapter with the same core parts
 
 ## Module Sequence
 
-1. [Getting Started](module-01.qmd): Lab safety, pipetting, and serial dilutions
-2. [Microbial Propagation](module-02.qmd): Plate streaking and liquid cultures
-3. [Microbial Growth Curves](module-03.qmd): Strain comparisons and biofilms
-4. [Microbial Metabolism](module-04.qmd): Biolog GEN III characterization
-5. [Microbial Interactions](module-05.qmd): Isolate co-culture
-6. [Microbial Genome Sequencing](module-06.qmd): DNA isolation, quantification, and sequencing
-7. [Data Analysis and Experimental Design](module-07.qmd): Assembly, annotation, and interpretation
-8. [Share Your Results](module-08.qmd): Final experiment planning, execution, and reflection
+1. [Module 1: Getting Started](module-01.qmd) — Lab safety, pipetting, and serial dilutions ([Knowledge Check 1](knowledge-check-01.qmd)[ | [Module 1 Slides](slides/module-01-slides.html){target="_blank" rel="noopener noreferrer" aria-label="Module 1 Slides (opens in a new tab)"}]{.content-visible when-format="html"})
+2. [Module 2: Microbial Propagation](module-02.qmd) — Plate streaking and liquid cultures ([Knowledge Check 2](knowledge-check-02.qmd)[ | [Module 2 Slides](slides/module-02-slides.html){target="_blank" rel="noopener noreferrer" aria-label="Module 2 Slides (opens in a new tab)"}]{.content-visible when-format="html"})
+3. [Module 3: Microbial Growth Curves](module-03.qmd) — Strain comparisons and biofilms ([Knowledge Check 3](knowledge-check-03.qmd)[ | [Module 3 Slides](slides/module-03-slides.html){target="_blank" rel="noopener noreferrer" aria-label="Module 3 Slides (opens in a new tab)"}]{.content-visible when-format="html"})
+4. [Module 4: Microbial Metabolism](module-04.qmd) — Biolog GEN III characterization ([Knowledge Check 4](knowledge-check-04.qmd)[ | [Module 4 Slides](slides/module-04-slides.html){target="_blank" rel="noopener noreferrer" aria-label="Module 4 Slides (opens in a new tab)"}]{.content-visible when-format="html"})
+5. [Module 5: Microbial Interactions](module-05.qmd) — Isolate co-culture ([Knowledge Check 5](knowledge-check-05.qmd)[ | [Module 5 Slides](slides/module-05-slides.html){target="_blank" rel="noopener noreferrer" aria-label="Module 5 Slides (opens in a new tab)"}]{.content-visible when-format="html"})
+6. [Module 6: Microbial Genome Sequencing](module-06.qmd) — DNA isolation, quantification, and sequencing ([Knowledge Check 6](knowledge-check-06.qmd)[ | [Module 6 Slides](slides/module-06-slides.html){target="_blank" rel="noopener noreferrer" aria-label="Module 6 Slides (opens in a new tab)"}]{.content-visible when-format="html"})
+7. [Module 7: Data Analysis and Experimental Design](module-07.qmd) — Assembly, annotation, and interpretation ([Knowledge Check 7](knowledge-check-07.qmd)[ | [Module 7 Slides](slides/module-07-slides.html){target="_blank" rel="noopener noreferrer" aria-label="Module 7 Slides (opens in a new tab)"}]{.content-visible when-format="html"})
+8. [Module 8: Share Your Results](module-08.qmd) — Final experiment planning, execution, and reflection ([Knowledge Check 8](knowledge-check-08.qmd)[ | [Module 8 Slides](slides/module-08-slides.html){target="_blank" rel="noopener noreferrer" aria-label="Module 8 Slides (opens in a new tab)"}]{.content-visible when-format="html"})
 
 ## Notes
 

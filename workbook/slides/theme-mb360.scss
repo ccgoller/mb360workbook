@@ -1,8 +1,10 @@
 /*-- scss:defaults --*/
 
-$mb360-primary: #990000;   // workbook navbar + NC State red dark
-$mb360-primary-bright: #cc0000;
-$mb360-primary-deep: #6e0000;
+$mb360-primary: #990000;   // workbook navbar + NC State red dark (8.92:1 on white)
+$mb360-primary-bright: #cc0000; // 5.89:1 on white
+$mb360-primary-deep: #6e0000;   // 11.28:1 on white
+$mb360-gold: #fac800;
+$mb360-gold-light: #fff2b3;
 $mb360-ink: #1a1a1a;
 $mb360-muted: #595959;
 $mb360-surface: #f8f4f4;
@@ -10,10 +12,10 @@ $mb360-white: #ffffff;
 $mb360-border: #d4d4d4;
 
 $backgroundColor: $mb360-white;
-$mainFont: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+$mainFont: "Roboto", "Helvetica Neue", Arial, sans-serif;
 $mainFontSize: 34px;
 $mainColor: $mb360-ink;
-$headingFont: $mainFont;
+$headingFont: "Roboto", "Helvetica Neue", Arial, sans-serif;
 $headingColor: $mb360-primary;
 $headingFontWeight: 700;
 $headingTextTransform: none;
@@ -33,10 +35,16 @@ $borderRadius: 10px;
 
 /*-- scss:rules --*/
 
-.reveal {
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,700&display=swap");
+
+.reveal,
+.reveal .slides,
+.reveal .slides section {
   font-family: $mainFont;
   color: $mb360-ink;
   line-height: 1.35;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
 }
 
 .reveal .slides {
@@ -51,6 +59,29 @@ $borderRadius: 10px;
   max-width: 42em;
 }
 
+.slide-skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 3000;
+  padding: 0.55rem 1.1rem;
+  background: $mb360-primary;
+  color: $mb360-white;
+  font-family: $mainFont;
+  font-size: 1rem;
+  font-weight: 700;
+  border: 2px solid $mb360-white;
+  border-radius: 6px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+
+  &:focus {
+    top: 0.75rem;
+    outline: 3px solid $mb360-ink;
+    outline-offset: 2px;
+  }
+}
+
 // Title slide: generated from title-slide.html with the module title and logo.
 // Clean white background with a red accent bar and gray supporting text.
 .reveal .slides section#title-slide {
@@ -58,12 +89,13 @@ $borderRadius: 10px;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
+  box-sizing: border-box;
   height: 100%;
   padding: 2.5rem 3.5rem;
   color: $mb360-ink;
   text-align: left;
   background: $mb360-white;
-  box-shadow: inset 22px 0 0 0 $mb360-primary;
+  border-left: 22px solid $mb360-primary;
 
   .title-logo {
     display: block;
@@ -154,6 +186,7 @@ $borderRadius: 10px;
 .reveal h2,
 .reveal h3,
 .reveal h4 {
+  font-family: $headingFont;
   color: $mb360-primary;
   line-height: 1.15;
   margin: 0 0 0.45em;
@@ -370,6 +403,56 @@ $borderRadius: 10px;
   color: $mb360-primary-deep;
 }
 
+// High-contrast rules for any dark-background slides
+.reveal .slides section.has-dark-background,
+.reveal .slides section[data-background-color="#990000"],
+.reveal .slides section[data-background-color="#6e0000"],
+.reveal .slides section[data-background-color="#1a1a1a"] {
+  color: $mb360-white;
+
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  li,
+  strong,
+  em,
+  a,
+  figcaption,
+  .column-label {
+    color: $mb360-white;
+  }
+
+  h2,
+  .columns .column-label {
+    border-bottom-color: rgba($mb360-white, 0.75);
+  }
+
+  ul > li::marker {
+    color: $mb360-gold-light;
+  }
+
+  .callout,
+  blockquote {
+    background: rgba(255, 255, 255, 0.12);
+    border-left-color: $mb360-gold;
+    color: $mb360-white;
+  }
+
+  :not(pre) > code {
+    color: $mb360-gold-light;
+    background: rgba(255, 255, 255, 0.14);
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid $mb360-gold;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 6px $mb360-ink;
+  }
+}
+
 .reveal .footer {
   color: $mb360-muted;
   font-size: 0.52em;
@@ -432,6 +515,32 @@ $borderRadius: 10px;
   box-shadow: 0 0 0 6px $mb360-ink;
 }
 
+@media print {
+  .reveal,
+  .reveal .slides,
+  .reveal .slides section {
+    font-family: $mainFont !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .reveal .slides section#title-slide {
+    border-left: 22px solid $mb360-primary !important;
+    background: $mb360-white !important;
+  }
+
+  .reveal .slides section.overview-slide .overview-summary {
+    background: $mb360-surface !important;
+    border-left: 8px solid $mb360-primary !important;
+  }
+
+  .reveal .slides section.overview-slide .overview-summary > p:first-child,
+  .reveal .slides section > ol > li::before {
+    background: $mb360-primary !important;
+    color: $mb360-white !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .reveal *,
   .reveal *::before,
@@ -439,5 +548,12 @@ $borderRadius: 10px;
     transition-duration: 0s !important;
     animation-duration: 0s !important;
     animation-iteration-count: 1 !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .reveal :is(a, button, .controls button):focus-visible {
+    outline: 3px solid Highlight;
+    box-shadow: none;
   }
 }

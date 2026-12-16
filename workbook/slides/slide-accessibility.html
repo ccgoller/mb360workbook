@@ -11,10 +11,22 @@
         slides.id = "slide-content";
         slides.setAttribute("role", "region");
         slides.setAttribute("aria-label", `${deckTitle} slide deck`);
+        if (!slides.hasAttribute("tabindex")) {
+          slides.setAttribute("tabindex", "-1");
+        }
+      }
+
+      if (!document.querySelector(".slide-skip-link")) {
+        const skip = document.createElement("a");
+        skip.className = "slide-skip-link";
+        skip.href = "#slide-content";
+        skip.textContent = "Skip to slide content";
+        document.body.prepend(skip);
       }
 
       const controls = document.querySelector(".reveal .controls");
       if (controls) {
+        controls.setAttribute("role", "navigation");
         controls.setAttribute("aria-label", "Slide navigation controls");
       }
 

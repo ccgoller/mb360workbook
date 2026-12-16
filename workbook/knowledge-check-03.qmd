@@ -9,7 +9,12 @@ format:
 
 # Module 3 Knowledge Check {.unnumbered}
 
-This knowledge check covers the key learning outcomes from Module 3: Microbial Growth Curves. Test your understanding of static versus shaking growth, biofilms, and growth curve interpretation.
+:::{.slide-link .content-visible when-format="html"}
+[Return to Module 3](module-03.qmd){.btn .btn-outline aria-label="Return to Module 3"}
+[View Slide Deck](slides/module-03-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 3 (opens in a new tab)"}
+:::
+
+This knowledge check covers the key learning outcomes from [Module 3: Microbial Growth Curves](module-03.qmd). Test your understanding of static versus shaking growth, biofilms, and growth curve interpretation.
 
 ## Question 1: Static vs. Shaking Growth
 
@@ -80,4 +85,4 @@ How can you detect contamination in a 96-well plate growth assay?
 - Discuss the significance of growth curves
 - Collect and interpret growth data
 
-**Next Steps:** If you found any questions challenging, revisit the growth curve analysis section and practice interpreting your experimental data.
+**Next Steps:** If you found any questions challenging, revisit the growth curve analysis section in [Module 3](module-03.qmd) and practice interpreting your experimental data.

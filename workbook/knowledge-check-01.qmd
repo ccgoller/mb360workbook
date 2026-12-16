@@ -9,7 +9,12 @@ format:
 
 # Module 1 Knowledge Check {.unnumbered}
 
-This knowledge check covers the key learning outcomes from Module 1: Getting Started. Test your understanding of pipetting techniques and volume measurement accuracy.
+:::{.slide-link .content-visible when-format="html"}
+[Return to Module 1](module-01.qmd){.btn .btn-outline aria-label="Return to Module 1"}
+[View Slide Deck](slides/module-01-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 1 (opens in a new tab)"}
+:::
+
+This knowledge check covers the key learning outcomes from [Module 1: Getting Started](module-01.qmd). Test your understanding of pipetting techniques and volume measurement accuracy.
 
 ## Question 1: Pipette Volume Practice
 
@@ -69,4 +74,4 @@ When practicing the drop-collection exercise on the pipette practice card, what 
 - Collect and interpret pipetting data
 - Create a team charter and communication plan
 
-**Next Steps:** If you found any questions challenging, revisit those sections in Module 1 and practice the corresponding techniques in lab.
+**Next Steps:** If you found any questions challenging, revisit those sections in [Module 1](module-01.qmd) and practice the corresponding techniques in lab.

@@ -18,11 +18,11 @@ $muted:              #5a5a5a;
 $backgroundColor: $white;
 
 // ── Typography ──────────────────────────────────────────────────────────────
-$mainFont: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+$mainFont: "Roboto", "Helvetica Neue", Helvetica, Arial, sans-serif;
 $mainFontSize: 32px;
 $mainColor: $body-text;
 
-$headingFont: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+$headingFont: "Roboto", "Helvetica Neue", Helvetica, Arial, sans-serif;
 $headingColor: $ncstate-red-dark;
 $headingFontWeight: 700;
 $headingTextTransform: none;
@@ -45,6 +45,8 @@ $borderRadius: 4px;
 $codeFont: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
 
 /*-- scss:rules --*/
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,700&display=swap");
 
 // ── Title slide — red hero ───────────────────────────────────────────────────
 .reveal .slides section#title-slide.quarto-title-block {

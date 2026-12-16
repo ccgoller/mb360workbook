@@ -1,8 +1,9 @@
 # Module 3: Microbial Growth Curves
 
-:::{.slide-link}
+:::{.slide-link .content-visible when-format="html"}
 [View Slide Deck](slides/module-03-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 3 (opens in a new tab)"}
-[Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Labs for Module 3 (opens in a new tab)"}
+[Take Knowledge Check](knowledge-check-03.qmd){.btn .btn-outline aria-label="Take Knowledge Check for Module 3"}
+[Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Lab for Module 3 (opens in a new tab)"}
 :::
 
 ## Background
@@ -13,31 +14,35 @@ This module compares growth and biofilm formation in *Delftia acidovorans* [@wen
 
 Successful completion requires participation in both assay workflows, collection of analyzable data, and a complete ELN entry.
 
-## Learning Outcomes 
+## Learning Outcomes
 
-1. **List** safety considerations for propagating microbes. **(CO 3, 4, 5)** 🥼
-2. **Explain** the differences between static and shaking growth. **(CO 3, 4, 5)** 🥼
-3. **Describe** the features of biofilms. **(CO 5)** 🥼
-4. **Discuss** the significance of growth curves. **(CO 3, 4, 5)** 🥼
-5. **Practice** using a multichannel. **(CO 3, 4, 5)** 🥼 
-6. **Practice** diluting an overnight culture and consistently seeding 96-well plates without contamination. **(CO 3, 4, 5)** 🥼
-7. **Describe** the purpose, methods, and preliminary results of your microbial propagation experiments. **(CO 3, 8)** 📁
-8. **Collect** growth data and biofilm viability data. **(CO 6, 8)** 📈
-9. **Interpret** growth data and biofilm data. **(CO 8, 8)** 📈
-10. **Create** an annotated bibliography (five or more sources). *(CO 3)* 🏅
+1. **List** safety considerations for propagating microbes. **(CO 3, 4, 5)**
+2. **Explain** the differences between static and shaking growth. **(CO 3, 4, 5)**
+3. **Describe** the features of biofilms. **(CO 5)**
+4. **Discuss** the significance of growth curves. **(CO 3, 4, 5)**
+5. **Practice** using a multichannel pipette. **(CO 3, 4, 5)**
+6. **Practice** diluting an overnight culture and consistently seeding 96-well plates without contamination. **(CO 3, 4, 5)**
+7. **Describe** the purpose, methods, and preliminary results of your microbial propagation experiments. **(CO 3, 8)**
+8. **Collect** growth data and biofilm viability data. **(CO 6, 8)**
+9. **Interpret** growth data and biofilm data. **(CO 6, 8)**
+10. **Create** an annotated bibliography (five or more sources). **(CO 3)**
 
-## Skills and Knowledge 
+## Skills and Knowledge
 
 Completing this module will help you develop and practice the following skills and knowledge, which you can include in your curriculum vitae.
 
-&nbsp; **Skills:** The purpose of this module is to help you practice the following skills that are essential to safe and effective lab work with microbial isolates.
+### Skills
+
+The purpose of this module is to help you practice the following skills that are essential to safe and effective lab work with microbial isolates:
 
 - Working safely with liquid cultures in 96-well plates.
 - Documenting lab work, including protocols and results.
 - Interpreting growth curve and biofilm data.
 - Propagating bacteria in liquid cultures.
 
-&nbsp; **Knowledge:** This module will also help you become familiar with the following important content in microbial genomics lab settings:
+### Knowledge
+
+This module will also help you become familiar with the following important content in microbial genomics lab settings:
 
 - Understanding PPE requirements for microbial work.
 - Familiarity with the propagation of microorganisms in liquid media.
@@ -47,24 +52,27 @@ Completing this module will help you develop and practice the following skills a
 
 ### Lab Safety
 
-#### Before Lab:
+#### Before Lab
+
 - Wear the correct PPE (lab coat, goggles, and gloves).
 - Wipe the lab bench with 70% ethanol.
 - Before working with microorganisms, carefully wipe pipettors with 70% ethanol.
 
-#### During Lab:
+#### During Lab
+
 - Treat all tips as potential biohazards.
 - Remove your PPE if you are leaving the lab (water/bio break).
 - Discard samples and disposable lab items in the correct trash bins.
 - Try to keep personal items (computers, phones, etc.) usage to a minimum.
 
-#### After Lab:
-- Wipe your station with 70% alcohol.
+#### After Lab
+
+- Wipe your station with 70% ethanol.
 - If you touched any personal items during the lab, wipe them with 70% ethanol before leaving.
 - Dispose of gloves in the main biohazard waste container.
 - Dispose of used petri dishes in the biohazard bin.
-- All liquids containing bacteria must be poured into a beaker for bleach decontamination (can be found on the blue bench paper by this sink labeled "liquid").
-- Glass tubes can be placed into a beaker (on the blue bench paper by this sink, labeled "glass").
+- All liquids containing bacteria must be poured into a beaker for bleach decontamination (found on the blue bench paper by the sink, labeled "liquid").
+- Glass tubes can be placed into a beaker (on the blue bench paper by the sink, labeled "glass").
 - All bacterial growth plates can be thrown away in the biohazard trash.
 - Return all reusable materials to our storage drawers.
 - Wipe down all surfaces with ethanol.
@@ -74,21 +82,22 @@ Completing this module will help you develop and practice the following skills a
 ### Methods: Liquid Culture Setup
 
 1. Isolated colonies of your bacteria were picked and transferred to a liquid culture medium.
-2. Inoculated liquid culture tubes were placed in a shaker at 30°C (degrees Celsius) overnight with shaking (200-250 RPM).
+2. Inoculated liquid culture tubes were placed in a shaker at 30°C overnight with shaking (200–250 RPM).
 
 ### Methods: Growth Assay Setup
 
 1. For growth curves, obtain your overnight cultures and prepare **1:1000** dilutions as follows:
-  a. **25 µl** of overnight culture into **25 ml** of fresh TSB prepared for you for your positive control (Delftia acidovorans SPH-1) and your isolate.
-  b. **25 µl** of the overnight TSB control into **25 ml** of fresh TSB prepared for you as your negative control
+
+    a. **25 µL** of overnight culture into **25 mL** of fresh TSB prepared for you for your positive control (*Delftia acidovorans* SPH-1) and your isolate.
+    b. **25 µL** of the overnight TSB control into **25 mL** of fresh TSB prepared for you as your negative control.
+
 2. Mix each 50 mL conical tube by inverting several times and vortexing.
 3. Carefully pour your diluted cultures into a white plastic sterile reservoir.
 
-    a. Use one plastic reservoir for the positive control and use a separate one for the negative control 
-  
-    b. Prepare your plastic reservoir when you are ready to use it to avoid contamination!
+    a. Use one plastic reservoir for the positive control and use a separate one for the negative control.
+    b. Prepare your plastic reservoir only when you are ready to use it to avoid contamination!
 
-5. With a multichannel set to **100 ul**, take 8 p200 tips and pipette **100 µl** of culture into columns of a 96-well plate as follows. Keep the plate covered with the lid whenever possible to prevent contamination.
+4. With a multichannel set to **100 µL**, take 8 p200 tips and pipette **100 µL** of culture into columns of a 96-well plate as follows. Keep the plate covered with the lid whenever possible to prevent contamination.
 
 ::: {.callout-note}
 Review the protocol changes in the Slides for Module 3. Follow the protocol on the slides to add your isolate to the correct columns.
@@ -96,53 +105,49 @@ Review the protocol changes in the Slides for Module 3. Follow the protocol on t
 
 Figure @fig-module3-growth-layout provides a reusable 96-well template for mapping control wells and isolate conditions before loading the plate.
 
-![Blank 96-well plate layout for planning growth-curve wells and controls. Created with BioRender.com.](images/module-03/96-wellplatelayoutforgrowthcurves (1).png){#fig-module3-growth-layout fig-alt="Blank 96-well plate diagram for organizing growth-curve and control conditions."}
+![Blank 96-well plate layout for planning growth-curve wells and controls. Created with BioRender.com.](images/module-03/growth-curve-96well-layout.png){#fig-module3-growth-layout fig-alt="Blank 96-well plate diagram for organizing growth-curve and control conditions."}
 
-6. Carefully seal the plate using Breathe-Easy seals to allow exchange of oxygen, carbon dioxide, and water vapors while preventing microbial/viral contamination and well-to-well cross-contamination. Follow this video on how to use Breathe-Easy: 
+5. Carefully seal the plate using Breathe-Easy seals to allow exchange of oxygen, carbon dioxide, and water vapor while preventing microbial/viral contamination and well-to-well cross-contamination. Follow this video on how to use Breathe-Easy:
 
+::: {.content-visible when-format="html"}
 {{< video https://www.youtube.com/watch?v=rk_F4fURBMU title="How to apply Breathe-Easy sealing film to a microplate" >}}
+:::
+::: {.content-visible unless-format="html"}
+Video tutorial: [How to apply Breathe-Easy sealing film to a microplate](https://www.youtube.com/watch?v=rk_F4fURBMU)
+:::
 
-7. Label the side of the plate with your **team name, group number, Delftia isolate, and date.**
-8. Gently place the plate in the Agilent LogPhase600 plate reader [@agilent_logphase600], verifying that position A1 is on the top right. Ensure it is locked into position.
-9. Note the position (1-4) of your plate and wait for the instructors to start growth curves at 30°C with shaking for 48 hours.
-10. Instructors will share with you the spreadsheet with absorbance readings at 600 nm and time points when the run finishes.
+6. Label the side of the plate with your **team name, group number, *Delftia* isolate, and date.**
+7. Gently place the plate in the Agilent BioTek LogPhase 600 plate reader [@agilent_logphase600], verifying that position A1 is on the top right. Ensure it is locked into position.
+8. Note the position (1–4) of your plate and wait for the instructors to start growth curves at 30°C with shaking for 48 hours.
+9. Instructors will share the spreadsheet with absorbance readings at 600 nm and time points when the run finishes.
 
 ### Methods: Biofilm Assay Setup
 
 For biofilm formation and viability, we will use the Dojindo Biofilm Viability Assay B603 [@dojindo_b603]:
 
-1. For “seeding” your plate, take your overnight cultures and prepare **1:1000 dilutions** as follows:
+1. For "seeding" your plate, take your overnight cultures and prepare **1:1000 dilutions** as follows:
 
-&nbsp; 25 µl of overnight culture into 25 ml of fresh TSB prepared for you for your positive control (Delftia acidovorans SPH-1) and your isolate.
-
-&nbsp; 25 µl of the overnight TSB control into 25 ml of fresh TSB prepared for you as your negative control
+    a. **25 µL** of overnight culture into **25 mL** of fresh TSB prepared for you for your positive control (*Delftia acidovorans* SPH-1) and your isolate.
+    b. **25 µL** of the overnight TSB control into **25 mL** of fresh TSB prepared for you as your negative control.
 
 2. Mix each 50 mL conical tube by inverting several times and vortexing.
 3. Carefully pour your diluted culture into a white plastic sterile reservoir.
 
-    a. Use one plastic reservoir for the positive control and use a separate one for the negative control
+    a. Use one plastic reservoir for the positive control and use a separate one for the negative control.
+    b. Prepare your plastic reservoir only when you are ready to use it to avoid contamination!
 
-    b. Prepare your plastic reservoir when you are ready to use it to avoid contamination!
-   
-4. With a multichannel set to 180 µl, take 8 p200 tips and pipette 100 ul of culture into columns of a 96-well plate as follows. Keep the plate covered with the lid whenever possible to prevent contamination.
+4. With a multichannel set to **180 µL**, take 8 p200 tips and pipette **180 µL** of culture into columns of a 96-well plate as follows. Keep the plate covered with the lid whenever possible to prevent contamination.
 
-    i. Columns 1 and 12 will receive TSB alone - pipette last to minimize contamination
+    a. Columns 1 and 12 will receive TSB alone — pipette last to minimize contamination.
+    b. Columns 2, 3, 4, 5, and 6 will receive TSB + *Delftia acidovorans* SPH-1.
+    c. Columns 7, 8, 9, 10, and 11 will receive TSB + your *Delftia* isolate.
 
-    ii. Columns 2, 3, 4, 5, and 6 will receive TSB + Delftia acidovorans SPH-1
-
-    iii. Columns 7, 8, 9, 10, and 11 will receive your TSB + Delftia isolate.
-
- a. Carefully open a peg-lid container, ensuring the pegs do not touch surfaces.
-
-  b. Place the lid on the plate, submerging all pegs into the cultures and TSB.
-
-  c. Label the side of the plate with your team name, group number, Delftia isolate, and date.
-
-  d. Place the plate in the appropriate incubator, verifying that position A1 is on the top right.
-
-  e. Check that the temperature is set to 30°C.
-
-  f. We will remove the plate after 48 hours to wash the pegs and perform a viability stain as described below.
+5. Carefully open a peg-lid container, ensuring the pegs do not touch any surfaces.
+6. Place the lid on the plate, submerging all pegs into the cultures and TSB.
+7. Label the side of the plate with your team name, group number, *Delftia* isolate, and date.
+8. Place the plate in the appropriate incubator, verifying that position A1 is on the top right.
+9. Check that the temperature is set to 30°C.
+10. We will remove the plate after 48 hours to wash the pegs and perform a viability stain as described below.
 
 ### Methods: Biofilm Viability
 
@@ -150,20 +155,20 @@ Figure @fig-module3-biofilm-viability outlines the wash-and-detection workflow u
 
 ![Biofilm viability workflow using wash plates and detection reagent. Created with BioRender.com.](images/module-03/biofilm-viability-workflow.png){#fig-module3-biofilm-viability fig-alt="Workflow diagram showing peg-lid washing and viability readout steps."}
 
-1. Label new plates as: Plate 2, Plate 3, and Plate 4.
-2. Add **200 μl of sterile physiological saline (PBS)** solution to each well of 96-well Plate 2 and 96-well Plate 3. 
-3. Wash the 96-peg lid from your plate with bacteria by soaking it in 96-well plates 2 and 3
+1. Label new plates as Plate 2, Plate 3, and Plate 4.
+2. Add **200 µL of sterile physiological saline or phosphate-buffered saline (PBS)** solution to each well of 96-well Plate 2 and 96-well Plate 3.
+3. Wash the 96-peg lid from your plate with bacteria by soaking it gently in 96-well Plates 2 and 3.
 
 ::: {.callout-note}
-✨Important: Please soak the lid in saline gently and avoid vigorous shaking. The incubation time for coloration depends on the species of microorganism and the test substance.
+**Important:** Please soak the lid in saline gently and avoid vigorous shaking. The incubation time for coloration depends on the species of microorganism and the test substance.
 :::
 
-4. Mix **990 μl** of WST Solution and **110 μl** of Electron Mediator Reagent in a conical tube, and add **20.9 ml** of Tryptic Soy Broth (TSB) to prepare the **detection reagent.**
-5. Carefully and accurately fill each well of Plate 4 with **200 μl** of the detection reagent.
+4. Mix **990 µL** of WST Solution and **110 µL** of Electron Mediator Reagent in a conical tube, and add **20.9 mL** of Tryptic Soy Broth (TSB) to prepare the **detection reagent.**
+5. Carefully and accurately fill each well of Plate 4 with **200 µL** of the detection reagent.
 6. Place the 96-peg lid onto 96-well Plate 4 and incubate the plate at 37°C.
-7. Remove the 96-peg Lid and measure the absorbance at **450 nm with a microplate reader.**
+7. Remove the 96-peg lid and measure the absorbance at **450 nm with a microplate reader.**
 
-### Methods: Growth Curves 
+### Methods: Growth Curves
 
 1. Save your raw data and share it with your group. The spreadsheet includes readings at every time point for your plate.
 2. Upload the text file to your repository for analysis.
@@ -173,11 +178,11 @@ Figure @fig-module3-biofilm-viability outlines the wash-and-detection workflow u
 
 1. Save your raw data and share it with your group. The spreadsheet includes absorbance values for each well after using the WST assay, which produces a color change when cells are metabolically active.
 2. Duplicate the spreadsheet to create a copy you can edit and format for your calculations.
-3. Calculate the average absorbance for your negative (TSB only) controls.
-4. Subtract the average TSB-only absorbance from all wells: this is your background absorbance.
-5. Now calculate the average absorbance for each column of background-corrected absorbance values.
+3. Calculate the average absorbance for your negative (TSB-only) controls.
+4. Subtract the average TSB-only absorbance from all wells: this gives your background-corrected absorbance.
+5. Calculate the average absorbance for each column of background-corrected absorbance values.
 6. Calculate the standard deviation for each column of background-corrected absorbance values.
-7. Plot the average absorbance for each column and then compare the average growth for each isolate.
+7. Plot the average absorbance for each column and compare the average growth for each isolate.
 
 ## Data/Results
 
@@ -188,17 +193,16 @@ Run the code with your data to produce the results and charts necessary for resu
 ## Result Analysis
 
 ::: {.callout-note}
-Write an analysis of your results; explain what these results mean, and if this matches what was expected
+Write an analysis of your results; explain what these results mean, and whether this matches what was expected.
 :::
 
-## Discussion 
+## Discussion
 
-- Biofilms are notoriously difficult to eliminate and often require physical removal. In many cases, however, physical removal isn’t possible, and antibiotics are surprisingly ineffective. What makes biofilms so tough? Explain how their structure and behavior help them survive antibiotic treatment!
-
+- Biofilms are notoriously difficult to eliminate and often require physical removal. In many cases, however, physical removal isn't possible, and antibiotics are surprisingly ineffective. What makes biofilms so tough? Explain how their structure and behavior help them survive antibiotic treatment!
 - What results would you expect from your growth curve?
 
 ::: {.callout-note}
-Write your answers to the questions above here
+Write your answers to the questions above here.
 :::
 
 ## Checklist Before Submission
@@ -208,6 +212,3 @@ Write your answers to the questions above here
 - [ ] Discussion questions answered
 - [ ] Reflection written
 - [ ] Notebook saved and pushed to GitHub
-
-
-

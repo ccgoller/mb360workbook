@@ -26,3 +26,6 @@ North Carolina State University
   - Fall 2026 semester
 - Supports laboratory instruction and student mentoring
 - Contributes to workbook implementation and module delivery
+
+See also: [About Carlos C. Goller, Ph.D.](about.qmd)
+

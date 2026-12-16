@@ -73,7 +73,7 @@ Knowledge
 
 ## Background: Biolog GEN III
 
-![Biolog GEN III plate layout with carbon-source and control wells.](../images/template/image3.png){fig-alt="Biolog GEN III plate layout showing the distribution of test conditions across the wells." style="max-height:260px; display:block; margin:0 auto;"}
+![Biolog GEN III plate layout with carbon-source and control wells.](../images/module-04/biolog-geniii-layout.png){fig-alt="Biolog GEN III plate layout showing the distribution of test conditions across the wells." style="max-height:260px; display:block; margin:0 auto;"}
 
 Biolog Blood Universal Growth (BUG) agar + GEN III MicroPlates  
 → test bacterial growth across **94 conditions** at once using metabolic dye chemistry
@@ -111,18 +111,18 @@ Biolog Blood Universal Growth (BUG) agar + GEN III MicroPlates
 
 ## Methods: Activity 2, Biolog Plate Preparation
 
-![Loading a Biolog GEN III plate with a multichannel pipette.](../images/template/image8.png){fig-alt="Illustration showing a multichannel pipette transferring inoculum into a Biolog plate." style="max-height:260px; display:block; margin:0 auto;"}
+![Loading a Biolog GEN III plate with a multichannel pipette.](../images/module-04/biolog-geniii-loading-pattern.png){fig-alt="Illustration showing a multichannel pipette transferring inoculum into a Biolog plate." style="max-height:260px; display:block; margin:0 auto;"}
 
 - Pour the prepared cell suspension into a multichannel reservoir
 - Add **100 µL** to each well of the GEN III plate with the multichannel pipette
 - Replace tips whenever contamination is possible
 - Confirm that every well contains liquid before incubation
-- Incubate one plate in the plate reader and one statically at **33 °C** for 1 to 2 days
+- Incubate in the plate reader and statically at **33 °C** for 1 to 2 days
 
 ## Results & Discussion
 
 - Save and share the raw **600 nm** readings
-- Export the blank-corrected table as CSV
+- Export the **Blank 600** table as a CSV (`Time` + wells `A1`–`H12`)
 - Plot growth curves and interpret wells with or without growth
 - Identify carbon sources that appear supportive and conditions that inhibited the isolate
 

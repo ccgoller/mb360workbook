@@ -23,6 +23,31 @@
         input.setAttribute("aria-label", "Search this book");
       });
 
+      // Ensure navbar utility toggles expose accessible names instead of title-only attributes.
+      document.querySelectorAll(".quarto-color-scheme-toggle:not([aria-label])").forEach((toggle) => {
+        toggle.setAttribute("aria-label", toggle.getAttribute("title") || "Toggle dark mode");
+      });
+      document.querySelectorAll(".quarto-reader-toggle:not([aria-label])").forEach((toggle) => {
+        toggle.setAttribute("aria-label", toggle.getAttribute("title") || "Toggle reader mode");
+      });
+
+      // Visually nest Knowledge Check sidebar items under their parent module.
+      document.querySelectorAll('#quarto-sidebar .sidebar-item a[href*="knowledge-check-"]').forEach((link) => {
+        link.closest(".sidebar-item")?.classList.add("sidebar-item-nested");
+      });
+
+      // Indicate current page programmatically on active sidebar and navbar links.
+      document.querySelectorAll("#quarto-sidebar a.active, #quarto-header .navbar a.active").forEach((link) => {
+        if (!link.getAttribute("aria-current")) {
+          link.setAttribute("aria-current", "page");
+        }
+      });
+
+      // Ensure table column headers carry an explicit scope attribute.
+      document.querySelectorAll("main table th:not([scope])").forEach((th) => {
+        th.setAttribute("scope", "col");
+      });
+
       // Give repeated landmarks distinguishable names.
       const landmarks = [
         ["#quarto-header .navbar", "Site navigation"],
@@ -58,7 +83,7 @@
         });
       }
 
-      // Quarto 1.6 drops sidebar.logo-alt from the rendered sidebar logo.
+      // Quarto 1.6+ drops sidebar.logo-alt from the rendered sidebar logo.
       document.querySelectorAll(".sidebar-logo-link").forEach((link) => {
         if (!link.getAttribute("aria-label")) link.setAttribute("aria-label", "MB 360 Lab Workbook home");
       });

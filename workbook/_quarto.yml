@@ -91,8 +91,10 @@ book:
           href: references.qmd
         - text: "Figures Index"
           href: figures.qmd
-        - text: "About the Authors"
+        - text: "About Carlos C. Goller"
           href: about.qmd
+        - text: "About Camila Loyola"
+          href: about-camila.qmd
   sidebar:
     logo: MB360logo-transparent.png
     logo-alt: "MB 360 Lab Workbook home"
@@ -159,6 +161,12 @@ format:
     geometry: margin=1in
     toc: true
     number-sections: true
+    include-in-header: pdf-brand-header.tex
+    colorlinks: true
+    linkcolor: mb360red
+    urlcolor: mb360red
+    citecolor: mb360red
+    toccolor: mb360ink
   epub:
     cover-image: MB360logo-transparent.png
     toc: true

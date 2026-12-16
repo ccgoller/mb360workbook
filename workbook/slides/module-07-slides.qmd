@@ -71,7 +71,7 @@ Knowledge
 
 ## Background
 
-![Sequencing-analysis pipeline for genome assembly and comparative interpretation.](../images/template/image4.png){fig-alt="Workflow diagram showing how sequencing data moves into assembly, annotation, and comparative analysis." style="max-height:260px; display:block; margin:0 auto;"}
+![Sequencing-analysis pipeline for genome assembly and comparative interpretation.](../images/module-06/nanopore-sequencing-analysis-workflow.png){fig-alt="Workflow diagram showing how sequencing data moves into assembly, annotation, and comparative analysis." style="max-height:260px; display:block; margin:0 auto;"}
 
 Compare your isolate to *Delftia acidovorans* SPH-1 and related public genomes to identify genetic features that explain observed growth and metabolic behaviour.
 

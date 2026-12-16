@@ -92,20 +92,18 @@ Knowledge
 
 ## Methods: Biofilm Viability Assay
 
-![Crystal violet staining layout for quantifying biofilm biomass in a 96-well plate.](../images/module-04/biolog-geniii-incubation-results.png){fig-alt="96-well plate diagram indicating wells used for biofilm staining with crystal violet." style="max-height:240px; display:block; margin:0 auto;"}
+![Biofilm viability workflow using wash plates and detection reagent.](../images/module-03/biofilm-viability-workflow.png){fig-alt="Workflow diagram showing peg-lid washing in saline Plates 2 and 3 and detection reagent in Plate 4." style="max-height:230px; display:block; margin:0 auto;"}
 
-1. Remove medium from static-growth wells at 24 h and 48 h time points
-2. Wash each well gently with **sterile PBS** (×2) to remove planktonic cells
-3. Add **125 µL 0.1% crystal violet**; incubate 15 min at room temperature
-4. Remove stain; wash wells ×3 with PBS until wash runs clear
-5. Solubilise retained stain with **125 µL 30% acetic acid**
-6. Transfer to a clean plate; read absorbance at **590 nm**
+1. Seed 96-well plate (**180 µL/well**: TSB in cols 1 & 12, SPH-1 in cols 2–6, isolate in cols 7–11); cover with 96-peg lid and incubate **48 h at 30 °C**
+2. Wash the 96-peg lid gently in **Plates 2 & 3** containing **200 µL sterile PBS/saline**
+3. Mix **990 µL WST** + **110 µL Electron Mediator** + **20.9 mL TSB**; add **200 µL/well** to **Plate 4**
+4. Incubate peg lid on Plate 4 at **37 °C**, remove lid, and measure absorbance at **450 nm**
 
 ## Results & Discussion
 
-- Plot **OD600** growth curves for each isolate and species compared
-- Plot **OD590** biofilm values at 24 h and 48 h
-- Identify which isolate forms the most and least biofilm
+- Plot **OD600** growth curves for each isolate and control across 48 hours
+- Subtract mean TSB-control absorbance to obtain background-corrected **OD450** values
+- Plot column mean **OD450** (± SD) and compare biofilm viability across isolates
 - Discuss what the results suggest about isolate lifestyle (planktonic vs. sessile)
 
 ## Reflection Questions

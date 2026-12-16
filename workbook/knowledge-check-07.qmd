@@ -9,7 +9,12 @@ format:
 
 # Module 7 Knowledge Check {.unnumbered}
 
-This knowledge check covers the key learning outcomes from Module 7: Data Analysis and Experimental Design. Test your understanding of bioinformatics tools, genome assembly, and data interpretation.
+:::{.slide-link .content-visible when-format="html"}
+[Return to Module 7](module-07.qmd){.btn .btn-outline aria-label="Return to Module 7"}
+[View Slide Deck](slides/module-07-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 7 (opens in a new tab)"}
+:::
+
+This knowledge check covers the key learning outcomes from [Module 7: Data Analysis and Experimental Design](module-07.qmd). Test your understanding of bioinformatics tools, genome assembly, and data interpretation.
 
 ## Question 1: Genome Assembly Purpose
 
@@ -81,4 +86,4 @@ Why is it valuable to combine phenotypic data (from Biolog plates) with genomic 
 - Practice exploring genome assemblies and gene annotations
 - Interpret genomic data in the context of phenotypic analyses
 
-**Next Steps:** If you found any questions challenging, revisit the bioinformatics sections and practice using the web-based tools to explore your own or model organism genomes.
+**Next Steps:** If you found any questions challenging, revisit the bioinformatics sections in [Module 7](module-07.qmd) and practice using the web-based tools to explore your own or model organism genomes.

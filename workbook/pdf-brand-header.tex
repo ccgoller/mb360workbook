@@ -1,0 +1,20 @@
+\usepackage[sfdefault]{roboto}
+\usepackage{xcolor}
+
+% MB 360 branded accessible palette (WCAG AA/AAA contrast on white paper)
+\definecolor{mb360red}{HTML}{990000}
+\definecolor{mb360redbright}{HTML}{CC0000}
+\definecolor{mb360reddeep}{HTML}{6E0000}
+\definecolor{mb360ink}{HTML}{1A1A1A}
+\definecolor{mb360muted}{HTML}{595959}
+\definecolor{mb360surface}{HTML}{F8F4F4}
+\definecolor{mb360border}{HTML}{D4D4D4}
+
+\AtBeginDocument{\color{mb360ink}}
+
+\addtokomafont{disposition}{\color{mb360red}\bfseries}
+\addtokomafont{title}{\color{mb360red}\bfseries}
+\addtokomafont{subtitle}{\color{mb360ink}}
+\addtokomafont{author}{\color{mb360muted}}
+\addtokomafont{date}{\color{mb360muted}}
+\addtokomafont{captionlabel}{\color{mb360red}\bfseries}

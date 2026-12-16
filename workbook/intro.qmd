@@ -4,7 +4,7 @@ This course introduces students to the core practices of experimental science, i
 
 Recommended background: Prior or current enrollment in MB 352 or MB 354.
 
-## 🎯 Course Outcomes
+## Course Outcomes
 Upon completion of this course, students will be able to:
 * CO 1: Formulate meaningful and testable scientific questions and hypotheses
 * CO 2: Design experimental tests to answer scientific questions, including appropriate controls and variable manipulation

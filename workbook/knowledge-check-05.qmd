@@ -9,7 +9,12 @@ format:
 
 # Module 5 Knowledge Check {.unnumbered}
 
-This knowledge check covers the key learning outcomes from Module 5: Microbial Interactions. Test your understanding of co-culture assays and microbial interactions using Duet plates.
+:::{.slide-link .content-visible when-format="html"}
+[Return to Module 5](module-05.qmd){.btn .btn-outline aria-label="Return to Module 5"}
+[View Slide Deck](slides/module-05-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 5 (opens in a new tab)"}
+:::
+
+This knowledge check covers the key learning outcomes from [Module 5: Microbial Interactions](module-05.qmd). Test your understanding of co-culture assays and microbial interactions using Duet plates.
 
 ## Question 1: Purpose of Co-culture Assays
 
@@ -80,4 +85,4 @@ What is the most reliable way to detect contamination in Duet well assays?
 - Practice consistently seeding wells without contamination
 - Collect and interpret growth data from Duet co-culture plates
 
-**Next Steps:** If you found any questions challenging, revisit the section on microbial interactions and practice analyzing your co-culture data.
+**Next Steps:** If you found any questions challenging, revisit the microbial interactions section in [Module 5](module-05.qmd) and practice analyzing your co-culture data.

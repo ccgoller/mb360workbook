@@ -1,8 +1,9 @@
-# Module 4:  Microbial Metabolism: Biolog GEN III Characterization of Strains
+# Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains
 
-:::{.slide-link}
+:::{.slide-link .content-visible when-format="html"}
 [View Slide Deck](slides/module-04-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 4 (opens in a new tab)"}
-[Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Labs for Module 4 (opens in a new tab)"}
+[Take Knowledge Check](knowledge-check-04.qmd){.btn .btn-outline aria-label="Take Knowledge Check for Module 4"}
+[Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Lab for Module 4 (opens in a new tab)"}
 :::
 
 ## Background
@@ -17,37 +18,41 @@ Figure @fig-module4-biolog-layout shows the overall GEN III plate layout used to
 
 Complete the in-lab assay setup, collect analyzable data, and finish the ELN entry with observations and interpretation.
 
-## Learning Outcomes 
+## Learning Outcomes
 
-1. **List** safety considerations for propagating microbes. **(CO 3, 4, 5)** 🥼
-2. **Explain** the purpose of GEN III Biolog plates and metabolic tests **(CO 3, 4, 5)** 🥼
-3. **Describe** the features of biofilms. **(CO 5)** 🥼
-4. **Discuss** the significance of growth curves. **(CO 3, 4, 5)** 🥼 
-5. **Practice** using a multichannel. **(CO 3, 4, 5)** 🥼 
-6. **Practice** using a turbidimeter to adjust the turbidity in the inoculating fluid to a desired value. **(CO 3, 4, 5)** 🥼 
-7. **Practice** consistently seeding 96-well plates without contamination. **(CO 3, 4, 5)** 🥼
-8. **Describe** the purpose, methods, and preliminary results of your GEN III phenotypic characterization experiments. **(CO 3, 8, 2,9)** 📁
-9. **Collect** growth data. **(CO 6, 8)** 📈
-10. **Interpret** growth data from Biolog GEN III plates. **(CO 8, 6,7)** 📈
-11. **Create** a draft for your individual and group projects. **(CO 3, 9)** 🏅
-12. **Analyze** how this experiment contributes to your overall experimental goal. **(CO 1)** 🤔
+1. **List** safety considerations for propagating microbes. **(CO 3, 4, 5)**
+2. **Explain** the purpose of GEN III Biolog plates and metabolic tests. **(CO 3, 4, 5)**
+3. **Describe** the features of biofilms. **(CO 5)**
+4. **Discuss** the significance of growth curves. **(CO 3, 4, 5)**
+5. **Practice** using a multichannel pipette. **(CO 3, 4, 5)**
+6. **Practice** using a turbidimeter to adjust the turbidity in the inoculating fluid to a desired value. **(CO 3, 4, 5)**
+7. **Practice** consistently seeding 96-well plates without contamination. **(CO 3, 4, 5)**
+8. **Describe** the purpose, methods, and preliminary results of your GEN III phenotypic characterization experiments. **(CO 2, 3, 8, 9)**
+9. **Collect** growth data. **(CO 6, 8)**
+10. **Interpret** growth data from Biolog GEN III plates. **(CO 6, 7, 8)**
+11. **Create** a draft for your individual and group projects. **(CO 3, 9)**
+12. **Analyze** how this experiment contributes to your overall experimental goal. **(CO 1)**
 
-## Skills and Knowledge 
+## Skills and Knowledge
 
 Completing this module will help you develop and practice the following skills and knowledge, which you can include in your curriculum vitae.
 
-&nbsp; **Skills:** This module helps you practice the following essential skills for safe and effective lab work with microbial isolates. Additionally, you will learn to generate, visualize, and analyze bacterial growth curves. After completing this lab, you will gain the following lab skills:
+### Skills
+
+This module helps you practice the following essential skills for safe and effective lab work with microbial isolates. Additionally, you will learn to generate, visualize, and analyze bacterial growth curves. After completing this lab, you will gain the following lab skills:
 
 - Lab safety and proper personal protective equipment (PPE)
 - Proper use of Biolog plates and multichannel pipettors
 - Proper use of a turbidimeter to adjust bacterial densities
 - Analysis of growth data of bacteria in 96-well plates
 
-&nbsp; **Knowledge:** This module will also help you become familiar with the following important content in microbial genomics lab settings:
+### Knowledge
 
-- Understanding PPE requirements for microbial work.
-- Familiarity with phenotypic assays and growth assessment.
-- Seeding of 96-well plates for bacterial growth.
+This module will also help you become familiar with the following important content in microbial genomics lab settings:
+
+- Understanding PPE requirements for microbial work
+- Familiarity with phenotypic assays and growth assessment
+- Seeding of 96-well plates for bacterial growth
 
 ## Procedures
 
@@ -68,12 +73,12 @@ Completing this module will help you develop and practice the following skills a
 
 #### After Lab
 
-- Wipe your station with 70% alcohol.
+- Wipe your station with 70% ethanol.
 - If you touched any personal items during the lab, wipe them with 70% ethanol before leaving.
 - Dispose of gloves in the main biohazard waste container.
 - Dispose of used petri dishes in the biohazard bin.
-- All liquids containing bacteria must be poured into a beaker for bleach decontamination (can be found on the blue bench paper by this sink labeled "liquid").
-- Glass tubes can be placed into a beaker (on the blue bench paper by this sink, labeled "glass").
+- All liquids containing bacteria must be poured into a beaker for bleach decontamination (found on the blue bench paper by the sink, labeled "liquid").
+- Glass tubes can be placed into a beaker (on the blue bench paper by the sink, labeled "glass").
 - All bacterial growth plates can be thrown away in the biohazard trash.
 - Return all reusable materials to our storage drawers.
 - Wipe down all surfaces with ethanol.
@@ -82,41 +87,36 @@ Completing this module will help you develop and practice the following skills a
 
 ### Methods: Turbidimeter
 
-We will swab bacterial cells from your agar plates (BUG Agar: **BUG** (Biolog Universal Growth) Agar w/ 5% sheep blood), dilute in Biolog IF-A inoculation fluid, and check turbidity with a turbidimeter.
+We will swab bacterial cells from your agar plates (BUG Agar: **BUG** [Biolog Universal Growth] Agar with 5% sheep blood), dilute in Biolog IF-A inoculation fluid, and check turbidity with a turbidimeter.
 
 Each **student researcher pair** will need:
 
 - IF-A inoculating fluid
 - BUG agar plate with bacteria (incubated overnight at 33°C from your TSA plates)
-- Biolog GEN3 plate
-- One 200/300 μl multichannel micropipette (p200)
+- Biolog GEN III plate
+- One 200/300 µL multichannel micropipette (p200)
 - Micropipette tips for p200
 - Wipes
 - Tip disposal container
 
-1. Calibrate the turbidimeter to a **"blank"** sample of inoculation fluid in a tube
+1. Calibrate the turbidimeter to a **"blank"** sample of inoculation fluid in a tube:
 
-  i) Using the Biolog Turbidimeter, blank the turbidimeter with a clean tube (wiped clean of dirt and fingerprints) containing uninoculated IF-A. Because the tubes used are not optically uniform, they should be blanked individually.
- 
-  ii) Set the 100% transmittance adjustment knob so that the meter reads 100%.
- 
-  iii) Record the reading.
+    a. Using the Biolog Turbidimeter, blank the turbidimeter with a clean tube (wiped clean of dirt and fingerprints) containing uninoculated IF-A. Because the tubes used are not optically uniform, they should be blanked individually.
+    b. Set the 100% transmittance adjustment knob so that the meter reads 100%.
+    c. Record the reading.
 
-2. Use a turbidimeter with a bacterial sample in the inoculation fluid in a tube 
+2. Use a turbidimeter with a bacterial sample in the inoculation fluid in a tube:
 
-  i) Collect bacteria from your streak plate by touching the Inoculatorz™ swab to the bacteria (be gentle: do not push the swab through the agar media).
-
-  ii) Open your Inoculating Fluid **(IF)** tube and submerge the swab in the liquid. Swirl the swab around in the fluid for 15 seconds to ensure inoculation. Do not leave the liquid uncapped longer than necessary to prevent contamination. The tubes are glass: work carefully.
-
-  iii) Cap the tube and gently invert it three (3) times to ensure thorough mixing (no bubbles).
-
-  iv) The target cell density for our protocol is **95%T.**
+    a. Collect bacteria from your streak plate by touching the Inoculatorz™ swab to the bacteria (be gentle: do not push the swab through the agar media).
+    b. Open your Inoculating Fluid **(IF)** tube and submerge the swab in the liquid. Swirl the swab around in the fluid for 15 seconds to ensure inoculation. Do not leave the liquid uncapped longer than necessary to prevent contamination. The tubes are glass: work carefully.
+    c. Cap the tube and gently invert it three (3) times to ensure thorough mixing (no bubbles).
+    d. The target cell density for our protocol is **95%T**.
 
 ::: {.callout-note}
-Add more bacteria with the swab, if necessary, to get as close to this value as possible by continuing to add bacteria to the tube. Work carefully and keep the tube capped. If necessary, use another swab if you think it has touched another surface.
+Add more bacteria with the swab, if necessary, to get as close to this value as possible by continuing to add bacteria to the tube. Work carefully and keep the tube capped. Use a new swab if you think a swab has touched another surface.
 :::
 
-3. Once you've reached the target cell density at **95%T**, cap the tube and proceed to the next Activity.
+3. Once you've reached the target cell density at **95%T**, cap the tube and proceed to the next activity.
 
 ### Methods: Biolog Plate Preparation
 
@@ -125,37 +125,47 @@ Figure @fig-module4-biolog-loading shows the multichannel loading pattern used t
 ![Loading a Biolog GEN III plate with a multichannel pipette. Created with BioRender.com.](images/module-04/biolog-geniii-loading-pattern.png){#fig-module4-biolog-loading fig-alt="Illustration showing a multichannel pipette loading a Biolog plate."}
 
 1. Pour the cell suspension into the multichannel pipette reservoir.
-2. Load 8 tips onto each gasket of the multichannel pipette and fill the tips by drawing up 100 μl of cell suspension from the reservoir.
-3. Use the multichannel to add **100 μl of diluted bacterial culture to each of the 96 wells** of the [GEN III MicroPlateTM](https://www.biolog.com/products/microbial-identification-microplates/gen-iii-test-panel/).
+2. Load 8 tips onto each gasket of the multichannel pipette and fill the tips by drawing up 100 µL of cell suspension from the reservoir.
+3. Use the multichannel to add **100 µL of diluted bacterial culture to each of the 96 wells** of the [GEN III MicroPlate™](https://www.biolog.com/products/microbial-identification-microplates/gen-iii-test-panel/).
 
-  i) If the tips touch the wells, replace your tips before delivering inoculation fluid to the next column. **Work carefully to avoid contamination!**
-  ii) Use the technique practiced in Activity 1.
+    a. If the tips touch the wells, replace your tips before delivering inoculation fluid to the next column. **Work carefully to avoid contamination!**
+    b. Use the technique practiced in Module 1.
 
 4. Eject the pipettor tips if any tip touches the wells of the plate, as this can cause cross-contamination between wells. Reload tips as needed.
-5. Check that all wells have liquid
+5. Check that all wells have liquid.
 6. Cover the GEN III microplate with its lid and eject the pipette tips.
-7. Incubate at 33°C for 1-2 days. **We will incubate four plates in a heated Agilent Biotek LogPhase 600 plate reader and take 600 nm readings every 15 minutes for 2 days to examine growth patterns.**
-8. **Your second plate will be incubated statically at 33°C for 1-2 days**
+7. Incubate at 33°C for 1–2 days. **We will incubate four plates in a heated Agilent BioTek LogPhase 600 plate reader and take 600 nm readings every 15 minutes for 2 days to examine growth patterns.**
+8. **Your second plate will be incubated statically at 33°C for 1–2 days.**
 
 Figure @fig-module4-biolog-incubation shows the expected appearance of an inoculated Biolog plate after incubation.
 
 ![Biolog GEN III plate after incubation with visible growth response. Created with BioRender.com.](images/module-04/biolog-geniii-incubation-results.png){#fig-module4-biolog-incubation fig-alt="Illustration of a Biolog GEN III plate after incubation with visible growth."}
 
-If using Breathe-Easy film, follow the video: {{< video https://www.youtube.com/watch?v=rk_F4fURBMU title="How to apply Breathe-Easy sealing film to a microplate" >}}
+If using Breathe-Easy film, follow the video:
 
-## Data/ Results
+::: {.content-visible when-format="html"}
+{{< video https://www.youtube.com/watch?v=rk_F4fURBMU title="How to apply Breathe-Easy sealing film to a microplate" >}}
+:::
+::: {.content-visible unless-format="html"}
+Video tutorial: [How to apply Breathe-Easy sealing film to a microplate](https://www.youtube.com/watch?v=rk_F4fURBMU)
+:::
+
+## Data/Results
 
 ### Growth Curves
+
 1. Save your raw data and share it with your group. The spreadsheet includes readings at every time point for your plate.
-2. Export the Blank 600 table as a .csv file and ensure it contains:
-  i) A Time column
-  ii) Well columns labeled A1 through H12
-  iii) No metadata rows above the table
-3. Upload the .csv file to your respective Lab folder in your repository.
-You may use the code from Lab-3 to create graphs of your data; alternatively, your team can use Excel or any other data analysis methods to:  
-  i) Validate the dataset structure
-  ii) Plot growth curves for all wells and isolates
-  iii) Compare growth curves among wells 
+2. Export the Blank 600 table as a `.csv` file and ensure it contains:
+
+    a. A `Time` column
+    b. Well columns labeled `A1` through `H12`
+    c. No metadata rows above the table
+
+3. Upload the `.csv` file to your respective Lab folder in your repository. You may use the code from Module 3 to create graphs of your data; alternatively, your team can use Excel or any other data analysis method to:
+
+    a. Validate the dataset structure
+    b. Plot growth curves for all wells and isolates
+    c. Compare growth curves among wells
 
 ::: {.callout-note}
 Replace the note with your results; add images if applicable.
@@ -163,22 +173,18 @@ Replace the note with your results; add images if applicable.
 
 ## Result Analysis
 
-Write an analysis of your results; explain what these results mean, and if this matches what was expected. Evaluate and analyze your results. What wells presented a color change, and what carbon source was found on each of these wells? What does this tell you about your bacteria? Were there any wells in your Biolog plate that did not have any growth? What are some of the reasons for this? Ask yourself some of these questions when you receive your bacterial growth rate results!
+Write an analysis of your results; explain what these results mean, and whether this matches what was expected. Evaluate and analyze your results. What wells presented a color change, and what carbon source was found in each of those wells? What does this tell you about your bacteria? Were there any wells in your Biolog plate that did not have any growth? What are some of the reasons for this? Ask yourself some of these questions when you receive your bacterial growth rate results!
 
 ::: {.callout-note}
- Replace the note with your result analysis.
+Replace the note with your result analysis.
 :::
 
 ## Discussion
 
 - What are some advantages and disadvantages of using a multichannel pipette?
-
 - During the inoculation, describe how you ensure that you isolate a "pure culture." Why is a "pure culture" needed for this assay?
-
 - What is a turbidimeter, and why would measuring turbidity be important for this assay?
-
 - Why do we need to use bacteria grown on BUG plates rather than TSA plates?
-
 - How has your use of multichannels changed over the course of the semester? Why?
 
 ::: {.callout-note}
@@ -186,13 +192,9 @@ Replace the note with your discussion.
 :::
 
 ## Checklist Before Submission
+
 - [ ] All sections completed
 - [ ] Images pasted and labeled
 - [ ] Discussion questions answered
 - [ ] Reflection written
 - [ ] Notebook saved and pushed to GitHub
-
-
-
-
-

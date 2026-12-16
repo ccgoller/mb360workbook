@@ -2,7 +2,9 @@
 
 This appendix provides a consolidated checklist of supplies and reagents used across Modules 1 through 8.
 
-> **Download:** [PDF](appendix-supplies-reagents.pdf) | [Word](appendix-supplies-reagents.docx)
+::: {.content-visible when-format="html"}
+> **Download:** [Download Appendix A (PDF)](appendix-supplies-reagents.pdf) | [Download Appendix A (Word DOCX)](appendix-supplies-reagents.docx)
+:::
 
 ## Core Supplies and Equipment
 
@@ -12,11 +14,11 @@ This appendix provides a consolidated checklist of supplies and reagents used ac
 - Sterile pipette tips (appropriate volumes, preferably filtered)
 - Sterile reservoirs for multichannel loading
 - Sterile microcentrifuge tubes and culture tubes
-- DNA LoBind 1.5 ml microfuge tubes (Eppendorf)
+- DNA LoBind 1.5 mL microfuge tubes (Eppendorf)
 - Centrifuge and microcentrifuge
 - Vortex mixer
 - Shaking incubator for 30°C and 33°C incubation
-- Incubator for 30-33°C static cultures and plates
+- Incubator for 30–33°C static cultures and plates
 - 96-well microplates
 - Breathe-Easy breathable plate seals
 - Peg-lid biofilm assay plates
@@ -31,7 +33,7 @@ This appendix provides a consolidated checklist of supplies and reagents used ac
 ## Microbiology Media and Biological Materials
 
 - *Delftia acidovorans* isolates and comparison isolates
-- Tryptic Soy Agar (TSA) plates (Teknova or Hardy Diagnostics))
+- Tryptic Soy Agar (TSA) plates (Teknova or Hardy Diagnostics)
 - Tryptic Soy Broth (TSB) for liquid cultures (Teknova or Hardy Diagnostics)
 - Biolog Blood Universal Growth (BUG) agar
 - Biolog GEN III Microplates
@@ -58,7 +60,7 @@ This appendix provides a consolidated checklist of supplies and reagents used ac
 - New England Biolabs (NEB) Monarch gDNA Binding Buffer
 - New England Biolabs (NEB) Monarch wash buffers
 - New England Biolabs (NEB) Monarch gDNA Elution Buffer
-- Oxford Nanopore Technologies (ONT) Rapid Barcoding Kit (SQK-RBK114.24)reagents
+- Oxford Nanopore Technologies (ONT) Rapid Barcoding Kit (SQK-RBK114.24) reagents
 - ONT Flow Cells (FLO-MIN114) and associated reagents for sequencing runs
 
 ## Computational and Data Resources

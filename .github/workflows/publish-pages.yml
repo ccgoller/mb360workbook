@@ -29,6 +29,12 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: quarto install tinytex --no-prompt
 
+      - name: Install Roboto fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-roboto
+          ~/.TinyTeX/bin/*/tlmgr install roboto
+
       - name: Render site
         run: quarto render
         working-directory: workbook
@@ -37,12 +43,14 @@ jobs:
         run: quarto render slides
         working-directory: workbook
 
-      - name: Verify rendered slide decks
+      - name: Verify rendered slide decks and PDFs
         run: |
           set -e
           for module in 01 02 03 04 05 06 07 08; do
-            test -f "workbook/_book/slides/module-${module}-slides.html"
+            test -s "workbook/_book/slides/module-${module}-slides.html"
           done
+          test -s "workbook/_book/MB-360-Lab-Workbook.pdf"
+          test -s "workbook/_book/appendix-supplies-reagents.pdf"
 
       - name: Set up Pages
         uses: actions/configure-pages@v5

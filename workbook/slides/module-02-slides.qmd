@@ -129,11 +129,11 @@ Knowledge
 
 ## Methods: Liquid Culture Inoculation
 
-1. Label a 15 mL tube with isolate name, date, and group
-2. Add 5 mL sterile TSB
-3. Pick one well-isolated colony with a sterile loop
-4. Swirl the loop in the TSB to release the cells
-5. Cap loosely and incubate at **30 °C with shaking** (200–250 RPM) for 24–48 h
+1. Obtain sterile TSB and label three culture tubes (with date and your initials):
+   - **TSB Control**, **your isolate**, and ***Delftia acidovorans* SPH-1**
+2. Pick one well-isolated colony with a sterile loop and swirl in TSB (keep control sterile)
+3. Cap to the **first stop** so tubes jiggle slightly without coming off
+4. Incubate at **30 °C with shaking** for **24 hours**; compare with static growth next session
 
 ## Results & Discussion
 

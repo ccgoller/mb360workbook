@@ -85,26 +85,38 @@ Knowledge
 
 ## Methods: Pipetting Practice
 
-![Micropipette volume display for introductory pipetting practice.](../images/template/image7.png){fig-alt="Illustration of a micropipette with the volume display highlighted for reading the setting." style="max-height:280px; display:block; margin:0 auto;"}
+![Micropipette volume display for introductory pipetting practice.](../images/module-01/micropipette-volume-display.png){fig-alt="Illustration of a micropipette with the volume display highlighted for reading the setting." style="max-height:260px; display:block; margin:0 auto;"}
 
-- Add correct volume to each circle — keep drops within the circle
+- Add the correct volume to each circle — keep drops within the circle
 - Have each group member try at least two different volumes
 - Practice picking up the entire drop without leaving liquid behind
+- Compare several 5 µL drops and test four 4 µL additions (16 µL total recovery)
 
 ## Methods: Volume Challenge
 
-- Each group member attempts three volumes: 5 µL, 20 µL, and 100 µL
-- Repeat each volume three times and weigh each drop
-- Record mass (mg) in the data table; calculate accuracy and coefficient of variation
+- Use blue-, yellow-, and red-dyed water on the Pipette Practice Card (dots A–F)
+- **Mix at the first stop:** draw slowly and repeat until colors blend evenly
+- Finish by dispensing to the second stop and removing the tip cleanly
+- Execute transfers (**2–6 µL**) and calculate the final volume on each dot
+
+## Methods: Crystal Violet Serial Dilution
+
+![Serial dilution overview showing stepwise dilution from a concentrated starting sample.](../images/module-01/serial-dilution-overview.jpg){fig-alt="Diagram showing a serial dilution sequence from a concentrated source through progressively diluted samples." style="max-height:240px; display:block; margin:0 auto;"}
+
+- Add **50 µL water** across Row A of a 96-well microplate; add **50 µL crystal violet** to well A1
+- Mix gently at the first stop and transfer **50 µL** serially across A1 → A12 (1:2 dilution per step; discard final 50 µL)
+- Repeat for Rows B, C, and D across partners; add **100 µL water** to **H12** (negative control)
+- Compare rows visually and measure absorbance on the microplate reader
 
 ## Results & Discussion
 
-- Compare your gravimetric accuracy to the pipette specification (±2%)
-- Identify the volume where your group had the most and least variability
-- Discuss one adjustment you made to improve consistency
+- Inspect your completed practice card for bubbles, residual liquid, or air gaps
+- Compare predicted well shading against the observed color gradient in Rows A–D
+- Verify whether quantitative plate-reader absorbance matches your visual observations
 
 ## Reflection Questions
 
 1. Why is reproducibility important when setting up 96-well plate assays?
-2. Which pipette type works best for very small volumes (< 2 µL), and why?
-3. What did you include in your first ELN entry, and why does structure matter?
+2. What is the dilution factor per step in the 96-well crystal violet serial dilution?
+3. Did your plate-reader readings match your visual shading predictions, and why?
+

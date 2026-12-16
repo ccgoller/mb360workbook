@@ -58,5 +58,7 @@ August 1998 - May 2002
 ## Additional Links
 
 - [BSC 495: The Hidden World's Code](https://go.ncsu.edu/mycoed)
+- [About Camila Loyola (Teaching Assistant)](about-camila.qmd)
 - [GitHub Profile](https://github.com/ccgoller)
 - [LinkedIn Profile](https://linkedin.com/in/ccgoller)
+

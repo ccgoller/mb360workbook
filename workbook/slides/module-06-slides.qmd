@@ -71,7 +71,7 @@ Knowledge
 
 ## Background: Sequencing Pipeline
 
-![Nanopore sequencing and downstream analysis workflow.](../images/template/image4.png){fig-alt="Workflow diagram showing nanopore sequencing followed by basecalling, assembly, and genome exploration." style="max-height:280px; display:block; margin:0 auto;"}
+![Nanopore sequencing and downstream analysis workflow.](../images/module-06/nanopore-sequencing-analysis-workflow.png){fig-alt="Workflow diagram showing nanopore sequencing followed by basecalling, assembly, and genome exploration." style="max-height:280px; display:block; margin:0 auto;"}
 
 **NO-MISS extraction → Nanopore sequencing → BV-BRC assembly → SeqHub annotation**
 
@@ -84,29 +84,27 @@ Knowledge
 
 ## Methods: DNA Extraction
 
-1. Pellet 1.0 mL of culture in a DNA LoBind tube
-2. Resuspend in TE buffer with **lysozyme**
-3. Add **Proteinase K** and **RNase A**
-4. Add **CTAB buffer**; incubate at 56 °C for 30 minutes
-5. Combine lysate with Monarch gDNA Binding Buffer (2:1)
-6. Transfer lysate to a **Monarch gDNA Column**; centrifuge to bind DNA
-7. Wash with **Wash Buffer** (×2)
-8. Elute with **50 µL warm elution buffer** (pre-heated to 65 °C)
+1. Pellet 1.0 mL of culture in a DNA LoBind tube (`12,000 × g`, 1 min)
+2. Resuspend in 100 µL TE buffer with **10 µL lysozyme** (37 °C, 10 min)
+3. Add **10 µL Proteinase K** and **3 µL RNase A**; vortex
+4. Add **200 µL CTAB buffer**; incubate at **56 °C for 30 min**
+5. Mix 200 µL lysate with **400 µL Monarch gDNA Binding Buffer** (2:1)
+6. Bind on **Monarch Spin Column**; wash with **500 µL Wash Buffer** (×2, do not vortex)
+7. Elute with **100 µL warm elution buffer** (preheated to **60 °C**); pass eluate through column a second time
 
 ## Methods: DNA Quantification (Qubit)
 
-1. Prepare the Qubit working solution: **199 µL buffer + 1 µL reagent** per sample
-2. Add **198 µL** working solution to two standard tubes; add 2 µL of each standard
-3. Add **197 µL** working solution to the sample tube; add **3 µL** of your eluate
-4. Vortex all tubes; incubate 2 min in the dark
-5. Read on the Qubit fluorometer using the **dsDNA BR** or **HS** assay
-6. Record ng/µL concentration and calculate total yield
+1. Prepare **199 µL** of 1X Qubit **dsDNA HS Assay** mix per sample tube
+2. Add **1 µL** of eluted gDNA sample to the 199 µL working mix
+3. Mix and read on the Qubit fluorometer alongside calibration standards
+4. Record concentration (expected **~15–20 ng/µL**, DIN ~9)
+5. Store eluted DNA at **4 °C or -20 °C** until library preparation
 
 ## Results & Discussion
 
 - Record Qubit concentration and total DNA yield
-- Determine whether yield meets the sequencing threshold (≥ 400 ng total)
-- Note any low-yield samples and discuss likely causes (over-dilution, lysis inefficiency)
+- Verify ≥ **200 ng** DNA in **10 µL** for **SQK-RBK114** rapid barcoding library prep
+- Note any low-yield samples and discuss likely causes (incomplete lysis, column binding, or elution temperature)
 
 ## Reflection Questions
 

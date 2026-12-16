@@ -1,9 +1,18 @@
 # Module 8: Share Your Results
 
-:::{.slide-link}
+:::{.slide-link .content-visible when-format="html"}
 [View Slide Deck](slides/module-08-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 8 (opens in a new tab)"}
-[Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Labs for Module 8 (opens in a new tab)"}
+[Take Knowledge Check](knowledge-check-08.qmd){.btn .btn-outline aria-label="Take Knowledge Check for Module 8"}
+[Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Lab for Module 8 (opens in a new tab)"}
 :::
+
+## Overview
+
+Week 15 is the capstone module. Students design or repeat an experiment, analyze the results, and connect the final experiment back to the semester's genomic and phenotypic findings.
+
+Figure @fig-module8-capstone-banner provides a visual divider for the capstone week highlighting bacterial colonies streaked on agar.
+
+![Capstone module banner illustrating streaked bacterial colonies on agar. Created with BioRender.com.](images/template/image6.png){#fig-module8-capstone-banner fig-alt="Banner photo of bacterial colonies streaked across an agar plate."}
 
 ## Background
 
@@ -19,25 +28,29 @@ Successful completion requires full participation in the designed experiment, ca
 
 ## Learning Outcomes
 
-1. **List** safety considerations for working with microbial isolates. **(CO 3, 4, 5)** 🥼
-2. **Review** techniques, concepts, and experiments from the course. **(CO 3, 4, 5)** 🥼 
-3. **Practice** repeating experiments to improve consistency and reproducibility. **(CO 3, 4, 5)** 🥼 
-4. **Describe** the purpose, methods, and results of the experiment your team designs. **(CO 2, 3, 8,9)** 📁
-5. **Interpret** genomic data, including gene annotations and protein interaction predictions. **(CO 6, 7, 8)** 📈
-6. **Revise** the draft for your individual and group projects. **(CO 3, 9)** 🏅
-7. **Analyze** how this experiment contributes to your overall experimental goal. **(CO 1)** 🤔
+1. **List** safety considerations for working with microbial isolates. **(CO 3, 4, 5)**
+2. **Review** techniques, concepts, and experiments from the course. **(CO 3, 4, 5)**
+3. **Practice** repeating experiments to improve consistency and reproducibility. **(CO 3, 4, 5)**
+4. **Describe** the purpose, methods, and results of the experiment your team designs. **(CO 2, 3, 8, 9)**
+5. **Interpret** genomic data, including gene annotations and protein interaction predictions. **(CO 6, 7, 8)**
+6. **Revise** the draft for your individual and group projects. **(CO 3, 9)**
+7. **Analyze** how this experiment contributes to your overall experimental goal. **(CO 1)**
 
 ## Skills and Knowledge
 
 Completing this module will help you develop and practice the following skills and knowledge, which you can include in your curriculum vitae.
 
-&nbsp; **Skills:** This module helps you practice the following essential skills for research and experimental preparation and execution. After completing this lab, you will gain the following lab skills:
+### Skills
+
+This module helps you practice the following essential skills for research and experimental preparation and execution. After completing this lab, you will gain the following lab skills:
 
 ::: {.callout-note}
-Add Skills here.
+Add skills here.
 :::
 
-&nbsp; **Knowledge:** This module will also help you become familiar with the following important content in microbiology lab settings:
+### Knowledge
+
+This module will also help you become familiar with the following important content in microbiology lab settings:
 
 ::: {.callout-note}
 Add knowledge here.
@@ -62,12 +75,12 @@ Add knowledge here.
 
 #### After Lab
 
-- Wipe your station with 70% alcohol.
+- Wipe your station with 70% ethanol.
 - If you touched any personal items during the lab, wipe them with 70% ethanol before leaving.
 - Dispose of gloves in the main biohazard waste container.
 - Dispose of used petri dishes in the biohazard bin.
-- All liquids containing bacteria must be poured into a beaker for bleach decontamination (can be found on the blue bench paper by this sink labeled "liquid").
-- Glass tubes can be placed into a beaker (on the blue bench paper by this sink, labeled "glass").
+- All liquids containing bacteria must be poured into a beaker for bleach decontamination (found on the blue bench paper by the sink, labeled "liquid").
+- Glass tubes can be placed into a beaker (on the blue bench paper by the sink, labeled "glass").
 - All bacterial growth plates can be thrown away in the biohazard trash.
 - Return all reusable materials to our storage drawers.
 - Wipe down all surfaces with ethanol.
@@ -84,21 +97,21 @@ Replace the note with the description of the methods you used.
 
 ## Data/Results
 
-What results did you get, and what do they mean? Share your results! 
+What results did you get, and what do they mean? Share your results!
 
 ::: {.callout-note}
-Replace the note with your results, add images if applicable.
+Replace the note with your results; add images if applicable.
 :::
 
-### Result Analysis
+## Result Analysis
 
-Write an analysis of your results; explain what these results mean, and whether this matches what was expected
+Write an analysis of your results; explain what these results mean, and whether this matches what was expected.
 
 ::: {.callout-note}
 Replace the note with your result analysis.
 :::
 
-## Discussion 
+## Discussion
 
 1. What did you learn from exploring your genome assembly and annotation with BV-BRC and SeqHub?
 2. Were you able to conduct and repeat your proposed experiment at least once? Why or why not?
@@ -110,6 +123,7 @@ Replace the note with your discussion.
 :::
 
 ## Checklist Before Submission
+
 - [ ] All sections completed
 - [ ] Images pasted and labeled
 - [ ] Discussion questions answered

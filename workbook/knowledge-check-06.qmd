@@ -9,7 +9,12 @@ format:
 
 # Module 6 Knowledge Check {.unnumbered}
 
-This knowledge check covers the key learning outcomes from Module 6: Microbial Genome Sequencing. Test your understanding of DNA extraction, quantification, and preparation for sequencing.
+:::{.slide-link .content-visible when-format="html"}
+[Return to Module 6](module-06.qmd){.btn .btn-outline aria-label="Return to Module 6"}
+[View Slide Deck](slides/module-06-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 6 (opens in a new tab)"}
+:::
+
+This knowledge check covers the key learning outcomes from [Module 6: Microbial Genome Sequencing](module-06.qmd). Test your understanding of DNA extraction, quantification, and preparation for sequencing.
 
 ## Question 1: Purpose of DNA Extraction
 
@@ -80,4 +85,4 @@ Why do we extract DNA from liquid cultures rather than directly from agar plates
 - Practice extracting DNA from liquid cultures
 - Practice quantifying DNA using a Qubit fluorometer
 
-**Next Steps:** If you found any questions challenging, revisit the DNA extraction and quantification sections, and ensure your extraction protocol yields high-quality DNA.
+**Next Steps:** If you found any questions challenging, revisit the DNA extraction and quantification sections in [Module 6](module-06.qmd), and ensure your extraction protocol yields high-quality DNA.

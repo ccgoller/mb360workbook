@@ -1,8 +1,9 @@
 # Module 7: Data Analysis and Experimental Design
 
-:::{.slide-link}
+:::{.slide-link .content-visible when-format="html"}
 [View Slide Deck](slides/module-07-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 7 (opens in a new tab)"}
-[Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Labs for Module 7 (opens in a new tab)"}
+[Take Knowledge Check](knowledge-check-07.qmd){.btn .btn-outline aria-label="Take Knowledge Check for Module 7"}
+[Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Lab for Module 7 (opens in a new tab)"}
 :::
 
 ## Background
@@ -11,7 +12,7 @@ Students now use sequence data generated earlier in the course to compare isolat
 
 Figure @fig-module7-sequencing-overview is reused from the sequencing workflow to anchor where assembly, annotation, and comparative analysis fit into the broader pipeline.
 
-![Sequencing-analysis pipeline reused for genome assembly and comparative interpretation. Created with BioRender.com.](images/template/image4.png){#fig-module7-sequencing-overview fig-alt="Workflow diagram showing how sequencing data feed into genome assembly and annotation."}
+![Sequencing-analysis pipeline reused for genome assembly and comparative interpretation. Created with BioRender.com.](images/module-06/nanopore-sequencing-analysis-workflow.png){#fig-module7-sequencing-overview fig-alt="Workflow diagram showing how sequencing data feed into genome assembly and annotation."}
 
 ## Criteria for Success
 
@@ -19,32 +20,36 @@ Successful completion requires use of BV-BRC and SeqHub, careful documentation o
 
 ## Learning Outcomes
 
-1. **List** safety considerations for extracting DNA from microbial isolates. **(CO 3, 4, 5)** 🥼
-2. **Explain** the purpose of the bioinformatics tools and workflows used. **(CO 3, 4, 5)** 🥼
-3. **Discuss** the significance of genome assembly. **(CO 3, 4, 5)** 🥼 
-4. **Practice** using web-based bioinformatics tools. **(CO 3, 4, 5)** 🥼 
-5. **Practice** exploring genome assemblies and gene annotations. **(CO 3, 4, 5)** 🥼
-6. **Describe** the workflow for assembly of microbial genomes. **(CO 2, 3, 8,9)** 📁
-7. **Collect** data from genome sequencing. **(CO 6, 8)** 📈
-8. **Interpret** genomic data in the context of phenotypic analyses. **(CO 6, 7,8)** 📈
-9. **Revise** the draft for your individual and group projects. **(CO 3, 9)** 🏅
-10. **Analyze** how this experiment contributes to your overall experimental goal. **(CO 1)** 🤔
+1. **List** safety considerations for extracting DNA from microbial isolates. **(CO 3, 4, 5)**
+2. **Explain** the purpose of the bioinformatics tools and workflows used. **(CO 3, 4, 5)**
+3. **Discuss** the significance of genome assembly. **(CO 3, 4, 5)**
+4. **Practice** using web-based bioinformatics tools. **(CO 3, 4, 5)**
+5. **Practice** exploring genome assemblies and gene annotations. **(CO 3, 4, 5)**
+6. **Describe** the workflow for assembly of microbial genomes. **(CO 2, 3, 8, 9)**
+7. **Collect** data from genome sequencing. **(CO 6, 8)**
+8. **Interpret** genomic data in the context of phenotypic analyses. **(CO 6, 7, 8)**
+9. **Revise** the draft for your individual and group projects. **(CO 3, 9)**
+10. **Analyze** how this experiment contributes to your overall experimental goal. **(CO 1)**
 
 ## Skills and Knowledge
 
 Completing this module will help you develop and practice the following skills and knowledge, which you can include in your curriculum vitae.
 
-&nbsp; **Skills:** This module helps you practice the following essential skills for molecular biologists using sequencing technologies. You will learn to analyze sequence data using several tools. After completing this lab, you will gain the following lab skills:
+### Skills
+
+This module helps you practice the following essential skills for molecular biologists using sequencing technologies. You will learn to analyze sequence data using several tools. After completing this lab, you will gain the following lab skills:
 
 - Sequence read quality control (trimming/filtering) for long and short reads
 - Microbial genome assembly
 - Genome annotation and exploration
 
-&nbsp; **Knowledge:** This module will also help you become familiar with the following important content in microbial genomics lab settings:
+### Knowledge
+
+This module will also help you become familiar with the following important content in microbial genomics lab settings:
 
 - Understanding the steps required to assemble a microbial genome
 - Familiarity with tools for read trimming/filtering, assembly, annotation, and metabolic modeling
-- Understanding of cloud-based bioinformatics tool submission process
+- Understanding of cloud-based bioinformatics tool submission processes
 
 ## Procedures
 
@@ -54,75 +59,68 @@ This is a bioinformatics lab.
 
 ### Methods: Data Analysis
 
-1. Create a free [BV-BRC.org](https://www.bv-brc.org/) account. Share your username with your instructors: [BV-BRC Usernames](https://docs.google.com/spreadsheets/d/1lpaj0t5079yliPTzHsdgZJLTRco8sIU4es0Z-gK1eII/edit?usp=sharing). 
+1. Create a free [BV-BRC.org](https://www.bv-brc.org/) account. Share your username with your instructors via the [BV-BRC Usernames Spreadsheet](https://docs.google.com/spreadsheets/d/1lpaj0t5079yliPTzHsdgZJLTRco8sIU4es0Z-gK1eII/edit?usp=sharing).
 2. Access the sequences in our shared BV-BRC workspace.
 3. Obtain concatenated sequences for your isolate from the shared workspace.
-4. Follow the [Comprehensive Genome Analysis Service tutorial: Comprehensive Genome Analysis (CGA) Service | BV-BRC](https://www.bv-brc.org/docs/tutorial/comprehensive_genome_analysis/comprehensive_genome_analysis.html).
+4. Follow the [BV-BRC Comprehensive Genome Analysis Service Tutorial](https://www.bv-brc.org/docs/tutorial/comprehensive_genome_analysis/comprehensive_genome_analysis.html).
 5. Start a job to assemble and annotate your genome by:
 
-  i) Indicating the file(s) for your long-read Nanopore sequences (**single read**). If available, include the Nanopore data from each run.
-  
-  ii) Indicate the files for your paired Illumina sequences (**paired reads**). There should be R1 and R2 files for your isolate.
-  
-  iii) Leave the assembly parameters on **auto**.
+    a. Indicating the file(s) for your long-read Nanopore sequences (**single read**). If available, include the Nanopore data from each run.
+    b. Indicating the files for your paired Illumina sequences (**paired reads**). There should be R1 and R2 files for your isolate.
+    c. Leaving the assembly parameters on **auto**.
 
-6. Create an output folder in your BV-BRC workspace. Label the folder with your isolate’s name.
-7. **Submit the job on [bv-brc.org](https://www.bv-brc.org/).** 
-8. Wait… ~30 min to overnight, depending on server load and data used for assembly.
+6. Create an output folder in your BV-BRC workspace. Label the folder with your isolate's name.
+7. **Submit the job on [BV-BRC.org](https://www.bv-brc.org/).**
+8. Wait ~30 minutes to overnight, depending on server load and data used for assembly.
 9. Create a free [SeqHub](https://seqhub.org/) account.
-10. Upload the assembled genome FASTA file from [BV-BRC.org](https://www.bv-brc.org/) Comprehensive Genome Analysis Service to annotate and explore in SeqHub. 
+10. Upload the assembled genome FASTA file from the [BV-BRC.org](https://www.bv-brc.org/) Comprehensive Genome Analysis Service to annotate and explore in SeqHub.
 
 ### Methods: Genome Comparisons
 
-1. Use BV-BRC to compare your genome to others in the database. For this, use the **Similar Genome Finder** tool. Review the [tutorial](https://www.bv-brc.org/docs/tutorial/similar_genome_finder/similar_genome_finder.html) for this workflow. 
-2. Select your isolate’s genome.
+1. Use BV-BRC to compare your genome to others in the database. For this, use the **Similar Genome Finder** tool. Review the [Similar Genome Finder tutorial](https://www.bv-brc.org/docs/tutorial/similar_genome_finder/similar_genome_finder.html) for this workflow.
+2. Select your isolate's genome.
 3. Run the workflow and compare results using Reference and Representative Genomes and all Public Genomes.
-4. Save your results and pie chart images. 
+4. Save your results and pie chart images.
 5. Record the similar genomes you identified:
 
 ::: {.callout-note}
 Replace the note with your identified genomes.
 :::
 
-6. Use the Genome Alignment tool to compare your isolate’s genome to one or more similar genomes you identified in the previous step. Review the [tutorial](https://www.bv-brc.org/docs/tutorial/genome_alignment/genome_alignment.html) for this tool.
+6. Use the Genome Alignment tool to compare your isolate's genome to one or more similar genomes you identified in the previous step. Review the [Genome Alignment tutorial](https://www.bv-brc.org/docs/tutorial/genome_alignment/genome_alignment.html) for this tool.
 
 ### Methods: Annotation Review and Genome Exploration
 
 1. Use the results from the **BV-BRC Comprehensive Genome Analysis** service to review the annotation results.
 2. Select the **annotation report** and review the findings.
-3. Record the number of coding sequences (CDS) and other features found for your discussion. 
-4. Record the top functional assignments of the genes identified. 
+3. Record the number of coding sequences (CDS) and other features found for your discussion.
+4. Record the top functional assignments of the genes identified:
 
-  i) What metabolic properties are most abundant? Record for your Discussion section.
-  
-  ii) How do these findings relate to your Biolog GEN III phenotypic data? Record for your Discussion section.
- 
+    a. What metabolic properties are most abundant? Record for your Discussion section.
+    b. How do these findings relate to your Biolog GEN III phenotypic data? Record for your Discussion section.
+
 5. Review the CGA report and note whether plasmids or antibiotic resistance genes were identified.
 
 ### Methods: Genome Exploration with SeqHub
 
 1. Create a free SeqHub account.
-2. Review the features of this tool: [Documentation](https://seqhub.org/faq) & [Video](youtube.com/watch?v=H50FSLYy0CQ&feature=youtu.be) (7 min).
-3. Find  the FASTA file for your genome in BV-BRC and download it.
+2. Review the features of this tool: [SeqHub FAQ Documentation](https://seqhub.org/faq) and [SeqHub Tutorial Video](https://www.youtube.com/watch?v=H50FSLYy0CQ) (7 min).
+3. Find the FASTA file for your genome in BV-BRC and download it.
 4. Upload the FASTA file to SeqHub.
 5. Explore the genome considering:
 
-  i) Low-confidence annotations. What are they? Are they novel genes?
-  
-  ii) Hypothetical genes. What could they do? Are they similar to other sequences? 
-  
-  iii) Predicted Protein Interactions (PPI) tool. Are there protein interactions that are intriguing and could support your research question?
-  
-  iv) AI Agent. What questions can you ask the agent to learn about the genomic potential of your isolate?
-  
-  v) Protein Folding. Are there proteins of interest that could be folded?
+    a. Low-confidence annotations: What are they? Are they novel genes?
+    b. Hypothetical genes: What could they do? Are they similar to other sequences?
+    c. Predicted Protein Interactions (PPI) tool: Are there protein interactions that are intriguing and could support your research question?
+    d. AI Agent: What questions can you ask the agent to learn about the genomic potential of your isolate?
+    e. Protein Folding: Are there proteins of interest that could be folded?
 
-6. Use the (AI) agent to help you understand and search for genes.
-7. Which genes of interest did you identify? Why are they intriguing? Keep these answers in mind when writing your **discussion section**.
+6. Use the AI agent to help you understand and search for genes.
+7. Which genes of interest did you identify? Why are they intriguing? Keep these answers in mind when writing your **Discussion** section.
 
-## Data/ Results 
+## Data/Results
 
-Include any tables, figures, images that you’ve generated from your data: 
+Include any tables, figures, and images that you've generated from your data:
 
 ::: {.callout-note}
 Replace the note with your results; add images if applicable.
@@ -136,27 +134,22 @@ Explain how your isolate differs from the SPH-1 reference, how well the genomic 
 Replace the note with your result analysis.
 :::
 
-## Discussion 
+## Discussion
 
-- How did BV-BRC assemble your genome? How “good” was your assembly? 
-Hint: review the Assembly results folder from BV-BRC and note the number of contigs, their sizes, and any other relevant information.
-
-- What factors can affect the quality of the assembled genome? Compared to other isolates sequenced, is your genome larger? 
-
-- Apart from research, what other applications are there for gene prediction and annotation? 
-
-- What can the Predicted Protein Interactions (PPI) network contribute to your research? 
-
-- Identify at least one change made to the lab protocol, whether intentional or accidental (e.g., wrong amount of reagent used, contamination, etc). How did, or could, this change/accident impact your final results?
+- How did BV-BRC assemble your genome? How "good" was your assembly? Hint: review the Assembly results folder from BV-BRC and note the number of contigs, their sizes, and any other relevant information.
+- What factors can affect the quality of the assembled genome? Compared to other isolates sequenced, is your genome larger?
+- Apart from research, what other applications are there for gene prediction and annotation?
+- What can the Predicted Protein Interactions (PPI) network contribute to your research?
+- Identify at least one change made to the lab protocol, whether intentional or accidental (e.g., wrong amount of reagent used, contamination, etc.). How did, or could, this change or accident impact your final results?
 
 ::: {.callout-note}
 Replace the note with your discussion.
 :::
 
 ## Checklist Before Submission
+
 - [ ] All sections completed
 - [ ] Images pasted and labeled
 - [ ] Discussion questions answered
 - [ ] Reflection written
 - [ ] Notebook saved and pushed to GitHub
-

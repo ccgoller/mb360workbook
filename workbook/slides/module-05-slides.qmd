@@ -87,15 +87,13 @@ Questions this module addresses:
 
 ## Methods: Day of the Lab
 
-![Cerillo Duet co-culture layout with isolate-only, control, and co-culture conditions.](../images/module-05/cerillo-duet-coculture-layout.png){fig-alt="Diagram of a Cerillo Duet co-culture plate with paired chambers for controls and co-culture conditions." style="max-height:220px; display:block; margin:0 auto;"}
+![Cerillo Duet co-culture layout with isolate-only, control, and co-culture conditions.](../images/module-05/cerillo-duet-coculture-layout.png){fig-alt="Diagram of a Cerillo Duet co-culture plate with paired chambers for isolate-only controls, SPH-1 comparison controls, and co-culture conditions." style="max-height:210px; display:block; margin:0 auto;"}
 
-1. Dilute overnight culture 1:1000 into fresh TSB
-2. Add 800 µL diluted culture to triplicate isolate-only wells
-3. Add 800 µL diluted *Delftia* SPH-1 to triplicate co-culture wells
-4. Add 800 µL fresh TSB to triplicate negative-control wells
-5. Assemble Duet inserts; seat them securely in the co-culture wells
-6. Seal the plate with a breathable membrane seal
-7. Load into the plate reader at **30 °C** with continuous shaking; read **OD600** every 30 min for **48 h**
+1. Dilute overnight culture **1:1000** into fresh TSB (**10 µL** in **10 mL** TSB)
+2. **Isolate-only growth controls:** pipette **800 µL** diluted isolate into one chamber + **800 µL** fresh TSB into the adjacent paired chamber (triplicate)
+3. **Co-culture assays:** pipette **800 µL** diluted isolate into one chamber + **800 µL** 1:1000-diluted *Delftia acidovorans* SPH-1 into the adjacent paired chamber (triplicate)
+4. Seal the co-culture wells with sealing tape; incubate with shaking at **30 °C** for **24–48 h**
+5. Record **OD600** every **5 min** across biological replicates
 
 ## Results & Discussion
 

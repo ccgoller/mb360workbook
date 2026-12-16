@@ -1,114 +1,118 @@
 # Module 5: Microbial Interactions
 
-:::{.slide-link}
+:::{.slide-link .content-visible when-format="html"}
 [View Slide Deck](slides/module-05-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 5 (opens in a new tab)"}
-[Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Labs for Module 5 (opens in a new tab)"}
+[Take Knowledge Check](knowledge-check-05.qmd){.btn .btn-outline aria-label="Take Knowledge Check for Module 5"}
+[Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Lab for Module 5 (opens in a new tab)"}
 :::
 
 ## Background
 
-After characterizing individual growth and metabolism, this module asks how isolates behave in the presence of other organisms. The Cerillo Duet co-culture platform [@cerillo_duet] allows isolates to grow in adjacent chambers separated by a membrane that permits exchange of metabolites without direct mixing of cells. Defined pairs of bacteria, including *D. acidovorans* SPH-1, have long been used to study how metabolic exchange shapes community function [@schleheck2004sph1].
+After characterizing individual growth and metabolism, this module asks how isolates behave in the presence of other organisms. The Cerillo Duet co-culture platform [@cerillo_duet] allows isolates to grow in adjacent chambers separated by a membrane that permits exchange of metabolites without direct mixing of cells. Defined pairs of bacteria, including *Delftia acidovorans* SPH-1, have long been used to study how metabolic exchange shapes community function [@schleheck2004sph1].
 
-## Criteria for success 
+## Criteria for Success
 
 As scientists, we should strive for specificity and accuracy. To complete this module, you will need to participate in the in-lab activities, complete the co-culture assay setup tasks, obtain data to analyze, and complete your lab entry as described.
 
 ## Learning Outcomes
 
-1. **List** safety considerations for propagating microbes. **(CO 3, 4, 5)** 🥼
-2. **Explain** the purpose of the Duet wells/plates and co-culture assays. **(CO 3, 4, 5)** 🥼
-3. **Discuss** the significance of microbial fluid interactions. **(CO 3, 4, 5)** 🥼 
-4. **Practice** diluting cultures to a desired value. **(CO 3, 4, 5)** 🥼 
-5. **Practice** consistently seeding wells without contamination. **(CO 3, 4, 5)** 🥼
-6. **Describe** the purpose, methods, and preliminary results of your Duet Co-culture experiments. **(CO 3, 8, 2,9)** 📁
-7. **Collect** co-culture growth data. **(CO 6, 8)** 📈
-8. **Interpret** growth data from Duet co-culture plates. **(CO 8, 6,7)** 📈
-9. **Revise** the draft for your individual and group projects. **(CO 3, 9)** 🏅
-10. **Analyze** how this experiment contributes to your overall experimental goal. **(CO 1)** 🤔
+1. **List** safety considerations for propagating microbes. **(CO 3, 4, 5)**
+2. **Explain** the purpose of the Duet wells/plates and co-culture assays. **(CO 3, 4, 5)**
+3. **Discuss** the significance of microbial fluid interactions. **(CO 3, 4, 5)**
+4. **Practice** diluting cultures to a desired value. **(CO 3, 4, 5)**
+5. **Practice** consistently seeding wells without contamination. **(CO 3, 4, 5)**
+6. **Describe** the purpose, methods, and preliminary results of your Duet co-culture experiments. **(CO 2, 3, 8, 9)**
+7. **Collect** co-culture growth data. **(CO 6, 8)**
+8. **Interpret** growth data from Duet co-culture plates. **(CO 6, 7, 8)**
+9. **Revise** the draft for your individual and group projects. **(CO 3, 9)**
+10. **Analyze** how this experiment contributes to your overall experimental goal. **(CO 1)**
 
 ## Skills and Knowledge
 
 Completing this module will help you develop and practice the following skills and knowledge, which you can include in your curriculum vitae.
 
-&nbsp; **Skills:** This module helps you practice the following essential skills for safe and effective lab work with microbial isolates. Additionally, you will learn to generate, visualize, and analyze bacterial co-culture data. After completing this lab, you will gain the following lab skills:
+### Skills
+
+This module helps you practice the following essential skills for safe and effective lab work with microbial isolates. Additionally, you will learn to generate, visualize, and analyze bacterial co-culture data. After completing this lab, you will gain the following lab skills:
 
 - Lab safety and proper personal protective equipment (PPE)
-- Proper use of Cerillo’s vertical membrane co-culture and pipettors
+- Proper use of Cerillo's vertical membrane co-culture system and pipettors
 - Analysis of growth data for co-cultures
 
-&nbsp; **Knowledge:** This module will also help you become familiar with the following important content in microbial genomics lab settings:
+### Knowledge
 
-- Understanding PPE requirements for microbial work.
-- Familiarity with co-cultures and growth assessment.
-- Understanding microbial interactions. 
+This module will also help you become familiar with the following important content in microbial genomics lab settings:
 
+- Understanding PPE requirements for microbial work
+- Familiarity with co-cultures and growth assessment
+- Understanding microbial interactions
 
 ## Procedures
 
 ### Lab Safety
 
 #### Before Lab
+
 - Wear the correct PPE (lab coat, goggles, and gloves).
 - Wipe the lab bench with 70% ethanol.
 - Before working with microorganisms, carefully wipe pipettors with 70% ethanol.
 
 #### During Lab
+
 - Treat all tips as potential biohazards.
 - Remove your PPE if you are leaving the lab (water/bio break).
 - Discard samples and disposable lab items in the correct trash bins.
 - Try to keep personal items (computers, phones, etc.) usage to a minimum.
 
-#### After Lab: 
-- Wipe your station with 70% alcohol.
+#### After Lab
+
+- Wipe your station with 70% ethanol.
 - If you touched any personal items during the lab, wipe them with 70% ethanol before leaving.
 - Dispose of gloves in the main biohazard waste container.
 - Dispose of used petri dishes in the biohazard bin.
-- All liquids containing bacteria must be poured into a beaker for bleach decontamination (can be found on the blue bench paper by this sink labeled "liquid").
-- Glass tubes can be placed into a beaker (on the blue bench paper by this sink, labeled "glass").
+- All liquids containing bacteria must be poured into a beaker for bleach decontamination (found on the blue bench paper by the sink, labeled "liquid").
+- Glass tubes can be placed into a beaker (on the blue bench paper by the sink, labeled "glass").
 - All bacterial growth plates can be thrown away in the biohazard trash.
 - Return all reusable materials to our storage drawers.
 - Wipe down all surfaces with ethanol.
 - Remove PPE.
 - Wash your hands.
 
-#### Methods
+### Methods: What Was Prepared in Advance
 
-What Was Prepared in Advance:
+1. Start an overnight culture of your isolate in Tryptic Soy Broth (TSB, 2.5 mL per tube) by using a sterile loop to obtain one colony from an agar plate and inoculate TSB.
+2. Incubate with shaking at 30°C overnight.
 
-1. Start an overnight culture of your isolate in Tryptic Soy Broth (TSB, 2.5 mL per tube) by using a sterile loop to obtain one colony from an agar plate and inoculate TSB. 
-2. Incubate with shaking at 30°C overnight. 
+### Methods: Day of the Lab
 
-#### Methods: Day of the Lab
+Figure @fig-module5-duet-layout maps the isolate-only, control/comparison, and co-culture conditions across the Cerillo Duet platform.
 
-Figure @fig-module5-duet-layout maps the isolate-only, control, and co-culture conditions across the Cerillo Duet platform.
+![Cerillo Duet co-culture layout with isolate-only, control, and co-culture conditions. Created with BioRender.com.](images/module-05/cerillo-duet-coculture-layout.png){#fig-module5-duet-layout fig-alt="Diagram of a Cerillo Duet co-culture plate with paired chambers for isolate-only controls, SPH-1 comparison controls, and isolate plus SPH-1 co-culture conditions."}
 
-![Cerillo Duet co-culture layout with isolate-only, control, and co-culture conditions. Created with BioRender.com.](images/template/image14.png){#fig-module5-duet-layout fig-alt="Diagram of a Cerillo Duet co-culture plate with paired chambers for controls and co-culture conditions."}
+1. Obtain your liquid culture and dilute it **1:1000** into fresh Tryptic Soy Broth in a 15 mL tube with 10 mL of TSB.
 
-3. Obtain your liquid culture and dilute it **1:1000** into fresh Tryptic Soy Broth in a 15 mL tube with 10 mL of TSB. 
+    a. For a 1:1000 dilution, you will need **10 mL** of TSB and **10 µL** of liquid culture.
 
-  i) For a 1:1000 dilution, you will need 10 mL of TSB and 10 µL **of liquid culture.** 
+2. Carefully pipette **800 µL** of your diluted culture into one chamber of triplicate paired Duet wells.
 
-4. Carefully pipette **800 µl of your diluted culture** into triplicate wells. 
+    a. Add **800 µL** of fresh **TSB** to the adjacent chamber across the membrane. These serve as your **isolate-only growth controls** (with corresponding **SPH-1 + TSB** control/comparison pairs arranged as shown in Figure @fig-module5-duet-layout).
 
-  i) Add **800 µl of TSB** to the adjacent wells. These will be your growth controls.
+3. Carefully pipette **800 µL** of your diluted culture into one chamber of triplicate paired Duet wells.
 
-5. Carefully pipette **800 µl of your diluted culture** into triplicate wells.
+    a. Add **800 µL** of **1:1000-diluted *Delftia acidovorans* SPH-1** to the adjacent chamber across the membrane. These serve as your **co-culture experimental assays**.
 
-  i) Add **800 µL of 1:1000-diluted SPH-1.** These will be your **co-culture experimental assays.**
+4. Work carefully to prevent cross-contamination between wells.
+5. Once all wells are prepared, carefully seal the co-culture plate with sealing tape.
+6. Incubate with shaking at 30°C for 24–48 hours.
+7. Optical density (OD) measurements at 600 nm are recorded every 5 minutes. All experiments are conducted in triplicate, with biological replicates.
+8. Obtain your data to plot and analyze growth curves.
 
-6. Work carefully to prevent cross-contamination of wells.
+## Data/Results
 
-7. Once all wells are prepared, carefully seal the co-culture wells with sealing tape.
-8. Incubate with shaking at 30°C for 24-48 hours. 
-9. OD measurements were recorded at 600 nm every 5 minutes. All experiments will be conducted in triplicate, with biological replicates.
-10. Obtain your data to plot and analyze growth curves.
-
-## Data/ Results 
-
-Paste a picture of your plate and any figures or images generated from your data: 
+Paste a picture of your plate and any figures or images generated from your data:
 
 ::: {.callout-note}
-Replace the note with your results, add images if applicable.
+Replace the note with your results; add images if applicable.
 :::
 
 ## Result Analysis
@@ -119,19 +123,18 @@ Compare isolate-only growth to co-culture growth. Explain whether the second org
 Replace the note with your result analysis.
 :::
 
-## Discussion 
+## Discussion
 
 - In which ways are co-cultures beneficial for research? Think about what co-cultures can tell us about an organism and its interactions with others.
-
-- What factors can affect the growth of an organism? If your organism thrived in co-culture, what kind of beneficial metabolites might be diffusing across that membrane to help it thrive? If your organism did not thrive in co-culture, what metabolites/resources might be shared between both organisms? 
-
-- Identify at least one change made to the lab protocol, whether intentional or accidental (e.g., wrong amount of reagent used, contamination, etc). How did, or could, this change/accident impact your final results?
+- What factors can affect the growth of an organism? If your organism thrived in co-culture, what kind of beneficial metabolites might be diffusing across that membrane to help it thrive? If your organism did not thrive in co-culture, what metabolites or resources might be shared or competed for between both organisms?
+- Identify at least one change made to the lab protocol, whether intentional or accidental (e.g., wrong amount of reagent used, contamination, etc.). How did, or could, this change or accident impact your final results?
 
 ::: {.callout-note}
 Replace the note with your discussion.
 :::
 
 ## Checklist Before Submission
+
 - [ ] All sections completed
 - [ ] Images pasted and labeled
 - [ ] Discussion questions answered
