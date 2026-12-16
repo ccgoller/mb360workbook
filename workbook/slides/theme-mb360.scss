@@ -52,6 +52,7 @@ $borderRadius: 10px;
 }
 
 .reveal .slides section {
+  box-sizing: border-box;
   padding: 0.35rem 0.9rem;
 }
 
@@ -201,7 +202,8 @@ $borderRadius: 10px;
 
 .reveal h3 {
   color: $mb360-primary-bright;
-  margin-top: 0.9em;
+  margin-top: 0.45em;
+  margin-bottom: 0.25em;
 }
 
 .reveal h4 {

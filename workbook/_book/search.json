@@ -1,0 +1,1698 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "MB 360 Lab Workbook",
+    "section": "",
+    "text": "MB 360 ELN Workbook\nThis Quarto book reorganizes the MB 360 schedule and ELN outline into eight modules that follow the flow of the course from basic lab technique to final project design. The course is structured as a course-based undergraduate research experience (CURE) (Auchincloss et al. 2014).\nRecommended background: Prior or current enrollment in MB 352 or MB 354.",
+    "crumbs": [
+      "MB 360 ELN Workbook"
+    ]
+  },
+  {
+    "objectID": "index.html#course-outcomes",
+    "href": "index.html#course-outcomes",
+    "title": "MB 360 Lab Workbook",
+    "section": "Course Outcomes",
+    "text": "Course Outcomes\nUpon completion of this course, students will be able to:\n\nCO 1: Formulate meaningful and testable scientific questions and hypotheses\nCO 2: Design experimental tests to answer scientific questions, including appropriate controls and variable manipulation\nCO 3: Create detailed experimental plans\nCO 4: Design and prepare all materials required to carry out an experimental plan\nCO 5: Carry out experiments according to plan\nCO 6: Collect and critically interpret experimental data\nCO 7: Use data interpretation to refine or formulate new scientific questions or hypotheses\nCO 8: Maintain an appropriate and organized laboratory notebook\nCO 9: Summarize work and communicate findings through written and oral presentations",
+    "crumbs": [
+      "MB 360 ELN Workbook"
+    ]
+  },
+  {
+    "objectID": "index.html#how-to-use-this-book",
+    "href": "index.html#how-to-use-this-book",
+    "title": "MB 360 Lab Workbook",
+    "section": "How To Use This Book",
+    "text": "How To Use This Book\nEach module is structured as a working lab-book chapter with the same core parts:\n\npurpose and learning outcomes\nskills and knowledge\ntask and criteria for success\nbackground and procedures\nresults, analysis, and discussion prompts",
+    "crumbs": [
+      "MB 360 ELN Workbook"
+    ]
+  },
+  {
+    "objectID": "index.html#module-sequence",
+    "href": "index.html#module-sequence",
+    "title": "MB 360 Lab Workbook",
+    "section": "Module Sequence",
+    "text": "Module Sequence\n\nModule 1: Getting Started — Lab safety, pipetting, and serial dilutions (Knowledge Check 1| Module 1 Slides)\nModule 2: Microbial Propagation — Plate streaking and liquid cultures (Knowledge Check 2| Module 2 Slides)\nModule 3: Microbial Growth Curves — Strain comparisons and biofilms (Knowledge Check 3| Module 3 Slides)\nModule 4: Microbial Metabolism — Biolog GEN III characterization (Knowledge Check 4| Module 4 Slides)\nModule 5: Microbial Interactions — Isolate co-culture (Knowledge Check 5| Module 5 Slides)\nModule 6: Microbial Genome Sequencing — DNA isolation, quantification, and sequencing (Knowledge Check 6| Module 6 Slides)\nModule 7: Data Analysis and Experimental Design — Assembly, annotation, and interpretation (Knowledge Check 7| Module 7 Slides)\nModule 8: Share Your Results — Final experiment planning, execution, and reflection (Knowledge Check 8| Module 8 Slides)",
+    "crumbs": [
+      "MB 360 ELN Workbook"
+    ]
+  },
+  {
+    "objectID": "index.html#notes",
+    "href": "index.html#notes",
+    "title": "MB 360 Lab Workbook",
+    "section": "Notes",
+    "text": "Notes\nThe chapters preserve the structure of the source outline while adapting it to a cleaner Quarto book format. Module 8 remains intentionally open-ended because it is designed for student-defined experiments.\n\n\n\n\nAuchincloss, Lisa Corwin, Sandra L. Laursen, Janet L. Branchaw, et al. 2014. “Assessment of Course-Based Undergraduate Research Experiences: A Meeting Report.” CBE—Life Sciences Education 13 (1): 29–40. https://doi.org/10.1187/cbe.14-01-0004.",
+    "crumbs": [
+      "MB 360 ELN Workbook"
+    ]
+  },
+  {
+    "objectID": "module-01.html",
+    "href": "module-01.html",
+    "title": "Module 1: Getting Started",
+    "section": "",
+    "text": "Overview\nView Slide Deck Take Knowledge Check Open Virtual Lab\nWeek 1 focuses on safe lab practice, pipetting fundamentals, and the first ELN entries for MB 360. Students review lab safety, practice using micropipettes, and document results in a way that prepares them for the rest of the course.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Module 1: Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "module-01.html#purpose",
+    "href": "module-01.html#purpose",
+    "title": "Module 1: Getting Started",
+    "section": "Purpose",
+    "text": "Purpose\nThe goal of this module is to prepare you to work safely and efficiently in the lab. You will review safety procedures for the teaching labs in Thomas Hall, use personal protective equipment correctly, and practice working with mechanical micropipettors and electronic multichannel pipettes.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Module 1: Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "module-01.html#learning-outcomes",
+    "href": "module-01.html#learning-outcomes",
+    "title": "Module 1: Getting Started",
+    "section": "Learning Outcomes",
+    "text": "Learning Outcomes\n\nList the personal protective equipment needed for MB 360.\nIdentify the features of the mechanical pipettes used in the course.\nExplain how streak plating helps dilute bacteria.\nDescribe the advantages of electronic and multichannel pipettes.\nCreate a lab entry in the ELN system.\nCollect and interpret pipetting data.\nCreate a team charter and communication plan.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Module 1: Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "module-01.html#skills-and-knowledge",
+    "href": "module-01.html#skills-and-knowledge",
+    "title": "Module 1: Getting Started",
+    "section": "Skills and Knowledge",
+    "text": "Skills and Knowledge\n\nSkills\n\nFollow basic safety precautions in a laboratory with live bacterial organisms.\nTransfer a range of liquid volumes reproducibly with pipettors.\nDocument protocols, observations, and results in an ELN.\nInterpret variability in pipetting performance.\n\n\n\nKnowledge\n\nPipettor types and their volume ranges.\nPPE expectations for microbial work.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Module 1: Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "module-01.html#task",
+    "href": "module-01.html#task",
+    "title": "Module 1: Getting Started",
+    "section": "Task",
+    "text": "Task\nReview the background and procedures before lab. During class, work with your lab partner to complete the pipetting activities, document all observations, and record any changes you made during the session.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Module 1: Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "module-01.html#criteria-for-success",
+    "href": "module-01.html#criteria-for-success",
+    "title": "Module 1: Getting Started",
+    "section": "Criteria for Success",
+    "text": "Criteria for Success\nSuccessful completion requires active participation in the in-lab activities, completion of the pipetting exercises, collection of usable data, and a complete ELN entry with results and reflection.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Module 1: Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "module-01.html#background",
+    "href": "module-01.html#background",
+    "title": "Module 1: Getting Started",
+    "section": "Background",
+    "text": "Background\nThe course uses teaching labs in Thomas Hall and focuses on work with Delftia acidovorans (Wen et al. 1999). Because environmental isolates may be naturally antibiotic-resistant, all work should minimize exposure and maintain good containment practices.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Module 1: Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "module-01.html#procedures",
+    "href": "module-01.html#procedures",
+    "title": "Module 1: Getting Started",
+    "section": "Procedures",
+    "text": "Procedures\n\nLab Safety\n\nTreat all tips as potential biohazards.\nClean the bench before and after each session with 70% ethanol.\nDispose of cultures and plates using the designated biohazard procedures.\n\n\n\nMethods: Practice Micropipetting With the Pipette Practice Card\nFigure Figure 1.1 shows the micropipette volume display students should learn to read before beginning the practice-card exercise.\n\n\n\n\n\n\nFigure 1.1: Micropipette volume display used for introductory pipetting practice. Created with BioRender.com.\n\n\n\n\nAdd the correct amount of liquid to each circle and keep each drop within the circle.\nHave each group member try at least two different volumes.\nPractice picking up the entire drop without leaving liquid behind.\nPipette several 5 µL drops and compare them for consistency.\nCombine four 4 µL additions into a single spot, predict the total volume, then test whether you can recover it fully.\n\n\n\nMethods: Volume Challenge\nYour instructor will provide blue-, yellow-, and red-dyed water. Use the Pipette Practice Card to complete the transfer-and-mixing exercise.\n\nMixing With a Micropipette\n\nWhen adding a second liquid to a dot, press only to the first stop.\nRelease slowly to draw the same volume back up.\nRepeat until the colors are mixed evenly.\nFinish by pressing to the second stop and removing the tip cleanly.\n\n\n\nInstructions\n\nAdd 13.5 µL of blue dye to dot A.\nAdd 17.5 µL of yellow dye to dot C.\nAdd 17 µL of red dye to dot E.\nTransfer 2 µL from dot A to dot F.\nTransfer 4.5 µL from dot C to dot B.\nTransfer 3 µL from dot E to dot D.\nCalculate the volume now present on each dot.\nMix 6 µL from dot E into dot F.\nMix 3.5 µL from dot A into dot B.\nMix 5 µL from dot C into dot D.\n\n\n\n\nProtocol Notes\nRecord any mistakes, deviations, or adjustments made during the experiment.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Module 1: Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "module-01.html#results",
+    "href": "module-01.html#results",
+    "title": "Module 1: Getting Started",
+    "section": "Results",
+    "text": "Results\nPaste a picture of the completed card and annotate it, or add written notes describing your observations.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Module 1: Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "module-01.html#result-analysis",
+    "href": "module-01.html#result-analysis",
+    "title": "Module 1: Getting Started",
+    "section": "Result Analysis",
+    "text": "Result Analysis\nExplain what the results show, whether the liquid transfers matched expectations, and what they suggest about your current pipetting precision.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Module 1: Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "module-01.html#discussion-questions",
+    "href": "module-01.html#discussion-questions",
+    "title": "Module 1: Getting Started",
+    "section": "Discussion Questions",
+    "text": "Discussion Questions\n\nDid you make bubbles while mixing? What caused them?\nWas any liquid left on the card or was there air space in the pipette tip after transfer?\nBased on your results, how would you rate your pipetting skill?",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Module 1: Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "module-01.html#serial-dilutions",
+    "href": "module-01.html#serial-dilutions",
+    "title": "Module 1: Getting Started",
+    "section": "Serial Dilutions",
+    "text": "Serial Dilutions\n\nPurpose\nPractice accurate small-volume pipetting while learning how serial dilutions work.\n\n\nBackground\nYou will conduct independent research projects using Delftia acidovorans isolates (Wen et al. 1999). For these experiments (and for many future experiments in more advanced laboratory classes and independent research experiences), it is critical that you can pipette small volumes of liquid accurately and precisely. Without this skill, your data will not be reproducible.\nSerial dilution is the stepwise dilution of a solution with a known concentration. For example, in Figure Figure 1.2, a solution (“Original inoculum”, a concentrated bacterial culture) is being serially diluted 5 times. In the serial dilution shown, each tube is initially filled with 9 mL of “broth” (a liquid medium used for microbial cultures). In this experiment, the “broth” is our diluent — the liquid being used to dilute our solution. Next, 1 mL of the concentrated original inoculum is added to the first tube. The total volume of liquid in this tube is 10 mL (9 mL broth + 1 mL inoculum). Thus, the concentration of the solution in this tube is 1/10 of the concentration in the original inoculum (1 mL original inoculum / 10 mL total volume). After the solution in this tube is mixed well, 1 mL is removed and transferred to the next tube. The concentration of the solution in the second tube is now 1/10 of that in the first tube, and 1/100 of that in the original inoculum. For this reason, we would refer to the worked example shown as a 1:10 serial dilution. Note that we use the same dilution factor for every dilution in the series — that is, each time we dilute by a factor of 10, and after five dilutions, the concentration of our last tube is 1/105, or 1/100,000.\nIn this module, you will perform a 1:2 (two-fold) serial dilution of crystal violet in a 96-well plate (transferring 50 µL into 50 µL of water at each step) to connect pipetting technique to the logic of dilution.\nFigure Figure 1.2 summarizes the repeated-transfer logic underlying the serial dilution workflow.\n\n\n\n\n\n\nFigure 1.2: Serial dilution overview showing stepwise dilution from a concentrated starting sample. Created with BioRender.com.\n\n\n\n\n\nProtocol\nUse Figure Figure 1.3 to plan the first rows of the microplate before starting the transfers.\n\n\n\n\n\n\nFigure 1.3: Top rows of a 96-well microplate used to plan the serial dilution setup. Created with BioRender.com.\n\n\n\nToday, you will be performing a serial dilution of crystal violet (a purple dye). Instead of tubes, you will perform your dilutions in a 96-well microplate. This is a small, clear plastic plate with 8 rows of 12 small wells (96 wells total). Each well can hold up to ~250 µL of liquid.\nFor this protocol, your instructor will provide you with the concentrated solution (crystal violet) and the diluent (water).\nBefore pipetting anything, read the entire protocol (Parts 1–5) and create an experimental plan as described below (your first lab notebook entry, dated today).\n\nPart 1: Lab partner 1 pipettes, lab partner 2 watches\n\nPipette 50 µL of water into each well in Row A of your microplate.\nCarefully raise the plate to eye level and examine the wells from the side. Does it look like you pipetted the same volume into each well?\nPipette 50 µL of crystal violet solution only into well A1.\nUsing your pipettor, mix the liquids in well A1 by slowly and gently “pipetting up and down”. Be sure to depress the pipette plunger only to the first stop.\nAfter mixing, be sure that you have fully dispensed all of the liquid from your pipette tip.\nEject your pipette tip into your red waste bag.\nWith a new tip, transfer 50 µL from well A1 into well A2.\nRepeat the mixing procedure used for well A1.\nAfter mixing, be sure that you have fully dispensed all of the liquid from your pipette tip.\nEject your pipette tip into your red waste bag.\nRepeat this process until you have transferred 50 µL from well A11 into well A12.\nAfter mixing the liquids in well A12, draw 50 µL into your pipette tip as if you were going to continue diluting into well “A13”.\nDispense the 50 µL into your waste container and eject your tip.\n\n\n\nPart 2: Lab partner 2 pipettes; lab partner 1 watches\nLab partner 2 should repeat the exact same protocol, using Row B of the microplate.\n\n\nPart 3: Repeat\nLab partner 1 should repeat the exact same protocol, using Row C, and then lab partner 2 should repeat the exact same protocol, using Row D.\n\n\nPart 4: Add a Negative Control\nAdd 100 µL of water to well H12.\n\n\nPart 5: Visual observations and data analysis\n\nCompare Rows A and B. Do you see any differences? Consider the overall pattern of color intensity going from left to right (column 1 to column 12), and also compare each well (i.e., compare well A1 to well B1 and A2 to B2). Answer the relevant question in your post-lab analysis.\nCompare Rows C and D. Answer the relevant question in your post-lab analysis.\nCompare Row A to Row C (partner 1’s rows) and Row B to Row D (partner 2’s rows). Answer the relevant question in your post-lab analysis.\nAsk your instructor to help you use the lab’s microplate reader to measure the absorbance of the solutions in each well of your microplate.\nTake a picture of your data.\n\n\n\nPlanning and Reflection Prompts\nBefore you start actually pipetting, you should have your plan approved by your instructor. Using Figure Figure 1.3 as a guide, draw the top two rows of a 96-well microplate in your lab notebook. Then, using Figure Figure 1.2 as a model, draw how you will set up your serial dilutions. (It is not necessary to draw this twice; just show what you will do with Row A.)\nTo do this correctly, read the protocol and indicate the following in your lab notebook using the diagram as appropriate and/or making a bulleted list beside the diagram:\n\nWhere does the water go?\nHow much water are you pipetting?\nWhere does the crystal violet dye go?\nHow much of the dye will you pipette first?\nThen what do you do?\nWhat steps do you repeat?\nWhat do you do after you mix the crystal violet with the water in well A12?\n\nAfter you’ve finished drawing your plan, use a pen or pencil to shade the wells in Row B to predict the color intensity (darkness or lightness) of the solution in each well.\nAnswer the following questions in your lab notebook:\n\nWhat is the dilution factor for this crystal violet serial dilution in the microplate? If you don’t remember, compare the transfer volume (50 µL) with the total well volume (100 µL) and review the serial dilution background above.\nCompared to the concentrated crystal violet solution provided by your instructor, how dilute will your final sample (well A12 or B12) be?\n\nAfter you’ve had your plan checked and completed your dilutions, answer the following questions in your lab notebook:\n\nDoes your plate look like you predicted it would?\nCompare your results to the shading you drew in your experimental plan. If not, what looks different?\nCompare your replicates with your partner’s. Are all four rows similar? If not, what is different?\n\nAfter you’ve measured your plate with the plate reader, answer the following question in your lab notebook:\n\nDid the numerical (quantitative) data obtained from the plate reader match your visual (qualitative) observations? Why or why not?\n\nYou can assess how well you performed your serial dilutions by measuring whether each subsequent well shows a decrease in optical density. Do you have any surprises?\n\n\n\n\nWen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 1999. “Phylogenetic Relationships Among Members of the Comamonadaceae, and Description of Delftia Acidovorans (Den Dooren de Jong 1926 and Tamaoka Et Al. 1987) Gen. Nov., Comb. Nov.” International Journal of Systematic Bacteriology 49 (2): 567–76. https://doi.org/10.1099/00207713-49-2-567.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Module 1: Getting Started</span>"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-01.html",
+    "href": "knowledge-check-01.html",
+    "title": "Module 1 Knowledge Check",
+    "section": "",
+    "text": "Question 1: Pipette Volume Practice\nReturn to Module 1 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 1: Getting Started. Test your understanding of pipetting techniques and volume measurement accuracy.\nWhen combining four 4 µL additions into a single spot on the practice card, what total volume should you predict before testing recovery?",
+    "crumbs": [
+      "Module 1 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-01.html#question-1-pipette-volume-practice",
+    "href": "knowledge-check-01.html#question-1-pipette-volume-practice",
+    "title": "Module 1 Knowledge Check",
+    "section": "",
+    "text": "4 µL\n16 µL\n8 µL\n20 µL",
+    "crumbs": [
+      "Module 1 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-01.html#question-2-serial-dilution-factor",
+    "href": "knowledge-check-01.html#question-2-serial-dilution-factor",
+    "title": "Module 1 Knowledge Check",
+    "section": "Question 2: Serial Dilution Factor",
+    "text": "Question 2: Serial Dilution Factor\nIn the worked example in Module 1, 1 mL of inoculum is added to 9 mL of broth at each step. What is the dilution factor for each transfer?\n\n1:5\n1:10\n1:100\nVariable",
+    "crumbs": [
+      "Module 1 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-01.html#question-3-micropipette-mixing",
+    "href": "knowledge-check-01.html#question-3-micropipette-mixing",
+    "title": "Module 1 Knowledge Check",
+    "section": "Question 3: Micropipette Mixing",
+    "text": "Question 3: Micropipette Mixing\nWhen mixing two liquids in a micropipette tip, what is the correct procedure?\n\nPress only to the first stop when drawing up, then release slowly\nPress all the way to the second stop each time\nPress to the first stop, then to the second stop together\nUse quick repeated motions to mix thoroughly",
+    "crumbs": [
+      "Module 1 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-01.html#question-4-serial-dilution-setup",
+    "href": "knowledge-check-01.html#question-4-serial-dilution-setup",
+    "title": "Module 1 Knowledge Check",
+    "section": "Question 4: Serial Dilution Setup",
+    "text": "Question 4: Serial Dilution Setup\nIn the crystal violet serial dilution protocol, how many microliters of water are pipetted into each well of row A?\n\n25 µL\n50 µL\n100 µL\n150 µL",
+    "crumbs": [
+      "Module 1 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-01.html#question-5-drop-collection-practice",
+    "href": "knowledge-check-01.html#question-5-drop-collection-practice",
+    "title": "Module 1 Knowledge Check",
+    "section": "Question 5: Drop Collection Practice",
+    "text": "Question 5: Drop Collection Practice\nWhen practicing the drop-collection exercise on the pipette practice card, what should you observe to assess pipetting consistency?\n\nOnly whether drops stay within the circles\nThe relative uniformity of drop size and volume consistency across replicate transfers\nThe color intensity of the dye used\nHow quickly the drops evaporate\n\n\nReview these learning outcomes to deepen your understanding:\n\nExplain how streak plating helps dilute bacteria\nIdentify the features of mechanical micropipettes\nCollect and interpret pipetting data\nCreate a team charter and communication plan\n\nNext Steps: If you found any questions challenging, revisit those sections in Module 1 and practice the corresponding techniques in lab.",
+    "crumbs": [
+      "Module 1 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "module-02.html",
+    "href": "module-02.html",
+    "title": "Module 2: Microbial Propagation",
+    "section": "",
+    "text": "Overview\nView Slide Deck Take Knowledge Check Open Virtual Lab\nWeeks 2 and 3 focus on plate streaking, colony observation, and starting liquid cultures for later growth analysis.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "module-02.html#purpose",
+    "href": "module-02.html#purpose",
+    "title": "Module 2: Microbial Propagation",
+    "section": "Purpose",
+    "text": "Purpose\n\nRecover and propagate Delftia acidovorans from colonies.\nObserve colony morphology, streak plates, and start liquid cultures.\nReview safety procedures for working with live microbial isolates.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "module-02.html#learning-outcomes",
+    "href": "module-02.html#learning-outcomes",
+    "title": "Module 2: Microbial Propagation",
+    "section": "Learning Outcomes",
+    "text": "Learning Outcomes\n\nList the items needed to propagate microbes in liquid cultures and 96-well plates.\nExplain the stages of bacterial growth on a growth-curve graph.\nDescribe defined, complex, selective, enriched, and differential media.\nDiscuss the importance of controls.\nPractice inoculating and diluting liquid cultures.\nDescribe the purpose, methods, and preliminary results of microbial growth experiments.\nCollect and interpret colony morphology and growth data.\nCreate and use a team data management plan.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "module-02.html#skills-and-knowledge",
+    "href": "module-02.html#skills-and-knowledge",
+    "title": "Module 2: Microbial Propagation",
+    "section": "Skills and Knowledge",
+    "text": "Skills and Knowledge\n\nSkills\n\nWork safely with bacterial growth on agar plates.\nDocument protocols and results clearly.\nInterpret colony morphology and growth in liquid TSB medium.\nPropagate bacteria in liquid culture.\n\n\n\nKnowledge\n\nPPE for microbial work.\nLoop use, sterilization, and streaking methods.\nPropagation of microorganisms in solid and liquid media.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "module-02.html#task",
+    "href": "module-02.html#task",
+    "title": "Module 2: Microbial Propagation",
+    "section": "Task",
+    "text": "Task\nReview the protocol before lab and work with your partner to complete the propagation tasks, document observations, and record changes to the procedure.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "module-02.html#criteria-for-success",
+    "href": "module-02.html#criteria-for-success",
+    "title": "Module 2: Microbial Propagation",
+    "section": "Criteria for Success",
+    "text": "Criteria for Success\nYou should complete the solid- and liquid-media propagation tasks, collect observations that can be analyzed, and submit a complete ELN entry.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "module-02.html#background",
+    "href": "module-02.html#background",
+    "title": "Module 2: Microbial Propagation",
+    "section": "Background",
+    "text": "Background\nOur lab experiments will use the bacterium Delftia acidovorans (Wen et al. 1999), including the reference strain SPH-1 (Schleheck et al. 2004). Since we will work with environmental isolates that may be naturally antibiotic-resistant, we want to minimize exposure and contain any potential biohazards. We will work with several different isolates. Each group will characterize one isolate.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "module-02.html#procedures",
+    "href": "module-02.html#procedures",
+    "title": "Module 2: Microbial Propagation",
+    "section": "Procedures",
+    "text": "Procedures\n\nLab Safety\n\nBefore Lab\n\n\n\n\n\n\nCaution\n\n\n\nNote that we will be working with live microbial isolates today. Please follow all safety protocols and dispose of potentially biohazardous materials properly.\n\n\n\nWear a lab coat, goggles, and gloves.\nWipe the bench and pipettors with 70% ethanol.\n\n\n\nDuring Lab\n\nTreat all tips as potential biohazards.\nRemove PPE when leaving the lab.\nDiscard samples and disposables in the correct containers.\nKeep personal item use to a minimum.\n\n\n\nAfter Lab\n\nWipe the station with 70% ethanol.\nDecontaminate any personal items touched during lab.\nDispose of gloves in the main biohazard container.\n\n\n\n\nMethods: Observe Colony Morphology\n\nPlace the plate on a bench that has been wiped with 70% ethanol.\nObtain a TSA plate with colonies of your isolate.\nObserve colonies without opening the plate and record notes.\nPhotograph the plate using a black background if provided.\nShare images with your partner and compare observations.\n\n\n\nMethods: Plate Streaking\nFigure Figure 2.1 illustrates the transfer of a single colony to a fresh plate during the streaking workflow.\n\n\n\n\n\n\nFigure 2.1: Single-colony transfer onto a fresh TSA plate for streaking practice. Created with BioRender.com.\n\n\n\n\nObtain a sterile loop. Do not touch the loop to any other surface.\nOpen the plate slightly and pick a single colony.\nStreak onto a fresh TSA plate.\nClose and label the plate with your name, class, and date.\n\nRemember to label your plates with enough information for someone to understand what is growing and since when!\n\n\nMethods: Plate Labeling\nFigure Figure 2.2 shows the correct placement and content of labels on the bottom of an agar plate.\n\n\n\n\n\n\nFigure 2.2: Correct placement of labels on the bottom of a TSA plate. Created with BioRender.com.\n\n\n\n\nWrite on the bottom of the plate with a permanent marker.\nInclude your isolate name, class section, group number, and the date.\nKeep labels near the edge so they do not obscure the agar surface.\nPhotograph the labeled bottom for your ELN record.\n\n\n\nMethods: Starting a Liquid Culture\n\nObtain a 50 mL tube with Tryptic Soy Broth (TSB) and sterile culture tubes.\nLabel three test tubes (one set per pair of scholars) as indicated below:\n\n“TSB Control” and [current date and your initials]\n[The name of your isolate] and [current date and your initials]\nDelftia acidovorans SPH-1 and [current date and your initials]\n\nUse a sterile loop to obtain a colony and, without touching it to any surface, use one hand to open the test tube slightly and the other to swirl the loop with bacteria in the medium.\nWork quickly and carefully to avoid contamination.\nDo not leave the rich media exposed to potential microbial contamination!\nConfirm that the tubes are labeled and capped to the first stop — the caps will jiggle a little but not come off. This is okay!\nPlace the tubes in the shaking incubator set to 30°C.\nWe will incubate with shaking for 24 hours.\nNext session, we will repeat and grow without shaking to compare.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "module-02.html#data",
+    "href": "module-02.html#data",
+    "title": "Module 2: Microbial Propagation",
+    "section": "Data",
+    "text": "Data\nRecord observations of colony morphology:\n\nColor\nSize range\nShape\nEdges\nTexture or sheen\nOther observations\n\nLiquid culture setup:\n\nTube labels used\nInoculation notes\nShaking versus static plan\nStart time",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "module-02.html#results",
+    "href": "module-02.html#results",
+    "title": "Module 2: Microbial Propagation",
+    "section": "Results",
+    "text": "Results\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with the description of the results obtained. Paste images of the original TSA plate, streaked TSA plate, and liquid culture tubes. Add short captions and describe what you observed.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "module-02.html#result-analysis",
+    "href": "module-02.html#result-analysis",
+    "title": "Module 2: Microbial Propagation",
+    "section": "Result Analysis",
+    "text": "Result Analysis\n\n\n\n\n\n\nNote\n\n\n\nWrite an analysis of your results; explain what these results mean, and whether this matches what was expected.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "module-02.html#discussion",
+    "href": "module-02.html#discussion",
+    "title": "Module 2: Microbial Propagation",
+    "section": "Discussion",
+    "text": "Discussion\n\nIf a student touched the agar with a thumb and unexpected colonies appeared later, what was the likely source of contamination and how could it have been prevented?\nWhat differences would you predict between static and shaking liquid growth?\n\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your discussion.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "module-02.html#reflection",
+    "href": "module-02.html#reflection",
+    "title": "Module 2: Microbial Propagation",
+    "section": "Reflection",
+    "text": "Reflection\n\nWhat worked well?\nWhat challenges did you encounter?\nWhat would you change next time?\nWhat is one question you still have?\n\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your reflection.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "module-02.html#checklist-before-submission",
+    "href": "module-02.html#checklist-before-submission",
+    "title": "Module 2: Microbial Propagation",
+    "section": "Checklist Before Submission",
+    "text": "Checklist Before Submission\n\nAll sections completed\nImages pasted and labeled\nDiscussion questions answered\nReflection written\nNotebook saved and pushed to GitHub\n\n\n\n\n\nSchleheck, David, Thomas P. Knepper, Klaus Fischer, and Alasdair M. Cook. 2004. “Mineralization of Individual Congeners of Linear Alkylbenzenesulfonate by Defined Pairs of Heterotrophic Bacteria.” Applied and Environmental Microbiology 70 (7): 4053–63. https://doi.org/10.1128/AEM.70.7.4053-4063.2004.\n\n\nWen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 1999. “Phylogenetic Relationships Among Members of the Comamonadaceae, and Description of Delftia Acidovorans (Den Dooren de Jong 1926 and Tamaoka Et Al. 1987) Gen. Nov., Comb. Nov.” International Journal of Systematic Bacteriology 49 (2): 567–76. https://doi.org/10.1099/00207713-49-2-567.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-02.html",
+    "href": "knowledge-check-02.html",
+    "title": "Module 2 Knowledge Check",
+    "section": "",
+    "text": "Question 1: Colony Morphology Observation\nReturn to Module 2 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 2: Microbial Propagation. Test your understanding of plate streaking, colony morphology, and bacterial culture propagation.\nWhen observing colony morphology on a TSA plate, which of the following should you do?",
+    "crumbs": [
+      "Module 2 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-02.html#question-1-colony-morphology-observation",
+    "href": "knowledge-check-02.html#question-1-colony-morphology-observation",
+    "title": "Module 2 Knowledge Check",
+    "section": "",
+    "text": "Observe the colonies without opening the plate\nOpen the plate to get a closer look\nTouch the colonies to feel their texture\nSmell the plate to detect contamination",
+    "crumbs": [
+      "Module 2 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-02.html#question-2-bacterial-growth-stages",
+    "href": "knowledge-check-02.html#question-2-bacterial-growth-stages",
+    "title": "Module 2 Knowledge Check",
+    "section": "Question 2: Bacterial Growth Stages",
+    "text": "Question 2: Bacterial Growth Stages\nWhat are the typical stages of bacterial growth on a growth curve?\n\nLag, exponential, stationary phases only\nLag, exponential, stationary, and death phases\nExponential and stationary phases only\nConstant growth throughout",
+    "crumbs": [
+      "Module 2 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-02.html#question-3-sterilization-between-streaking-zones",
+    "href": "knowledge-check-02.html#question-3-sterilization-between-streaking-zones",
+    "title": "Module 2 Knowledge Check",
+    "section": "Question 3: Sterilization Between Streaking Zones",
+    "text": "Question 3: Sterilization Between Streaking Zones\nWhy do we sterilize the loop between zones during streak plating?\n\nTo prevent the loop from getting too hot\nTo dilute the bacterial population and obtain isolated colonies\nTo clean off old bacteria before adding new ones\nBecause it’s required by safety protocols",
+    "crumbs": [
+      "Module 2 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-02.html#question-4-plate-labeling-best-practice",
+    "href": "knowledge-check-02.html#question-4-plate-labeling-best-practice",
+    "title": "Module 2 Knowledge Check",
+    "section": "Question 4: Plate Labeling Best Practice",
+    "text": "Question 4: Plate Labeling Best Practice\nAccording to the protocol, where should labels be placed on a culture plate and why?\n\nAnywhere on the bottom\nNear the edge on the bottom so they don’t obscure the agar surface\nOn the lid of the plate\nOn both the top and bottom for redundancy",
+    "crumbs": [
+      "Module 2 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-02.html#question-5-media-types",
+    "href": "knowledge-check-02.html#question-5-media-types",
+    "title": "Module 2 Knowledge Check",
+    "section": "Question 5: Media Types",
+    "text": "Question 5: Media Types\nWhich of the following is NOT a type of media discussed in Module 2?\n\nComplex media\nDefined media\nSelective media\nOptically clear media",
+    "crumbs": [
+      "Module 2 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-02.html#question-6-liquid-culture-inoculation",
+    "href": "knowledge-check-02.html#question-6-liquid-culture-inoculation",
+    "title": "Module 2 Knowledge Check",
+    "section": "Question 6: Liquid Culture Inoculation",
+    "text": "Question 6: Liquid Culture Inoculation\nWhat are the incubation conditions for the initial liquid cultures of Delftia acidovorans according to the protocol?\n\n30°C with shaking for 24 hours\n37°C with shaking for 24 hours\nRoom temperature without shaking\n25°C with continuous vigorous shaking\n\n\nReview these learning outcomes to deepen your understanding:\n\nDescribe defined, complex, selective, enriched, and differential media\nDiscuss the importance of controls\nPractice inoculating and diluting liquid cultures\nCreate and use a team data management plan\n\nNext Steps: If you found any questions challenging, revisit those sections in Module 2 and practice the techniques with your lab partner.",
+    "crumbs": [
+      "Module 2 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "module-03.html",
+    "href": "module-03.html",
+    "title": "Module 3: Microbial Growth Curves",
+    "section": "",
+    "text": "Background\nView Slide Deck Take Knowledge Check Open Virtual Lab\nThis module compares growth and biofilm formation in Delftia acidovorans (Wen et al. 1999), Delftia tsuruhatensis (Shigematsu et al. 2003), and student isolates while maintaining strong contamination control. Growth curves follow the classic lag, exponential, and stationary phases described by Monod (1949), and growth rates can be estimated from optical density data (Hall et al. 2014). Biofilms are structured, surface-attached communities that behave differently from planktonic cells (Flemming et al. 2016); we quantify them with a microtiter-plate assay (O’Toole 2011; Dojindo Molecular Technologies 2024).",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Module 3: Microbial Growth Curves</span>"
+    ]
+  },
+  {
+    "objectID": "module-03.html#criteria-for-success",
+    "href": "module-03.html#criteria-for-success",
+    "title": "Module 3: Microbial Growth Curves",
+    "section": "Criteria for Success",
+    "text": "Criteria for Success\nSuccessful completion requires participation in both assay workflows, collection of analyzable data, and a complete ELN entry.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Module 3: Microbial Growth Curves</span>"
+    ]
+  },
+  {
+    "objectID": "module-03.html#learning-outcomes",
+    "href": "module-03.html#learning-outcomes",
+    "title": "Module 3: Microbial Growth Curves",
+    "section": "Learning Outcomes",
+    "text": "Learning Outcomes\n\nList safety considerations for propagating microbes. (CO 3, 4, 5)\nExplain the differences between static and shaking growth. (CO 3, 4, 5)\nDescribe the features of biofilms. (CO 5)\nDiscuss the significance of growth curves. (CO 3, 4, 5)\nPractice using a multichannel pipette. (CO 3, 4, 5)\nPractice diluting an overnight culture and consistently seeding 96-well plates without contamination. (CO 3, 4, 5)\nDescribe the purpose, methods, and preliminary results of your microbial propagation experiments. (CO 3, 8)\nCollect growth data and biofilm viability data. (CO 6, 8)\nInterpret growth data and biofilm data. (CO 6, 8)\nCreate an annotated bibliography (five or more sources). (CO 3)",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Module 3: Microbial Growth Curves</span>"
+    ]
+  },
+  {
+    "objectID": "module-03.html#skills-and-knowledge",
+    "href": "module-03.html#skills-and-knowledge",
+    "title": "Module 3: Microbial Growth Curves",
+    "section": "Skills and Knowledge",
+    "text": "Skills and Knowledge\nCompleting this module will help you develop and practice the following skills and knowledge, which you can include in your curriculum vitae.\n\nSkills\nThe purpose of this module is to help you practice the following skills that are essential to safe and effective lab work with microbial isolates:\n\nWorking safely with liquid cultures in 96-well plates.\nDocumenting lab work, including protocols and results.\nInterpreting growth curve and biofilm data.\nPropagating bacteria in liquid cultures.\n\n\n\nKnowledge\nThis module will also help you become familiar with the following important content in microbial genomics lab settings:\n\nUnderstanding PPE requirements for microbial work.\nFamiliarity with the propagation of microorganisms in liquid media.\nSeeding of 96-well plates for bacterial growth and biofilm analyses.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Module 3: Microbial Growth Curves</span>"
+    ]
+  },
+  {
+    "objectID": "module-03.html#procedures",
+    "href": "module-03.html#procedures",
+    "title": "Module 3: Microbial Growth Curves",
+    "section": "Procedures",
+    "text": "Procedures\n\nLab Safety\n\nBefore Lab\n\nWear the correct PPE (lab coat, goggles, and gloves).\nWipe the lab bench with 70% ethanol.\nBefore working with microorganisms, carefully wipe pipettors with 70% ethanol.\n\n\n\nDuring Lab\n\nTreat all tips as potential biohazards.\nRemove your PPE if you are leaving the lab (water/bio break).\nDiscard samples and disposable lab items in the correct trash bins.\nTry to keep personal items (computers, phones, etc.) usage to a minimum.\n\n\n\nAfter Lab\n\nWipe your station with 70% ethanol.\nIf you touched any personal items during the lab, wipe them with 70% ethanol before leaving.\nDispose of gloves in the main biohazard waste container.\nDispose of used petri dishes in the biohazard bin.\nAll liquids containing bacteria must be poured into a beaker for bleach decontamination (found on the blue bench paper by the sink, labeled “liquid”).\nGlass tubes can be placed into a beaker (on the blue bench paper by the sink, labeled “glass”).\nAll bacterial growth plates can be thrown away in the biohazard trash.\nReturn all reusable materials to our storage drawers.\nWipe down all surfaces with ethanol.\nRemove PPE.\nWash your hands.\n\n\n\n\nMethods: Liquid Culture Setup\n\nIsolated colonies of your bacteria were picked and transferred to a liquid culture medium.\nInoculated liquid culture tubes were placed in a shaker at 30°C overnight with shaking (200–250 RPM).\n\n\n\nMethods: Growth Assay Setup\n\nFor growth curves, obtain your overnight cultures and prepare 1:1000 dilutions as follows:\n\n25 µL of overnight culture into 25 mL of fresh TSB prepared for you for your positive control (Delftia acidovorans SPH-1) and your isolate.\n25 µL of the overnight TSB control into 25 mL of fresh TSB prepared for you as your negative control.\n\nMix each 50 mL conical tube by inverting several times and vortexing.\nCarefully pour your diluted cultures into a white plastic sterile reservoir.\n\nUse one plastic reservoir for the positive control and use a separate one for the negative control.\nPrepare your plastic reservoir only when you are ready to use it to avoid contamination!\n\nWith a multichannel set to 100 µL, take 8 p200 tips and pipette 100 µL of culture into columns of a 96-well plate as follows. Keep the plate covered with the lid whenever possible to prevent contamination.\n\n\n\n\n\n\n\nNote\n\n\n\nReview the protocol changes in the Slides for Module 3. Follow the protocol on the slides to add your isolate to the correct columns.\n\n\nFigure Figure 3.1 provides a reusable 96-well template for mapping control wells and isolate conditions before loading the plate.\n\n\n\n\n\n\nFigure 3.1: Blank 96-well plate layout for planning growth-curve wells and controls. Created with BioRender.com.\n\n\n\n\nCarefully seal the plate using Breathe-Easy seals to allow exchange of oxygen, carbon dioxide, and water vapor while preventing microbial/viral contamination and well-to-well cross-contamination. Follow this video on how to use Breathe-Easy:\n\n\n\nLabel the side of the plate with your team name, group number, Delftia isolate, and date.\nGently place the plate in the Agilent BioTek LogPhase 600 plate reader (Agilent Technologies 2024), verifying that position A1 is on the top right. Ensure it is locked into position.\nNote the position (1–4) of your plate and wait for the instructors to start growth curves at 30°C with shaking for 48 hours.\nInstructors will share the spreadsheet with absorbance readings at 600 nm and time points when the run finishes.\n\n\n\nMethods: Biofilm Assay Setup\nFor biofilm formation and viability, we will use the Dojindo Biofilm Viability Assay B603 (Dojindo Molecular Technologies 2024):\n\nFor “seeding” your plate, take your overnight cultures and prepare 1:1000 dilutions as follows:\n\n25 µL of overnight culture into 25 mL of fresh TSB prepared for you for your positive control (Delftia acidovorans SPH-1) and your isolate.\n25 µL of the overnight TSB control into 25 mL of fresh TSB prepared for you as your negative control.\n\nMix each 50 mL conical tube by inverting several times and vortexing.\nCarefully pour your diluted culture into a white plastic sterile reservoir.\n\nUse one plastic reservoir for the positive control and use a separate one for the negative control.\nPrepare your plastic reservoir only when you are ready to use it to avoid contamination!\n\nWith a multichannel set to 180 µL, take 8 p200 tips and pipette 180 µL of culture into columns of a 96-well plate as follows. Keep the plate covered with the lid whenever possible to prevent contamination.\n\nColumns 1 and 12 will receive TSB alone — pipette last to minimize contamination.\nColumns 2, 3, 4, 5, and 6 will receive TSB + Delftia acidovorans SPH-1.\nColumns 7, 8, 9, 10, and 11 will receive TSB + your Delftia isolate.\n\nCarefully open a peg-lid container, ensuring the pegs do not touch any surfaces.\nPlace the lid on the plate, submerging all pegs into the cultures and TSB.\nLabel the side of the plate with your team name, group number, Delftia isolate, and date.\nPlace the plate in the appropriate incubator, verifying that position A1 is on the top right.\nCheck that the temperature is set to 30°C.\nWe will remove the plate after 48 hours to wash the pegs and perform a viability stain as described below.\n\n\n\nMethods: Biofilm Viability\nFigure Figure 3.2 outlines the wash-and-detection workflow used to measure biofilm viability after incubation.\n\n\n\n\n\n\nFigure 3.2: Biofilm viability workflow using wash plates and detection reagent. Created with BioRender.com.\n\n\n\n\nLabel new plates as Plate 2, Plate 3, and Plate 4.\nAdd 200 µL of sterile physiological saline or phosphate-buffered saline (PBS) solution to each well of 96-well Plate 2 and 96-well Plate 3.\nWash the 96-peg lid from your plate with bacteria by soaking it gently in 96-well Plates 2 and 3.\n\n\n\n\n\n\n\nNote\n\n\n\nImportant: Please soak the lid in saline gently and avoid vigorous shaking. The incubation time for coloration depends on the species of microorganism and the test substance.\n\n\n\nMix 990 µL of WST Solution and 110 µL of Electron Mediator Reagent in a conical tube, and add 20.9 mL of Tryptic Soy Broth (TSB) to prepare the detection reagent.\nCarefully and accurately fill each well of Plate 4 with 200 µL of the detection reagent.\nPlace the 96-peg lid onto 96-well Plate 4 and incubate the plate at 37°C.\nRemove the 96-peg lid and measure the absorbance at 450 nm with a microplate reader.\n\n\n\nMethods: Growth Curves\n\nSave your raw data and share it with your group. The spreadsheet includes readings at every time point for your plate.\nUpload the text file to your repository for analysis.\nPlot growth curves for your plate and compare each well and isolate.\n\n\n\nMethods: Biofilm Viability Data Analysis\n\nSave your raw data and share it with your group. The spreadsheet includes absorbance values for each well after using the WST assay, which produces a color change when cells are metabolically active.\nDuplicate the spreadsheet to create a copy you can edit and format for your calculations.\nCalculate the average absorbance for your negative (TSB-only) controls.\nSubtract the average TSB-only absorbance from all wells: this gives your background-corrected absorbance.\nCalculate the average absorbance for each column of background-corrected absorbance values.\nCalculate the standard deviation for each column of background-corrected absorbance values.\nPlot the average absorbance for each column and compare the average growth for each isolate.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Module 3: Microbial Growth Curves</span>"
+    ]
+  },
+  {
+    "objectID": "module-03.html#dataresults",
+    "href": "module-03.html#dataresults",
+    "title": "Module 3: Microbial Growth Curves",
+    "section": "Data/Results",
+    "text": "Data/Results\n\n\n\n\n\n\nNote\n\n\n\nRun the code with your data to produce the results and charts necessary for results analysis.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Module 3: Microbial Growth Curves</span>"
+    ]
+  },
+  {
+    "objectID": "module-03.html#result-analysis",
+    "href": "module-03.html#result-analysis",
+    "title": "Module 3: Microbial Growth Curves",
+    "section": "Result Analysis",
+    "text": "Result Analysis\n\n\n\n\n\n\nNote\n\n\n\nWrite an analysis of your results; explain what these results mean, and whether this matches what was expected.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Module 3: Microbial Growth Curves</span>"
+    ]
+  },
+  {
+    "objectID": "module-03.html#discussion",
+    "href": "module-03.html#discussion",
+    "title": "Module 3: Microbial Growth Curves",
+    "section": "Discussion",
+    "text": "Discussion\n\nBiofilms are notoriously difficult to eliminate and often require physical removal. In many cases, however, physical removal isn’t possible, and antibiotics are surprisingly ineffective. What makes biofilms so tough? Explain how their structure and behavior help them survive antibiotic treatment!\nWhat results would you expect from your growth curve?\n\n\n\n\n\n\n\nNote\n\n\n\nWrite your answers to the questions above here.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Module 3: Microbial Growth Curves</span>"
+    ]
+  },
+  {
+    "objectID": "module-03.html#checklist-before-submission",
+    "href": "module-03.html#checklist-before-submission",
+    "title": "Module 3: Microbial Growth Curves",
+    "section": "Checklist Before Submission",
+    "text": "Checklist Before Submission\n\nAll sections completed\nImages pasted and labeled\nDiscussion questions answered\nReflection written\nNotebook saved and pushed to GitHub\n\n\n\n\n\nAgilent Technologies. 2024. BioTek LogPhase 600 Microbiology Reader. Https://www.agilent.com/en/product/microplate-instrumentation/microplate-readers/multiplate-absorbance-reader/biotek-logphase-600-microbiology-reader-1623185.\n\n\nDojindo Molecular Technologies. 2024. Biofilm Viability Assay Kit (B603). Https://www.dojindo.com/products/B603/.\n\n\nFlemming, Hans-Curt, Jost Wingender, Ulrich Szewzyk, Peter Steinberg, Scott A. Rice, and Staffan Kjelleberg. 2016. “Biofilms: An Emergent Form of Bacterial Life.” Nature Reviews Microbiology 14 (9): 563–75. https://doi.org/10.1038/nrmicro.2016.94.\n\n\nHall, Barry G., Hande Acar, Anna Nandipati, and Miriam Barlow. 2014. “Growth Rates Made Easy.” Molecular Biology and Evolution 31 (1): 232–38. https://doi.org/10.1093/molbev/mst187.\n\n\nMonod, Jacques. 1949. “The Growth of Bacterial Cultures.” Annual Review of Microbiology 3: 371–94. https://doi.org/10.1146/annurev.mi.03.100149.002103.\n\n\nO’Toole, George A. 2011. “Microtiter Dish Biofilm Formation Assay.” Journal of Visualized Experiments, no. 47: e2437. https://doi.org/10.3791/2437.\n\n\nShigematsu, Toru, Kazuhiro Yumihara, Yukie Ueda, Masahide Numaguchi, Shigeru Morimura, and Kenji Kida. 2003. “Delftia Tsuruhatensis Sp. Nov., a Terephthalate-Assimilating Bacterium Isolated from Activated Sludge.” International Journal of Systematic and Evolutionary Microbiology 53 (5): 1479–83. https://doi.org/10.1099/ijs.0.02285-0.\n\n\nWen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 1999. “Phylogenetic Relationships Among Members of the Comamonadaceae, and Description of Delftia Acidovorans (Den Dooren de Jong 1926 and Tamaoka Et Al. 1987) Gen. Nov., Comb. Nov.” International Journal of Systematic Bacteriology 49 (2): 567–76. https://doi.org/10.1099/00207713-49-2-567.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Module 3: Microbial Growth Curves</span>"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-03.html",
+    "href": "knowledge-check-03.html",
+    "title": "Module 3 Knowledge Check",
+    "section": "",
+    "text": "Question 1: Static vs. Shaking Growth\nReturn to Module 3 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 3: Microbial Growth Curves. Test your understanding of static versus shaking growth, biofilms, and growth curve interpretation.\nWhat is the primary difference between static and shaking liquid culture growth?",
+    "crumbs": [
+      "Module 3 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-03.html#question-1-static-vs.-shaking-growth",
+    "href": "knowledge-check-03.html#question-1-static-vs.-shaking-growth",
+    "title": "Module 3 Knowledge Check",
+    "section": "",
+    "text": "Static growth uses agar; shaking uses liquid\nStatic growth has limited oxygen and no agitation; shaking culture has continuous aeration and mixing\nStatic growth occurs at room temperature; shaking at 30°C\nThey produce identical results",
+    "crumbs": [
+      "Module 3 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-03.html#question-2-biofilm-characteristics",
+    "href": "knowledge-check-03.html#question-2-biofilm-characteristics",
+    "title": "Module 3 Knowledge Check",
+    "section": "Question 2: Biofilm Characteristics",
+    "text": "Question 2: Biofilm Characteristics\nWhich of the following is NOT a typical feature of a biofilm?\n\nIndividual planktonic cells\nExtracellular matrix\nMultiple cell layers\nReduced growth rate compared to planktonic cells",
+    "crumbs": [
+      "Module 3 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-03.html#question-3-growth-curve-interpretation",
+    "href": "knowledge-check-03.html#question-3-growth-curve-interpretation",
+    "title": "Module 3 Knowledge Check",
+    "section": "Question 3: Growth Curve Interpretation",
+    "text": "Question 3: Growth Curve Interpretation\nAfter exponential growth, a bacterial culture’s optical density reaches a plateau without declining for several hours. Which phase does this pattern most likely indicate?\n\nLag phase\nExponential phase\nStationary phase\nDeath phase",
+    "crumbs": [
+      "Module 3 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-03.html#question-4-multichannel-pipette-use",
+    "href": "knowledge-check-03.html#question-4-multichannel-pipette-use",
+    "title": "Module 3 Knowledge Check",
+    "section": "Question 4: Multichannel Pipette Use",
+    "text": "Question 4: Multichannel Pipette Use\nWhat is an advantage of using a multichannel pipette for seeding a 96-well plate?\n\nIt is more accurate than a single-channel pipette\nIt allows simultaneous transfer to multiple wells, saving time and improving consistency\nIt requires no calibration\nIt is easier to sterilize",
+    "crumbs": [
+      "Module 3 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-03.html#question-5-growth-curve-analysis",
+    "href": "knowledge-check-03.html#question-5-growth-curve-analysis",
+    "title": "Module 3 Knowledge Check",
+    "section": "Question 5: Growth Curve Analysis",
+    "text": "Question 5: Growth Curve Analysis\nYou observe that your culture’s optical density doubled every 20 minutes for 2 hours. Which phase are you observing?\n\nLag phase\nExponential phase\nStationary phase\nDeath phase",
+    "crumbs": [
+      "Module 3 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-03.html#question-6-contamination-detection",
+    "href": "knowledge-check-03.html#question-6-contamination-detection",
+    "title": "Module 3 Knowledge Check",
+    "section": "Question 6: Contamination Detection",
+    "text": "Question 6: Contamination Detection\nHow can you detect contamination in a 96-well plate growth assay?\n\nOnly by visual inspection\nOnly by measuring optical density\nBy observing unexpected growth patterns, unusual colors, or turbidity in control wells\nContamination cannot be detected during the assay\n\n\nReview these learning outcomes to deepen your understanding:\n\nExplain the differences between static and shaking growth\nDescribe the features of biofilms\nDiscuss the significance of growth curves\nCollect and interpret growth data\n\nNext Steps: If you found any questions challenging, revisit the growth curve analysis section in Module 3 and practice interpreting your experimental data.",
+    "crumbs": [
+      "Module 3 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "module-04.html",
+    "href": "module-04.html",
+    "title": "Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains",
+    "section": "",
+    "text": "Background\nView Slide Deck Take Knowledge Check Open Virtual Lab\nBiolog Blood Universal Growth agar and GEN III MicroPlates make it possible to test bacterial growth across many environmental and chemical conditions at once. The plate uses metabolic dye chemistry to report growth and biochemical activity across up to 94 tests (Biolog, Inc. 2024). This phenotype microarray approach was developed to characterize bacterial metabolism at high throughput (Bochner et al. 2001; Bochner 2009).\nFigure Figure 4.1 shows the overall GEN III plate layout used to interpret the phenotypic results.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains</span>"
+    ]
+  },
+  {
+    "objectID": "module-04.html#background",
+    "href": "module-04.html#background",
+    "title": "Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains",
+    "section": "",
+    "text": "Figure 4.1: Biolog GEN III plate layout with carbon-source and control wells. Created with BioRender.com.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains</span>"
+    ]
+  },
+  {
+    "objectID": "module-04.html#criteria-for-success",
+    "href": "module-04.html#criteria-for-success",
+    "title": "Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains",
+    "section": "Criteria for Success",
+    "text": "Criteria for Success\nComplete the in-lab assay setup, collect analyzable data, and finish the ELN entry with observations and interpretation.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains</span>"
+    ]
+  },
+  {
+    "objectID": "module-04.html#learning-outcomes",
+    "href": "module-04.html#learning-outcomes",
+    "title": "Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains",
+    "section": "Learning Outcomes",
+    "text": "Learning Outcomes\n\nList safety considerations for propagating microbes. (CO 3, 4, 5)\nExplain the purpose of GEN III Biolog plates and metabolic tests. (CO 3, 4, 5)\nDescribe the features of biofilms. (CO 5)\nDiscuss the significance of growth curves. (CO 3, 4, 5)\nPractice using a multichannel pipette. (CO 3, 4, 5)\nPractice using a turbidimeter to adjust the turbidity in the inoculating fluid to a desired value. (CO 3, 4, 5)\nPractice consistently seeding 96-well plates without contamination. (CO 3, 4, 5)\nDescribe the purpose, methods, and preliminary results of your GEN III phenotypic characterization experiments. (CO 2, 3, 8, 9)\nCollect growth data. (CO 6, 8)\nInterpret growth data from Biolog GEN III plates. (CO 6, 7, 8)\nCreate a draft for your individual and group projects. (CO 3, 9)\nAnalyze how this experiment contributes to your overall experimental goal. (CO 1)",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains</span>"
+    ]
+  },
+  {
+    "objectID": "module-04.html#skills-and-knowledge",
+    "href": "module-04.html#skills-and-knowledge",
+    "title": "Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains",
+    "section": "Skills and Knowledge",
+    "text": "Skills and Knowledge\nCompleting this module will help you develop and practice the following skills and knowledge, which you can include in your curriculum vitae.\n\nSkills\nThis module helps you practice the following essential skills for safe and effective lab work with microbial isolates. Additionally, you will learn to generate, visualize, and analyze bacterial growth curves. After completing this lab, you will gain the following lab skills:\n\nLab safety and proper personal protective equipment (PPE)\nProper use of Biolog plates and multichannel pipettors\nProper use of a turbidimeter to adjust bacterial densities\nAnalysis of growth data of bacteria in 96-well plates\n\n\n\nKnowledge\nThis module will also help you become familiar with the following important content in microbial genomics lab settings:\n\nUnderstanding PPE requirements for microbial work\nFamiliarity with phenotypic assays and growth assessment\nSeeding of 96-well plates for bacterial growth",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains</span>"
+    ]
+  },
+  {
+    "objectID": "module-04.html#procedures",
+    "href": "module-04.html#procedures",
+    "title": "Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains",
+    "section": "Procedures",
+    "text": "Procedures\n\nLab Safety\n\nBefore Lab\n\nWear the correct PPE (lab coat, goggles, and gloves).\nWipe the lab bench with 70% ethanol.\nBefore working with microorganisms, carefully wipe pipettors with 70% ethanol.\n\n\n\nDuring Lab\n\nTreat all tips as potential biohazards.\nRemove your PPE if you are leaving the lab (water/bio break).\nDiscard samples and disposable lab items in the correct trash bins.\nTry to keep personal items (computers, phones, etc.) usage to a minimum.\n\n\n\nAfter Lab\n\nWipe your station with 70% ethanol.\nIf you touched any personal items during the lab, wipe them with 70% ethanol before leaving.\nDispose of gloves in the main biohazard waste container.\nDispose of used petri dishes in the biohazard bin.\nAll liquids containing bacteria must be poured into a beaker for bleach decontamination (found on the blue bench paper by the sink, labeled “liquid”).\nGlass tubes can be placed into a beaker (on the blue bench paper by the sink, labeled “glass”).\nAll bacterial growth plates can be thrown away in the biohazard trash.\nReturn all reusable materials to our storage drawers.\nWipe down all surfaces with ethanol.\nRemove PPE.\nWash your hands.\n\n\n\n\nMethods: Turbidimeter\nWe will swab bacterial cells from your agar plates (BUG Agar: BUG [Biolog Universal Growth] Agar with 5% sheep blood), dilute in Biolog IF-A inoculation fluid, and check turbidity with a turbidimeter.\nEach student researcher pair will need:\n\nIF-A inoculating fluid\nBUG agar plate with bacteria (incubated overnight at 33°C from your TSA plates)\nBiolog GEN III plate\nOne 200/300 µL multichannel micropipette (p200)\nMicropipette tips for p200\nWipes\nTip disposal container\n\n\nCalibrate the turbidimeter to a “blank” sample of inoculation fluid in a tube:\n\nUsing the Biolog Turbidimeter, blank the turbidimeter with a clean tube (wiped clean of dirt and fingerprints) containing uninoculated IF-A. Because the tubes used are not optically uniform, they should be blanked individually.\nSet the 100% transmittance adjustment knob so that the meter reads 100%.\nRecord the reading.\n\nUse a turbidimeter with a bacterial sample in the inoculation fluid in a tube:\n\nCollect bacteria from your streak plate by touching the Inoculatorz™ swab to the bacteria (be gentle: do not push the swab through the agar media).\nOpen your Inoculating Fluid (IF) tube and submerge the swab in the liquid. Swirl the swab around in the fluid for 15 seconds to ensure inoculation. Do not leave the liquid uncapped longer than necessary to prevent contamination. The tubes are glass: work carefully.\nCap the tube and gently invert it three (3) times to ensure thorough mixing (no bubbles).\nThe target cell density for our protocol is 95%T.\n\n\n\n\n\n\n\n\nNote\n\n\n\nAdd more bacteria with the swab, if necessary, to get as close to this value as possible by continuing to add bacteria to the tube. Work carefully and keep the tube capped. Use a new swab if you think a swab has touched another surface.\n\n\n\nOnce you’ve reached the target cell density at 95%T, cap the tube and proceed to the next activity.\n\n\n\nMethods: Biolog Plate Preparation\nFigure Figure 4.2 shows the multichannel loading pattern used to inoculate each column consistently.\n\n\n\n\n\n\nFigure 4.2: Loading a Biolog GEN III plate with a multichannel pipette. Created with BioRender.com.\n\n\n\n\nPour the cell suspension into the multichannel pipette reservoir.\nLoad 8 tips onto each gasket of the multichannel pipette and fill the tips by drawing up 100 µL of cell suspension from the reservoir.\nUse the multichannel to add 100 µL of diluted bacterial culture to each of the 96 wells of the GEN III MicroPlate™.\n\nIf the tips touch the wells, replace your tips before delivering inoculation fluid to the next column. Work carefully to avoid contamination!\nUse the technique practiced in Module 1.\n\nEject the pipettor tips if any tip touches the wells of the plate, as this can cause cross-contamination between wells. Reload tips as needed.\nCheck that all wells have liquid.\nCover the GEN III microplate with its lid and eject the pipette tips.\nIncubate at 33°C for 1–2 days. We will incubate four plates in a heated Agilent BioTek LogPhase 600 plate reader and take 600 nm readings every 15 minutes for 2 days to examine growth patterns.\nYour second plate will be incubated statically at 33°C for 1–2 days.\n\nFigure Figure 4.3 shows the expected appearance of an inoculated Biolog plate after incubation.\n\n\n\n\n\n\nFigure 4.3: Biolog GEN III plate after incubation with visible growth response. Created with BioRender.com.\n\n\n\nIf using Breathe-Easy film, follow the video:",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains</span>"
+    ]
+  },
+  {
+    "objectID": "module-04.html#dataresults",
+    "href": "module-04.html#dataresults",
+    "title": "Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains",
+    "section": "Data/Results",
+    "text": "Data/Results\n\nGrowth Curves\n\nSave your raw data and share it with your group. The spreadsheet includes readings at every time point for your plate.\nExport the Blank 600 table as a .csv file and ensure it contains:\n\nA Time column\nWell columns labeled A1 through H12\nNo metadata rows above the table\n\nUpload the .csv file to your respective Lab folder in your repository. You may use the code from Module 3 to create graphs of your data; alternatively, your team can use Excel or any other data analysis method to:\n\nValidate the dataset structure\nPlot growth curves for all wells and isolates\nCompare growth curves among wells\n\n\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your results; add images if applicable.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains</span>"
+    ]
+  },
+  {
+    "objectID": "module-04.html#result-analysis",
+    "href": "module-04.html#result-analysis",
+    "title": "Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains",
+    "section": "Result Analysis",
+    "text": "Result Analysis\nWrite an analysis of your results; explain what these results mean, and whether this matches what was expected. Evaluate and analyze your results. What wells presented a color change, and what carbon source was found in each of those wells? What does this tell you about your bacteria? Were there any wells in your Biolog plate that did not have any growth? What are some of the reasons for this? Ask yourself some of these questions when you receive your bacterial growth rate results!\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your result analysis.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains</span>"
+    ]
+  },
+  {
+    "objectID": "module-04.html#discussion",
+    "href": "module-04.html#discussion",
+    "title": "Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains",
+    "section": "Discussion",
+    "text": "Discussion\n\nWhat are some advantages and disadvantages of using a multichannel pipette?\nDuring the inoculation, describe how you ensure that you isolate a “pure culture.” Why is a “pure culture” needed for this assay?\nWhat is a turbidimeter, and why would measuring turbidity be important for this assay?\nWhy do we need to use bacteria grown on BUG plates rather than TSA plates?\nHow has your use of multichannels changed over the course of the semester? Why?\n\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your discussion.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains</span>"
+    ]
+  },
+  {
+    "objectID": "module-04.html#checklist-before-submission",
+    "href": "module-04.html#checklist-before-submission",
+    "title": "Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains",
+    "section": "Checklist Before Submission",
+    "text": "Checklist Before Submission\n\nAll sections completed\nImages pasted and labeled\nDiscussion questions answered\nReflection written\nNotebook saved and pushed to GitHub\n\n\n\n\n\nBiolog, Inc. 2024. GEN III MicroPlate Instructions for Use. Https://www.biolog.com/products/microbial-identification-microplates/gen-iii-test-panel/.\n\n\nBochner, Barry R. 2009. “Global Phenotypic Characterization of Bacteria.” FEMS Microbiology Reviews 33 (1): 191–205. https://doi.org/10.1111/j.1574-6976.2008.00149.x.\n\n\nBochner, Barry R., Peter Gadzinski, and Eugenia Panomitros. 2001. “Phenotype Microarrays for High-Throughput Phenotypic Testing and Assay of Gene Function.” Genome Research 11 (7): 1246–55. https://doi.org/10.1101/gr.186501.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains</span>"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-04.html",
+    "href": "knowledge-check-04.html",
+    "title": "Module 4 Knowledge Check",
+    "section": "",
+    "text": "Question 1: Purpose of Biolog GEN III Plates\nReturn to Module 4 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 4: Microbial Metabolism. Test your understanding of Biolog GEN III phenotypic characterization and metabolic profiling.\nWhat is the primary purpose of using Biolog GEN III MicroPlates?",
+    "crumbs": [
+      "Module 4 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-04.html#question-1-purpose-of-biolog-gen-iii-plates",
+    "href": "knowledge-check-04.html#question-1-purpose-of-biolog-gen-iii-plates",
+    "title": "Module 4 Knowledge Check",
+    "section": "",
+    "text": "To measure bacterial cell size\nTo test bacterial growth across 94 different metabolic conditions and carbon sources simultaneously\nTo perform antibiotic sensitivity testing\nTo identify bacterial species through morphology",
+    "crumbs": [
+      "Module 4 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-04.html#question-2-turbidimeter-use",
+    "href": "knowledge-check-04.html#question-2-turbidimeter-use",
+    "title": "Module 4 Knowledge Check",
+    "section": "Question 2: Turbidimeter Use",
+    "text": "Question 2: Turbidimeter Use\nWhat does a turbidimeter measure and why is it used in this protocol?\n\nIt measures the age of the bacterial culture\nIt measures light transmittance to adjust bacterial cell density to a standard inoculum concentration\nIt detects genetic mutations\nIt identifies which nutrients the bacteria can use",
+    "crumbs": [
+      "Module 4 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-04.html#question-3-inoculum-preparation",
+    "href": "knowledge-check-04.html#question-3-inoculum-preparation",
+    "title": "Module 4 Knowledge Check",
+    "section": "Question 3: Inoculum Preparation",
+    "text": "Question 3: Inoculum Preparation\nAccording to the protocol, what media is used to prepare the bacterial suspension for the Biolog plate?\n\nTSB (Tryptic Soy Broth)\nIF-A inoculating fluid\nBUG agar broth\nDistilled water",
+    "crumbs": [
+      "Module 4 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-04.html#question-4-biolog-plate-volume",
+    "href": "knowledge-check-04.html#question-4-biolog-plate-volume",
+    "title": "Module 4 Knowledge Check",
+    "section": "Question 4: Biolog Plate Volume",
+    "text": "Question 4: Biolog Plate Volume\nHow much inoculum is added to each well of the Biolog GEN III plate?\n\n50 µL\n100 µL\n200 µL\n250 µL",
+    "crumbs": [
+      "Module 4 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-04.html#question-5-incubation-conditions",
+    "href": "knowledge-check-04.html#question-5-incubation-conditions",
+    "title": "Module 4 Knowledge Check",
+    "section": "Question 5: Incubation Conditions",
+    "text": "Question 5: Incubation Conditions\nWhich of the following describes the incubation setup for Biolog plates in this protocol?\n\nAll plates incubated statically only\nOne plate in the plate reader with continuous monitoring, one incubated statically at 33°C\nAll plates incubated with shaking\nAll plates at room temperature in the dark",
+    "crumbs": [
+      "Module 4 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-04.html#question-6-metabolic-profile-interpretation",
+    "href": "knowledge-check-04.html#question-6-metabolic-profile-interpretation",
+    "title": "Module 4 Knowledge Check",
+    "section": "Question 6: Metabolic Profile Interpretation",
+    "text": "Question 6: Metabolic Profile Interpretation\nIf the controls perform as expected but a test well in the Biolog plate shows no color development, what does this suggest?\n\nContamination\nNo detectable metabolic activity for that carbon source or condition under the assay conditions\nThe plate was incubated incorrectly\nA pipetting error occurred\n\n\nReview these learning outcomes to deepen your understanding:\n\nExplain the purpose of GEN III Biolog plates and metabolic tests\nDiscuss the significance of growth curves\nPractice using a turbidimeter\nCollect and interpret growth data from Biolog GEN III plates\n\nNext Steps: If you found any questions challenging, revisit the Biolog plate interpretation section in Module 4 and practice analyzing growth patterns.",
+    "crumbs": [
+      "Module 4 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "module-05.html",
+    "href": "module-05.html",
+    "title": "Module 5: Microbial Interactions",
+    "section": "",
+    "text": "Background\nView Slide Deck Take Knowledge Check Open Virtual Lab\nAfter characterizing individual growth and metabolism, this module asks how isolates behave in the presence of other organisms. The Cerillo Duet co-culture platform (Cerillo, Inc. 2024) allows isolates to grow in adjacent chambers separated by a membrane that permits exchange of metabolites without direct mixing of cells. Defined pairs of bacteria, including Delftia acidovorans SPH-1, have long been used to study how metabolic exchange shapes community function (Schleheck et al. 2004).",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Module 5: Microbial Interactions</span>"
+    ]
+  },
+  {
+    "objectID": "module-05.html#criteria-for-success",
+    "href": "module-05.html#criteria-for-success",
+    "title": "Module 5: Microbial Interactions",
+    "section": "Criteria for Success",
+    "text": "Criteria for Success\nAs scientists, we should strive for specificity and accuracy. To complete this module, you will need to participate in the in-lab activities, complete the co-culture assay setup tasks, obtain data to analyze, and complete your lab entry as described.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Module 5: Microbial Interactions</span>"
+    ]
+  },
+  {
+    "objectID": "module-05.html#learning-outcomes",
+    "href": "module-05.html#learning-outcomes",
+    "title": "Module 5: Microbial Interactions",
+    "section": "Learning Outcomes",
+    "text": "Learning Outcomes\n\nList safety considerations for propagating microbes. (CO 3, 4, 5)\nExplain the purpose of the Duet wells/plates and co-culture assays. (CO 3, 4, 5)\nDiscuss the significance of microbial fluid interactions. (CO 3, 4, 5)\nPractice diluting cultures to a desired value. (CO 3, 4, 5)\nPractice consistently seeding wells without contamination. (CO 3, 4, 5)\nDescribe the purpose, methods, and preliminary results of your Duet co-culture experiments. (CO 2, 3, 8, 9)\nCollect co-culture growth data. (CO 6, 8)\nInterpret growth data from Duet co-culture plates. (CO 6, 7, 8)\nRevise the draft for your individual and group projects. (CO 3, 9)\nAnalyze how this experiment contributes to your overall experimental goal. (CO 1)",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Module 5: Microbial Interactions</span>"
+    ]
+  },
+  {
+    "objectID": "module-05.html#skills-and-knowledge",
+    "href": "module-05.html#skills-and-knowledge",
+    "title": "Module 5: Microbial Interactions",
+    "section": "Skills and Knowledge",
+    "text": "Skills and Knowledge\nCompleting this module will help you develop and practice the following skills and knowledge, which you can include in your curriculum vitae.\n\nSkills\nThis module helps you practice the following essential skills for safe and effective lab work with microbial isolates. Additionally, you will learn to generate, visualize, and analyze bacterial co-culture data. After completing this lab, you will gain the following lab skills:\n\nLab safety and proper personal protective equipment (PPE)\nProper use of Cerillo’s vertical membrane co-culture system and pipettors\nAnalysis of growth data for co-cultures\n\n\n\nKnowledge\nThis module will also help you become familiar with the following important content in microbial genomics lab settings:\n\nUnderstanding PPE requirements for microbial work\nFamiliarity with co-cultures and growth assessment\nUnderstanding microbial interactions",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Module 5: Microbial Interactions</span>"
+    ]
+  },
+  {
+    "objectID": "module-05.html#procedures",
+    "href": "module-05.html#procedures",
+    "title": "Module 5: Microbial Interactions",
+    "section": "Procedures",
+    "text": "Procedures\n\nLab Safety\n\nBefore Lab\n\nWear the correct PPE (lab coat, goggles, and gloves).\nWipe the lab bench with 70% ethanol.\nBefore working with microorganisms, carefully wipe pipettors with 70% ethanol.\n\n\n\nDuring Lab\n\nTreat all tips as potential biohazards.\nRemove your PPE if you are leaving the lab (water/bio break).\nDiscard samples and disposable lab items in the correct trash bins.\nTry to keep personal items (computers, phones, etc.) usage to a minimum.\n\n\n\nAfter Lab\n\nWipe your station with 70% ethanol.\nIf you touched any personal items during the lab, wipe them with 70% ethanol before leaving.\nDispose of gloves in the main biohazard waste container.\nDispose of used petri dishes in the biohazard bin.\nAll liquids containing bacteria must be poured into a beaker for bleach decontamination (found on the blue bench paper by the sink, labeled “liquid”).\nGlass tubes can be placed into a beaker (on the blue bench paper by the sink, labeled “glass”).\nAll bacterial growth plates can be thrown away in the biohazard trash.\nReturn all reusable materials to our storage drawers.\nWipe down all surfaces with ethanol.\nRemove PPE.\nWash your hands.\n\n\n\n\nMethods: What Was Prepared in Advance\n\nStart an overnight culture of your isolate in Tryptic Soy Broth (TSB, 2.5 mL per tube) by using a sterile loop to obtain one colony from an agar plate and inoculate TSB.\nIncubate with shaking at 30°C overnight.\n\n\n\nMethods: Day of the Lab\nFigure Figure 5.1 maps the isolate-only, control/comparison, and co-culture conditions across the Cerillo Duet platform.\n\n\n\n\n\n\nFigure 5.1: Cerillo Duet co-culture layout with isolate-only, control, and co-culture conditions. Created with BioRender.com.\n\n\n\n\nObtain your liquid culture and dilute it 1:1000 into fresh Tryptic Soy Broth in a 15 mL tube with 10 mL of TSB.\n\nFor a 1:1000 dilution, you will need 10 mL of TSB and 10 µL of liquid culture.\n\nCarefully pipette 800 µL of your diluted culture into one chamber of triplicate paired Duet wells.\n\nAdd 800 µL of fresh TSB to the adjacent chamber across the membrane. These serve as your isolate-only growth controls (with corresponding SPH-1 + TSB control/comparison pairs arranged as shown in Figure Figure 5.1).\n\nCarefully pipette 800 µL of your diluted culture into one chamber of triplicate paired Duet wells.\n\nAdd 800 µL of 1:1000-diluted Delftia acidovorans SPH-1 to the adjacent chamber across the membrane. These serve as your co-culture experimental assays.\n\nWork carefully to prevent cross-contamination between wells.\nOnce all wells are prepared, carefully seal the co-culture plate with sealing tape.\nIncubate with shaking at 30°C for 24–48 hours.\nOptical density (OD) measurements at 600 nm are recorded every 5 minutes. All experiments are conducted in triplicate, with biological replicates.\nObtain your data to plot and analyze growth curves.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Module 5: Microbial Interactions</span>"
+    ]
+  },
+  {
+    "objectID": "module-05.html#dataresults",
+    "href": "module-05.html#dataresults",
+    "title": "Module 5: Microbial Interactions",
+    "section": "Data/Results",
+    "text": "Data/Results\nPaste a picture of your plate and any figures or images generated from your data:\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your results; add images if applicable.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Module 5: Microbial Interactions</span>"
+    ]
+  },
+  {
+    "objectID": "module-05.html#result-analysis",
+    "href": "module-05.html#result-analysis",
+    "title": "Module 5: Microbial Interactions",
+    "section": "Result Analysis",
+    "text": "Result Analysis\nCompare isolate-only growth to co-culture growth. Explain whether the second organism appeared to support, suppress, or otherwise reshape your isolate’s growth profile.\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your result analysis.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Module 5: Microbial Interactions</span>"
+    ]
+  },
+  {
+    "objectID": "module-05.html#discussion",
+    "href": "module-05.html#discussion",
+    "title": "Module 5: Microbial Interactions",
+    "section": "Discussion",
+    "text": "Discussion\n\nIn which ways are co-cultures beneficial for research? Think about what co-cultures can tell us about an organism and its interactions with others.\nWhat factors can affect the growth of an organism? If your organism thrived in co-culture, what kind of beneficial metabolites might be diffusing across that membrane to help it thrive? If your organism did not thrive in co-culture, what metabolites or resources might be shared or competed for between both organisms?\nIdentify at least one change made to the lab protocol, whether intentional or accidental (e.g., wrong amount of reagent used, contamination, etc.). How did, or could, this change or accident impact your final results?\n\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your discussion.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Module 5: Microbial Interactions</span>"
+    ]
+  },
+  {
+    "objectID": "module-05.html#checklist-before-submission",
+    "href": "module-05.html#checklist-before-submission",
+    "title": "Module 5: Microbial Interactions",
+    "section": "Checklist Before Submission",
+    "text": "Checklist Before Submission\n\nAll sections completed\nImages pasted and labeled\nDiscussion questions answered\nReflection written\nNotebook saved and pushed to GitHub\n\n\n\n\n\nCerillo, Inc. 2024. Duet Co-Culture Plate. Https://cerillo.bio/.\n\n\nSchleheck, David, Thomas P. Knepper, Klaus Fischer, and Alasdair M. Cook. 2004. “Mineralization of Individual Congeners of Linear Alkylbenzenesulfonate by Defined Pairs of Heterotrophic Bacteria.” Applied and Environmental Microbiology 70 (7): 4053–63. https://doi.org/10.1128/AEM.70.7.4053-4063.2004.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Module 5: Microbial Interactions</span>"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-05.html",
+    "href": "knowledge-check-05.html",
+    "title": "Module 5 Knowledge Check",
+    "section": "",
+    "text": "Question 1: Purpose of Co-culture Assays\nReturn to Module 5 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 5: Microbial Interactions. Test your understanding of co-culture assays and microbial interactions using Duet plates.\nWhat is the primary purpose of using co-culture assays in this module?",
+    "crumbs": [
+      "Module 5 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-05.html#question-1-purpose-of-co-culture-assays",
+    "href": "knowledge-check-05.html#question-1-purpose-of-co-culture-assays",
+    "title": "Module 5 Knowledge Check",
+    "section": "",
+    "text": "To identify antibiotic resistance\nTo investigate how microbial isolates interact when grown together in the same environment\nTo measure individual bacterial growth rates\nTo test metabolic capabilities one at a time",
+    "crumbs": [
+      "Module 5 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-05.html#question-2-duet-plate-design",
+    "href": "knowledge-check-05.html#question-2-duet-plate-design",
+    "title": "Module 5 Knowledge Check",
+    "section": "Question 2: Duet Plate Design",
+    "text": "Question 2: Duet Plate Design\nWhat is unique about the Duet plate design compared to standard 96-well plates?\n\nIt has 384 wells instead of 96\nIt has separated wells that allow two strains to grow in proximity but independently, with a diffusion barrier between them\nIt has temperature gradients across the wells\nIt has integrated oxygen sensors",
+    "crumbs": [
+      "Module 5 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-05.html#question-3-culture-dilution",
+    "href": "knowledge-check-05.html#question-3-culture-dilution",
+    "title": "Module 5 Knowledge Check",
+    "section": "Question 3: Culture Dilution",
+    "text": "Question 3: Culture Dilution\nWhy is it important to dilute cultures to a consistent density before seeding Duet plates?\n\nIt reduces contamination risk\nIt ensures that all wells start with comparable cell densities, making growth data comparable and interpretable\nIt slows bacterial growth\nIt prevents biofilm formation",
+    "crumbs": [
+      "Module 5 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-05.html#question-4-microbial-fluid-interactions",
+    "href": "knowledge-check-05.html#question-4-microbial-fluid-interactions",
+    "title": "Module 5 Knowledge Check",
+    "section": "Question 4: Microbial Fluid Interactions",
+    "text": "Question 4: Microbial Fluid Interactions\nWhich of the following is an example of microbial interaction in a co-culture?\n\nOnly competitive growth for nutrients\nCompetition, cooperation, quorum sensing, or production of inhibitory compounds\nOnly cooperative growth\nNo interactions occur between different species",
+    "crumbs": [
+      "Module 5 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-05.html#question-5-data-interpretation-challenge",
+    "href": "knowledge-check-05.html#question-5-data-interpretation-challenge",
+    "title": "Module 5 Knowledge Check",
+    "section": "Question 5: Data Interpretation Challenge",
+    "text": "Question 5: Data Interpretation Challenge\nYou observe that in a co-culture of Strain A and Strain B on Duet plates, Strain A grows well alone but shows reduced growth when co-cultured with Strain B. Strain B shows similar growth in both conditions. What does this suggest?\n\nStrain B is growing better overall\nStrain B may be producing an inhibitory compound or competing for a critical resource that affects Strain A\nThe experiment failed\nNo interaction is occurring",
+    "crumbs": [
+      "Module 5 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-05.html#question-6-well-contamination",
+    "href": "knowledge-check-05.html#question-6-well-contamination",
+    "title": "Module 5 Knowledge Check",
+    "section": "Question 6: Well Contamination",
+    "text": "Question 6: Well Contamination\nWhat is the most reliable way to detect contamination in Duet well assays?\n\nOnly visual inspection\nSmell the plate\nCompare growth patterns to controls, observe unexpected turbidity or color changes in negative controls, and check for unexpected growth in wells that should be sterile\nMeasure only optical density\n\n\nReview these learning outcomes to deepen your understanding:\n\nExplain the purpose of Duet wells/plates and co-culture assays\nDiscuss the significance of microbial fluid interactions\nPractice consistently seeding wells without contamination\nCollect and interpret growth data from Duet co-culture plates\n\nNext Steps: If you found any questions challenging, revisit the microbial interactions section in Module 5 and practice analyzing your co-culture data.",
+    "crumbs": [
+      "Module 5 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "module-06.html",
+    "href": "module-06.html",
+    "title": "Module 6: Microbial Genome Sequencing",
+    "section": "",
+    "text": "Background\nView Slide Deck Take Knowledge Check Open Virtual Lab\nThis module connects phenotype to genotype by sequencing the genome of the isolate. DNA is extracted using the NO-MISS workflow (Oxford Nanopore Technologies 2024b, 2024a), quantified with a Qubit fluorometer (Thermo Fisher Scientific 2024), and analyzed with Oxford Nanopore long-read sequencing (Wang et al. 2021; Wick et al. 2017) and downstream genome assembly tools in BV-BRC (Olson et al. 2023).\nFigure Figure 6.1 summarizes the sequencing and downstream analysis pipeline from isolate DNA to annotated genome.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Module 6: Microbial Genome Sequencing</span>"
+    ]
+  },
+  {
+    "objectID": "module-06.html#background",
+    "href": "module-06.html#background",
+    "title": "Module 6: Microbial Genome Sequencing",
+    "section": "",
+    "text": "Figure 6.1: Nanopore sequencing and downstream analysis workflow. Created with BioRender.com.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Module 6: Microbial Genome Sequencing</span>"
+    ]
+  },
+  {
+    "objectID": "module-06.html#criteria-for-success",
+    "href": "module-06.html#criteria-for-success",
+    "title": "Module 6: Microbial Genome Sequencing",
+    "section": "Criteria for Success",
+    "text": "Criteria for Success\nSuccessful completion requires participation in DNA isolation and sequencing preparation, collection of analyzable data, and a complete ELN entry.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Module 6: Microbial Genome Sequencing</span>"
+    ]
+  },
+  {
+    "objectID": "module-06.html#learning-outcomes",
+    "href": "module-06.html#learning-outcomes",
+    "title": "Module 6: Microbial Genome Sequencing",
+    "section": "Learning Outcomes",
+    "text": "Learning Outcomes\n\nList safety considerations for extracting DNA from microbial isolates. (CO 3, 4, 5)\nExplain the purpose of the reagents used for DNA extraction. (CO 3, 4, 5)\nDiscuss the significance of high-molecular-weight DNA for sequencing. (CO 3, 4, 5)\nPractice extracting DNA from liquid cultures. (CO 3, 4, 5)\nPractice quantifying DNA using a Qubit fluorometer. (CO 3, 4, 5)\nDescribe the purpose, methods, and preliminary results of your DNA extraction, quantification, and sequencing experiments. (CO 2, 3, 8, 9)\nCollect data from DNA extractions. (CO 6, 8)\nInterpret DNA quantification and sequencing data. (CO 6, 7, 8)\nRevise the draft for your individual and group projects. (CO 3, 9)\nAnalyze how this experiment contributes to your overall experimental goal. (CO 1)",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Module 6: Microbial Genome Sequencing</span>"
+    ]
+  },
+  {
+    "objectID": "module-06.html#skills-and-knowledge",
+    "href": "module-06.html#skills-and-knowledge",
+    "title": "Module 6: Microbial Genome Sequencing",
+    "section": "Skills and Knowledge",
+    "text": "Skills and Knowledge\nCompleting this module will help you develop and practice the following skills and knowledge, which you can include in your curriculum vitae.\n\nSkills\nThis module helps you practice the following essential skills for safe and effective lab work with microbial isolates. Additionally, you will learn to extract, sequence, and analyze bacterial DNA. After completing this lab, you will gain the following lab skills:\n\nLab safety and proper personal protective equipment (PPE)\nMicrobial DNA extraction and quantification\nAnalysis of microbial DNA sequence data\n\n\n\nKnowledge\nThis module will also help you become familiar with the following important content in microbial genomics lab settings:\n\nUnderstanding PPE requirements for DNA isolation and purification from microbes\nFamiliarity with DNA extraction and quantification methods\nUnderstanding of Oxford Nanopore Technologies (ONT) DNA sequencing",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Module 6: Microbial Genome Sequencing</span>"
+    ]
+  },
+  {
+    "objectID": "module-06.html#procedures",
+    "href": "module-06.html#procedures",
+    "title": "Module 6: Microbial Genome Sequencing",
+    "section": "Procedures",
+    "text": "Procedures\n\nLab Safety\n\nBefore Lab\n\nWear the correct PPE (lab coat, goggles, and gloves).\nWipe the lab bench with 70% ethanol.\nBefore working with microorganisms, carefully wipe pipettors with 70% ethanol.\n\n\n\nDuring Lab\n\nTreat all tips as potential biohazards.\nRemove your PPE if you are leaving the lab (water/bio break).\nDiscard samples and disposable lab items in the correct trash bins.\nTry to keep personal items (computers, phones, etc.) usage to a minimum.\n\n\n\nAfter Lab\n\nWipe your station with 70% ethanol.\nIf you touched any personal items during the lab, wipe them with 70% ethanol before leaving.\nDispose of gloves in the main biohazard waste container.\nDispose of used petri dishes in the biohazard bin.\nAll liquids containing bacteria must be poured into a beaker for bleach decontamination (found on the blue bench paper by the sink, labeled “liquid”).\nGlass tubes can be placed into a beaker (on the blue bench paper by the sink, labeled “glass”).\nAll bacterial growth plates can be thrown away in the biohazard trash.\nReturn all reusable materials to our storage drawers.\nWipe down all surfaces with ethanol.\nRemove PPE.\nWash your hands.\n\n\n\n\nMethods: What Was Prepared in Advance\n\nStart an overnight culture of your isolate in Tryptic Soy Broth (TSB, 2.5 mL per tube) by using a sterile loop to obtain one colony from an agar plate and inoculate TSB.\nIncubate with shaking at 30°C overnight.\nFor general bacterial inputs, reconstitute the lysozyme in TE buffer to 10 mg/mL. We recommend preparing enzymes freshly on the day, as enzymatic activity reduces over time once reconstituted.\n\n\n\nMethods: Day of the Lab\n\nWe will follow the Nanopore-only Microbial Isolate Sequencing Solution (NO-MISS) associated extraction protocols.\nObtain your liquid culture and spin down 1.0 mL of culture.\nIn a fresh 1.5 mL Eppendorf DNA LoBind tube, centrifuge 1,000 µL at 12,000 × g for 1 minute.\nRemove the supernatant and resuspend the pellet in 100 µL TE buffer with 10 µL lysozyme.\nIncubate at 37°C for 10 minutes in a thermomixer at 500 RPM. If a thermomixer is unavailable, the reaction can be incubated stationary and agitated by gently flicking for 10 seconds every two minutes.\nCombine the following reagents with your sample in the 1.5 mL Eppendorf DNA LoBind tube, and mix by vortexing:\n\n\n\n\nTable 6.1: Enzyme digestion reaction mix\n\n\n\n\n\nReagent\nVolume\n\n\n\n\nProteinase K\n10 µL\n\n\nRNase A\n3 µL\n\n\nTotal (with sample)\n113 µL\n\n\n\n\n\n\n\nVortexing your sample before adding the CTAB buffer allows the enzymes to fully mix with the bacterial cells, as the mixture can become viscous.\nAdd 200 µL of CTAB buffer and mix by vortexing. Extractions performed using the CTAB buffer improve sequencing health and output compared to using NEB Lysis Buffer from the Monarch Spin gDNA Extraction Kit.\n\nIMPORTANT: The full 30-minute incubation must be completed to ensure Proteinase K and RNase A activity occurs, regardless of turbidity.\n\nIncubate at 56°C for 30 minutes in a thermomixer at 1,000 RPM.\n\nNote: Depending on the bacterial input, the solution may become fully transparent or may remain hazy.\nINFO: The Monarch Spin gDNA Extraction Kit is used for gDNA extraction. The remainder of this method is written following the Genomic DNA Binding and Elution protocol with our recommended alterations.\n\nPreheat the Monarch® gDNA Elution Buffer to 60°C for later use.\n\nIMPORTANT: The ratio of binding buffer to lysate (2:1) is important for column binding efficiency. We recommend taking through 200 µL of lysate for use with 400 µL of binding buffer per sample. To run more samples from the same isolate, the volumes can be increased while maintaining the 2:1 ratio of buffer to lysate.\n\nCombine the following reagents in a clean 1.5 mL Eppendorf DNA LoBind tube:\n\n\n\n\nTable 6.2: Genomic DNA binding mix\n\n\n\n\n\nReagent\nVolume\n\n\n\n\nLysate from the previous step\n200 µL\n\n\nMonarch® gDNA Binding Buffer\n400 µL\n\n\nTotal (with sample)\n600 µL\n\n\n\n\n\n\n\nEnsure the reaction is thoroughly mixed by pipetting until the liquid is homogeneous. Thorough mixing is essential to ensure the DNA binds properly to the column and to homogenize the CTAB and Monarch® gDNA Binding Buffer, which solidify on initial contact.\nTransfer the reaction to a Monarch® Spin Column pre-inserted into a Monarch® collection tube, without touching the upper column area.\nClose the tube and centrifuge for 3 minutes at 1,000 × g to bind the gDNA and then for 1 minute at maximum speed (&gt; 12,000 × g) to clear the membrane. Do not empty or remove the collection tube from the centrifuge when changing settings.\nRemove the gDNA spin column from the collection tube and discard the tube with the flow-through.\nTransfer the gDNA spin column to a new collection tube and add 500 µL Monarch® gDNA Wash Buffer.\n\nIMPORTANT: Do NOT vortex.\n\nClose the collection tube and invert multiple times until the wash buffer reaches the cap.\nImmediately centrifuge the collection tube for 1 minute at maximum speed (&gt; 12,000 × g). Remove the gDNA spin column from the collection tube to discard the flow-through.\nRe-insert the gDNA spin column into the collection tube, add 500 µL gDNA wash buffer, and close the tube.\nImmediately centrifuge the collection tube for 1 minute at maximum speed (&gt; 12,000 × g). Remove the gDNA spin column from the collection tube to discard the flow-through.\nAfter centrifugation, ensure there is no liquid in the gDNA spin column above or below the silica membrane. If there is liquid, repeat the centrifugation until all liquid is removed.\n\nIMPORTANT: Preheating the Monarch® gDNA Elution Buffer to 60°C is essential for maximum recovery of larger gDNA fragments.\n\nPlace the gDNA spin column in a DNase-free 1.5 mL microfuge tube and add 100 µL of preheated Monarch® gDNA Elution Buffer. Close the tube and incubate at room temperature for 1 minute.\n\nTIP: If extractions are not yielding high enough concentrations of DNA for 200 ng per sample, less gDNA elution buffer can be run through the column to increase the concentration.\nNote: Elution of less than 100 µL results in lower total yield, and elution of less than 50 µL is not recommended.\nWe recommend repeating the elution by passing the 100 µL of eluate through the column once more.\n\nCentrifuge for 1 minute at maximum speed (&gt; 12,000 × g) to elute the gDNA into the 1.5 mL microfuge tube. The gDNA spin column can be discarded.\nQuantify 1 µL of eluted sample using a Qubit fluorometer.\n\nAdd 1 µL of eluted sample (DNA) to a Qubit tube with 199 µL of 1X High Sensitivity (HS) Assay mix.\nRecord the DNA concentration in your notes and on the tubes.\nThe expected yield is ~15–20 ng/µL per sample with a DNA Integrity Number (DIN) of ~9.\nStore at 4°C or -20°C until use.\n\n\nGenomic DNA quantification will be performed with a Qubit fluorometer.\nFigure Figure 6.2 illustrates the Qubit measurement setup used to quantify extracted DNA prior to library preparation.\n\n\n\n\n\n\nFigure 6.2: Qubit fluorometer workflow for DNA quantification. Created with BioRender.com.\n\n\n\nFigure Figure 6.3 summarizes the rapid barcoding library-preparation workflow used before sequencing.\n\n\n\n\n\n\nFigure 6.3: Nanopore rapid barcoding workflow for sequencing library preparation. Created with BioRender.com.\n\n\n\n\n\nMethods: Library Prep\n\nWe will prepare our samples for sequencing by following the Nanopore-only Microbial Isolate Sequencing Solution (NO-MISS) from cell cultures using SQK-RBK114 (.24 or .96) protocol.\nTake 10 µL of your DNA and transfer it to a PCR tube to obtain at least 200 ng of DNA.\nFollow the protocol linked above.\n\n\n\nMethods: Genome Analysis\n\nCreate a free BV-BRC.org account. Share your username with your instructors.\nAccess the sequences in our shared BV-BRC workspace.\nObtain concatenated sequences for your isolate from the shared workspace.\nFollow the BV-BRC Comprehensive Genome Analysis Service Tutorial.\nStart a job to assemble and annotate your genome by:\n\nIndicating the file(s) for your long-read Nanopore sequences (single read)\nIndicating the files for your paired Illumina sequences (paired reads). There should be R1 and R2 files for your isolate.\nLeaving the assembly parameters on auto\n\nSubmit the job.\nWait ~30 minutes to overnight, depending on server load.\nCreate a free SeqHub account.\nUpload the assembled genome FASTA file from BV-BRC.org Comprehensive Genome Analysis Service to annotate and explore in SeqHub.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Module 6: Microbial Genome Sequencing</span>"
+    ]
+  },
+  {
+    "objectID": "module-06.html#dataresults",
+    "href": "module-06.html#dataresults",
+    "title": "Module 6: Microbial Genome Sequencing",
+    "section": "Data/Results",
+    "text": "Data/Results\nPaste a picture of any figures or images generated from your data:\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your results.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Module 6: Microbial Genome Sequencing</span>"
+    ]
+  },
+  {
+    "objectID": "module-06.html#result-analysis",
+    "href": "module-06.html#result-analysis",
+    "title": "Module 6: Microbial Genome Sequencing",
+    "section": "Result Analysis",
+    "text": "Result Analysis\nDiscuss DNA yield, sample quality, and whether the sequencing-related results matched expectations. Include factors that may have affected DNA recovery and what you would change next time.\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your result analysis.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Module 6: Microbial Genome Sequencing</span>"
+    ]
+  },
+  {
+    "objectID": "module-06.html#discussion",
+    "href": "module-06.html#discussion",
+    "title": "Module 6: Microbial Genome Sequencing",
+    "section": "Discussion",
+    "text": "Discussion\n\nIn which ways are microbial genome assembly and annotation tools beneficial for research? Think about what additional uses this information can have.\nWhat other sequencing tools do you know? What makes nanopore sequencing different from others?\nIdentify at least one change made to the lab protocol, whether intentional or accidental (e.g., wrong amount of reagent used, contamination, etc.). How did, or could, this change or accident impact your final results?\n\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your discussion.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Module 6: Microbial Genome Sequencing</span>"
+    ]
+  },
+  {
+    "objectID": "module-06.html#checklist-before-submission",
+    "href": "module-06.html#checklist-before-submission",
+    "title": "Module 6: Microbial Genome Sequencing",
+    "section": "Checklist Before Submission",
+    "text": "Checklist Before Submission\n\nAll sections completed\nImages pasted and labeled\nDiscussion questions answered\nReflection written\nNotebook saved and pushed to GitHub\n\n\n\n\n\nOlson, Robert D., Rida Assaf, Thomas Brettin, et al. 2023. “Introducing the Bacterial and Viral Bioinformatics Resource Center (BV-BRC): A Resource Combining PATRIC, IRD and ViPR.” Nucleic Acids Research 51 (D1): D678–89. https://doi.org/10.1093/nar/gkac1003.\n\n\nOxford Nanopore Technologies. 2024a. Nanopore-Only Microbial Isolate Sequencing Solution (NO-MISS) from Cell Cultures Using SQK-RBK114. Https://nanoporetech.com/document/no-miss-isolate-sequencing-rapid-barcoding-v14.\n\n\nOxford Nanopore Technologies. 2024b. Nanopore-Only Microbial Isolate Sequencing Solution (NO-MISS): Associated Extraction Methods. Https://nanoporetech.com/document/extraction-method-group/nanopore-only-microbial-isolate-sequencing-solution-no-miss-associated.\n\n\nThermo Fisher Scientific. 2024. Qubit dsDNA HS Assay Kit User Guide. Https://www.thermofisher.com/order/catalog/product/Q32851.\n\n\nWang, Yunhao, Yue Zhao, Audrey Bollas, Yuru Wang, and Kin Fai Au. 2021. “Nanopore Sequencing Technology, Bioinformatics and Applications.” Nature Biotechnology 39 (11): 1348–65. https://doi.org/10.1038/s41587-021-01108-x.\n\n\nWick, Ryan R., Louise M. Judd, Claire L. Gorrie, and Kathryn E. Holt. 2017. “Completing Bacterial Genome Assemblies with Multiplex MinION Sequencing.” Microbial Genomics 3 (10): e000132. https://doi.org/10.1099/mgen.0.000132.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Module 6: Microbial Genome Sequencing</span>"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-06.html",
+    "href": "knowledge-check-06.html",
+    "title": "Module 6 Knowledge Check",
+    "section": "",
+    "text": "Question 1: Purpose of DNA Extraction\nReturn to Module 6 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 6: Microbial Genome Sequencing. Test your understanding of DNA extraction, quantification, and preparation for sequencing.\nWhat is the primary goal of the DNA extraction protocol in this module?",
+    "crumbs": [
+      "Module 6 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-06.html#question-1-purpose-of-dna-extraction",
+    "href": "knowledge-check-06.html#question-1-purpose-of-dna-extraction",
+    "title": "Module 6 Knowledge Check",
+    "section": "",
+    "text": "To identify all genes in the genome\nTo obtain high-molecular-weight DNA from cells that is clean and suitable for sequencing\nTo measure bacterial cell count\nTo separate chromosomal from plasmid DNA",
+    "crumbs": [
+      "Module 6 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-06.html#question-2-dna-extraction-reagents",
+    "href": "knowledge-check-06.html#question-2-dna-extraction-reagents",
+    "title": "Module 6 Knowledge Check",
+    "section": "Question 2: DNA Extraction Reagents",
+    "text": "Question 2: DNA Extraction Reagents\nWhat is the purpose of the lysis buffer in the DNA extraction protocol?\n\nTo kill the bacterial cells\nTo rupture the cell membrane and cell wall, releasing cellular contents including DNA\nTo precipitate proteins\nTo remove RNA specifically",
+    "crumbs": [
+      "Module 6 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-06.html#question-3-why-high-molecular-weight-dna",
+    "href": "knowledge-check-06.html#question-3-why-high-molecular-weight-dna",
+    "title": "Module 6 Knowledge Check",
+    "section": "Question 3: Why High-Molecular-Weight DNA?",
+    "text": "Question 3: Why High-Molecular-Weight DNA?\nWhy is high-molecular-weight DNA important for genome sequencing?\n\nIt sequences faster\nIt indicates intact genomic DNA without degradation, which improves sequencing library quality and read length\nIt is less expensive to sequence\nIt eliminates the need for assembly",
+    "crumbs": [
+      "Module 6 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-06.html#question-4-qubit-fluorometer-function",
+    "href": "knowledge-check-06.html#question-4-qubit-fluorometer-function",
+    "title": "Module 6 Knowledge Check",
+    "section": "Question 4: Qubit Fluorometer Function",
+    "text": "Question 4: Qubit Fluorometer Function\nWhat does the Qubit fluorometer measure?\n\nDNA purity\nDNA concentration by using fluorescent dyes that bind to double-stranded DNA\nProtein concentration\nFragment size distribution",
+    "crumbs": [
+      "Module 6 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-06.html#question-5-dna-purity-assessment",
+    "href": "knowledge-check-06.html#question-5-dna-purity-assessment",
+    "title": "Module 6 Knowledge Check",
+    "section": "Question 5: DNA Purity Assessment",
+    "text": "Question 5: DNA Purity Assessment\nAfter DNA extraction, you measure your sample at 260 nm and 280 nm using a spectrophotometer. A ratio of 1.8 is typically considered:\n\nHigh protein contamination\nGood DNA purity with minimal protein contamination\nHigh salt contamination\nThe sample should be re-extracted",
+    "crumbs": [
+      "Module 6 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-06.html#question-6-liquid-vs.-solid-culture-dna",
+    "href": "knowledge-check-06.html#question-6-liquid-vs.-solid-culture-dna",
+    "title": "Module 6 Knowledge Check",
+    "section": "Question 6: Liquid vs. Solid Culture DNA",
+    "text": "Question 6: Liquid vs. Solid Culture DNA\nWhy do we extract DNA from liquid cultures rather than directly from agar plates?\n\nIt is faster\nLiquid cultures provide higher cell density and more consistent DNA yield compared to picking colonies from plates\nIt avoids contamination\nThere is no practical difference\n\n\nReview these learning outcomes to deepen your understanding:\n\nExplain the purpose of the reagents used for DNA extraction\nDiscuss the significance of high-molecular-weight DNA for sequencing\nPractice extracting DNA from liquid cultures\nPractice quantifying DNA using a Qubit fluorometer\n\nNext Steps: If you found any questions challenging, revisit the DNA extraction and quantification sections in Module 6, and ensure your extraction protocol yields high-quality DNA.",
+    "crumbs": [
+      "Module 6 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "module-07.html",
+    "href": "module-07.html",
+    "title": "Module 7: Data Analysis and Experimental Design",
+    "section": "",
+    "text": "Background\nView Slide Deck Take Knowledge Check Open Virtual Lab\nStudents now use sequence data generated earlier in the course to compare isolates with Delftia acidovorans SPH-1 and other related genomes. The goal is to identify genetic features that explain the observed phenotype. The BV-BRC Comprehensive Genome Analysis service (Olson et al. 2023) assembles long reads with Flye (Kolmogorov et al. 2019), evaluates assembly quality with QUAST (Gurevich et al. 2013), and annotates genomes with RASTtk (Brettin et al. 2015). The Similar Genome Finder uses Mash distances (Ondov et al. 2016), and the Genome Alignment tool is built on progressiveMauve (Darling et al. 2010). Annotated genomes can then be explored interactively in SeqHub (SeqHub 2024).\nFigure Figure 7.1 is reused from the sequencing workflow to anchor where assembly, annotation, and comparative analysis fit into the broader pipeline.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Module 7: Data Analysis and Experimental Design</span>"
+    ]
+  },
+  {
+    "objectID": "module-07.html#background",
+    "href": "module-07.html#background",
+    "title": "Module 7: Data Analysis and Experimental Design",
+    "section": "",
+    "text": "Figure 7.1: Sequencing-analysis pipeline reused for genome assembly and comparative interpretation. Created with BioRender.com.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Module 7: Data Analysis and Experimental Design</span>"
+    ]
+  },
+  {
+    "objectID": "module-07.html#criteria-for-success",
+    "href": "module-07.html#criteria-for-success",
+    "title": "Module 7: Data Analysis and Experimental Design",
+    "section": "Criteria for Success",
+    "text": "Criteria for Success\nSuccessful completion requires use of BV-BRC and SeqHub, careful documentation of outputs, and a complete ELN entry.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Module 7: Data Analysis and Experimental Design</span>"
+    ]
+  },
+  {
+    "objectID": "module-07.html#learning-outcomes",
+    "href": "module-07.html#learning-outcomes",
+    "title": "Module 7: Data Analysis and Experimental Design",
+    "section": "Learning Outcomes",
+    "text": "Learning Outcomes\n\nList safety considerations for extracting DNA from microbial isolates. (CO 3, 4, 5)\nExplain the purpose of the bioinformatics tools and workflows used. (CO 3, 4, 5)\nDiscuss the significance of genome assembly. (CO 3, 4, 5)\nPractice using web-based bioinformatics tools. (CO 3, 4, 5)\nPractice exploring genome assemblies and gene annotations. (CO 3, 4, 5)\nDescribe the workflow for assembly of microbial genomes. (CO 2, 3, 8, 9)\nCollect data from genome sequencing. (CO 6, 8)\nInterpret genomic data in the context of phenotypic analyses. (CO 6, 7, 8)\nRevise the draft for your individual and group projects. (CO 3, 9)\nAnalyze how this experiment contributes to your overall experimental goal. (CO 1)",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Module 7: Data Analysis and Experimental Design</span>"
+    ]
+  },
+  {
+    "objectID": "module-07.html#skills-and-knowledge",
+    "href": "module-07.html#skills-and-knowledge",
+    "title": "Module 7: Data Analysis and Experimental Design",
+    "section": "Skills and Knowledge",
+    "text": "Skills and Knowledge\nCompleting this module will help you develop and practice the following skills and knowledge, which you can include in your curriculum vitae.\n\nSkills\nThis module helps you practice the following essential skills for molecular biologists using sequencing technologies. You will learn to analyze sequence data using several tools. After completing this lab, you will gain the following lab skills:\n\nSequence read quality control (trimming/filtering) for long and short reads\nMicrobial genome assembly\nGenome annotation and exploration\n\n\n\nKnowledge\nThis module will also help you become familiar with the following important content in microbial genomics lab settings:\n\nUnderstanding the steps required to assemble a microbial genome\nFamiliarity with tools for read trimming/filtering, assembly, annotation, and metabolic modeling\nUnderstanding of cloud-based bioinformatics tool submission processes",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Module 7: Data Analysis and Experimental Design</span>"
+    ]
+  },
+  {
+    "objectID": "module-07.html#procedures",
+    "href": "module-07.html#procedures",
+    "title": "Module 7: Data Analysis and Experimental Design",
+    "section": "Procedures",
+    "text": "Procedures\n\nLab Safety\nThis is a bioinformatics lab.\n\n\nMethods: Data Analysis\n\nCreate a free BV-BRC.org account. Share your username with your instructors via the BV-BRC Usernames Spreadsheet.\nAccess the sequences in our shared BV-BRC workspace.\nObtain concatenated sequences for your isolate from the shared workspace.\nFollow the BV-BRC Comprehensive Genome Analysis Service Tutorial.\nStart a job to assemble and annotate your genome by:\n\nIndicating the file(s) for your long-read Nanopore sequences (single read). If available, include the Nanopore data from each run.\nIndicating the files for your paired Illumina sequences (paired reads). There should be R1 and R2 files for your isolate.\nLeaving the assembly parameters on auto.\n\nCreate an output folder in your BV-BRC workspace. Label the folder with your isolate’s name.\nSubmit the job on BV-BRC.org.\nWait ~30 minutes to overnight, depending on server load and data used for assembly.\nCreate a free SeqHub account.\nUpload the assembled genome FASTA file from the BV-BRC.org Comprehensive Genome Analysis Service to annotate and explore in SeqHub.\n\n\n\nMethods: Genome Comparisons\n\nUse BV-BRC to compare your genome to others in the database. For this, use the Similar Genome Finder tool. Review the Similar Genome Finder tutorial for this workflow.\nSelect your isolate’s genome.\nRun the workflow and compare results using Reference and Representative Genomes and all Public Genomes.\nSave your results and pie chart images.\nRecord the similar genomes you identified:\n\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your identified genomes.\n\n\n\nUse the Genome Alignment tool to compare your isolate’s genome to one or more similar genomes you identified in the previous step. Review the Genome Alignment tutorial for this tool.\n\n\n\nMethods: Annotation Review and Genome Exploration\n\nUse the results from the BV-BRC Comprehensive Genome Analysis service to review the annotation results.\nSelect the annotation report and review the findings.\nRecord the number of coding sequences (CDS) and other features found for your discussion.\nRecord the top functional assignments of the genes identified:\n\nWhat metabolic properties are most abundant? Record for your Discussion section.\nHow do these findings relate to your Biolog GEN III phenotypic data? Record for your Discussion section.\n\nReview the CGA report and note whether plasmids or antibiotic resistance genes were identified.\n\n\n\nMethods: Genome Exploration with SeqHub\n\nCreate a free SeqHub account.\nReview the features of this tool: SeqHub FAQ Documentation and SeqHub Tutorial Video (7 min).\nFind the FASTA file for your genome in BV-BRC and download it.\nUpload the FASTA file to SeqHub.\nExplore the genome considering:\n\nLow-confidence annotations: What are they? Are they novel genes?\nHypothetical genes: What could they do? Are they similar to other sequences?\nPredicted Protein Interactions (PPI) tool: Are there protein interactions that are intriguing and could support your research question?\nAI Agent: What questions can you ask the agent to learn about the genomic potential of your isolate?\nProtein Folding: Are there proteins of interest that could be folded?\n\nUse the AI agent to help you understand and search for genes.\nWhich genes of interest did you identify? Why are they intriguing? Keep these answers in mind when writing your Discussion section.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Module 7: Data Analysis and Experimental Design</span>"
+    ]
+  },
+  {
+    "objectID": "module-07.html#dataresults",
+    "href": "module-07.html#dataresults",
+    "title": "Module 7: Data Analysis and Experimental Design",
+    "section": "Data/Results",
+    "text": "Data/Results\nInclude any tables, figures, and images that you’ve generated from your data:\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your results; add images if applicable.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Module 7: Data Analysis and Experimental Design</span>"
+    ]
+  },
+  {
+    "objectID": "module-07.html#result-analysis",
+    "href": "module-07.html#result-analysis",
+    "title": "Module 7: Data Analysis and Experimental Design",
+    "section": "Result Analysis",
+    "text": "Result Analysis\nExplain how your isolate differs from the SPH-1 reference, how well the genomic data matches the phenotype, and what the assembly metrics suggest about data quality.\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your result analysis.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Module 7: Data Analysis and Experimental Design</span>"
+    ]
+  },
+  {
+    "objectID": "module-07.html#discussion",
+    "href": "module-07.html#discussion",
+    "title": "Module 7: Data Analysis and Experimental Design",
+    "section": "Discussion",
+    "text": "Discussion\n\nHow did BV-BRC assemble your genome? How “good” was your assembly? Hint: review the Assembly results folder from BV-BRC and note the number of contigs, their sizes, and any other relevant information.\nWhat factors can affect the quality of the assembled genome? Compared to other isolates sequenced, is your genome larger?\nApart from research, what other applications are there for gene prediction and annotation?\nWhat can the Predicted Protein Interactions (PPI) network contribute to your research?\nIdentify at least one change made to the lab protocol, whether intentional or accidental (e.g., wrong amount of reagent used, contamination, etc.). How did, or could, this change or accident impact your final results?\n\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your discussion.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Module 7: Data Analysis and Experimental Design</span>"
+    ]
+  },
+  {
+    "objectID": "module-07.html#checklist-before-submission",
+    "href": "module-07.html#checklist-before-submission",
+    "title": "Module 7: Data Analysis and Experimental Design",
+    "section": "Checklist Before Submission",
+    "text": "Checklist Before Submission\n\nAll sections completed\nImages pasted and labeled\nDiscussion questions answered\nReflection written\nNotebook saved and pushed to GitHub\n\n\n\n\n\nBrettin, Thomas, James J. Davis, Terry Disz, et al. 2015. “RASTtk: A Modular and Extensible Implementation of the RAST Algorithm for Building Custom Annotation Pipelines and Annotating Batches of Genomes.” Scientific Reports 5: 8365. https://doi.org/10.1038/srep08365.\n\n\nDarling, Aaron E., Bob Mau, and Nicole T. Perna. 2010. “progressiveMauve: Multiple Genome Alignment with Gene Gain, Loss and Rearrangement.” PLoS ONE 5 (6): e11147. https://doi.org/10.1371/journal.pone.0011147.\n\n\nGurevich, Alexey, Vladislav Saveliev, Nikolay Vyahhi, and Glenn Tesler. 2013. “QUAST: Quality Assessment Tool for Genome Assemblies.” Bioinformatics 29 (8): 1072–75. https://doi.org/10.1093/bioinformatics/btt086.\n\n\nKolmogorov, Mikhail, Jeffrey Yuan, Yu Lin, and Pavel A. Pevzner. 2019. “Assembly of Long, Error-Prone Reads Using Repeat Graphs.” Nature Biotechnology 37 (5): 540–46. https://doi.org/10.1038/s41587-019-0072-8.\n\n\nOlson, Robert D., Rida Assaf, Thomas Brettin, et al. 2023. “Introducing the Bacterial and Viral Bioinformatics Resource Center (BV-BRC): A Resource Combining PATRIC, IRD and ViPR.” Nucleic Acids Research 51 (D1): D678–89. https://doi.org/10.1093/nar/gkac1003.\n\n\nOndov, Brian D., Todd J. Treangen, Páll Melsted, et al. 2016. “Mash: Fast Genome and Metagenome Distance Estimation Using MinHash.” Genome Biology 17: 132. https://doi.org/10.1186/s13059-016-0997-x.\n\n\nSeqHub. 2024. SeqHub: Genome Exploration and Annotation Platform. Https://seqhub.org/.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Module 7: Data Analysis and Experimental Design</span>"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-07.html",
+    "href": "knowledge-check-07.html",
+    "title": "Module 7 Knowledge Check",
+    "section": "",
+    "text": "Question 1: Genome Assembly Purpose\nReturn to Module 7 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 7: Data Analysis and Experimental Design. Test your understanding of bioinformatics tools, genome assembly, and data interpretation.\nWhat is the primary purpose of genome assembly in bioinformatics?",
+    "crumbs": [
+      "Module 7 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-07.html#question-1-genome-assembly-purpose",
+    "href": "knowledge-check-07.html#question-1-genome-assembly-purpose",
+    "title": "Module 7 Knowledge Check",
+    "section": "",
+    "text": "To identify all proteins in the cell\nTo reconstruct a complete or nearly complete genome from sequencing reads\nTo identify contaminating sequences\nTo measure gene expression levels",
+    "crumbs": [
+      "Module 7 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-07.html#question-2-significance-of-assembly-quality",
+    "href": "knowledge-check-07.html#question-2-significance-of-assembly-quality",
+    "title": "Module 7 Knowledge Check",
+    "section": "Question 2: Significance of Assembly Quality",
+    "text": "Question 2: Significance of Assembly Quality\nWhy is high-quality genome assembly important for downstream analysis?\n\nIt makes analysis faster only\nIt ensures accurate gene annotations, predictions of gene function, and reliable evolutionary comparisons\nAssembly quality does not matter for downstream analysis\nOnly the total number of reads matters",
+    "crumbs": [
+      "Module 7 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-07.html#question-3-gene-annotation",
+    "href": "knowledge-check-07.html#question-3-gene-annotation",
+    "title": "Module 7 Knowledge Check",
+    "section": "Question 3: Gene Annotation",
+    "text": "Question 3: Gene Annotation\nWhat is gene annotation in the context of genome analysis?\n\nAdding notes to lab notebook entries\nThe process of identifying genes and predicting their functions from genomic sequence data\nColoring genes on a map\nMeasuring how genes are expressed",
+    "crumbs": [
+      "Module 7 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-07.html#question-4-web-based-bioinformatics-tools",
+    "href": "knowledge-check-07.html#question-4-web-based-bioinformatics-tools",
+    "title": "Module 7 Knowledge Check",
+    "section": "Question 4: Web-Based Bioinformatics Tools",
+    "text": "Question 4: Web-Based Bioinformatics Tools\nWhich of the following is an advantage of using web-based bioinformatics platforms for genome analysis?\n\nThey require no bioinformatics knowledge\nThey provide accessible analysis without requiring personal installation of complex software; suitable for educational and preliminary analyses\nThey are always faster than local analysis\nThey eliminate the need to understand your data",
+    "crumbs": [
+      "Module 7 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-07.html#question-5-phylogenetic-analysis",
+    "href": "knowledge-check-07.html#question-5-phylogenetic-analysis",
+    "title": "Module 7 Knowledge Check",
+    "section": "Question 5: Phylogenetic Analysis",
+    "text": "Question 5: Phylogenetic Analysis\nIf you perform a phylogenetic analysis of your isolate’s genome and find it clusters with a known species, what does this suggest?\n\nYour isolate is definitely that species\nYour isolate is likely closely related to that species evolutionarily; additional analysis is needed for definitive identification\nThe analysis failed\nNo conclusion can be drawn",
+    "crumbs": [
+      "Module 7 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-07.html#question-6-integrating-phenotypic-and-genomic-data",
+    "href": "knowledge-check-07.html#question-6-integrating-phenotypic-and-genomic-data",
+    "title": "Module 7 Knowledge Check",
+    "section": "Question 6: Integrating Phenotypic and Genomic Data",
+    "text": "Question 6: Integrating Phenotypic and Genomic Data\nWhy is it valuable to combine phenotypic data (from Biolog plates) with genomic data in your analysis?\n\nTo fill time\nTo connect observable characteristics with genetic potential and identify genes responsible for specific phenotypes\nThey provide redundant information\nOnly one type of data is necessary\n\n\nReview these learning outcomes to deepen your understanding:\n\nExplain the purpose of bioinformatics tools and workflows\nDiscuss the significance of genome assembly\nPractice using web-based bioinformatics tools\nPractice exploring genome assemblies and gene annotations\nInterpret genomic data in the context of phenotypic analyses\n\nNext Steps: If you found any questions challenging, revisit the bioinformatics sections in Module 7 and practice using the web-based tools to explore your own or model organism genomes.",
+    "crumbs": [
+      "Module 7 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "module-08.html",
+    "href": "module-08.html",
+    "title": "Module 8: Share Your Results",
+    "section": "",
+    "text": "Overview\nView Slide Deck Take Knowledge Check Open Virtual Lab\nWeek 15 is the capstone module. Students design or repeat an experiment, analyze the results, and connect the final experiment back to the semester’s genomic and phenotypic findings.\nFigure Figure 8.1 provides a visual divider for the capstone week highlighting bacterial colonies streaked on agar.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Module 8: Share Your Results</span>"
+    ]
+  },
+  {
+    "objectID": "module-08.html#overview",
+    "href": "module-08.html#overview",
+    "title": "Module 8: Share Your Results",
+    "section": "",
+    "text": "Figure 8.1: Capstone module banner illustrating streaked bacterial colonies on agar. Created with BioRender.com.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Module 8: Share Your Results</span>"
+    ]
+  },
+  {
+    "objectID": "module-08.html#background",
+    "href": "module-08.html#background",
+    "title": "Module 8: Share Your Results",
+    "section": "Background",
+    "text": "Background\nWrite a short paragraph describing your strain, the experiment your team will perform, the science behind it, and how the experiment supports your final research goal.\n\n\n\n\n\n\nNote\n\n\n\nAdd background here.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Module 8: Share Your Results</span>"
+    ]
+  },
+  {
+    "objectID": "module-08.html#criteria-for-success",
+    "href": "module-08.html#criteria-for-success",
+    "title": "Module 8: Share Your Results",
+    "section": "Criteria for Success",
+    "text": "Criteria for Success\nSuccessful completion requires full participation in the designed experiment, careful documentation, and a complete ELN entry with results and reflection.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Module 8: Share Your Results</span>"
+    ]
+  },
+  {
+    "objectID": "module-08.html#learning-outcomes",
+    "href": "module-08.html#learning-outcomes",
+    "title": "Module 8: Share Your Results",
+    "section": "Learning Outcomes",
+    "text": "Learning Outcomes\n\nList safety considerations for working with microbial isolates. (CO 3, 4, 5)\nReview techniques, concepts, and experiments from the course. (CO 3, 4, 5)\nPractice repeating experiments to improve consistency and reproducibility. (CO 3, 4, 5)\nDescribe the purpose, methods, and results of the experiment your team designs. (CO 2, 3, 8, 9)\nInterpret genomic data, including gene annotations and protein interaction predictions. (CO 6, 7, 8)\nRevise the draft for your individual and group projects. (CO 3, 9)\nAnalyze how this experiment contributes to your overall experimental goal. (CO 1)",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Module 8: Share Your Results</span>"
+    ]
+  },
+  {
+    "objectID": "module-08.html#skills-and-knowledge",
+    "href": "module-08.html#skills-and-knowledge",
+    "title": "Module 8: Share Your Results",
+    "section": "Skills and Knowledge",
+    "text": "Skills and Knowledge\nCompleting this module will help you develop and practice the following skills and knowledge, which you can include in your curriculum vitae.\n\nSkills\nThis module helps you practice the following essential skills for research and experimental preparation and execution. After completing this lab, you will gain the following lab skills:\n\n\n\n\n\n\nNote\n\n\n\nAdd skills here.\n\n\n\n\nKnowledge\nThis module will also help you become familiar with the following important content in microbiology lab settings:\n\n\n\n\n\n\nNote\n\n\n\nAdd knowledge here.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Module 8: Share Your Results</span>"
+    ]
+  },
+  {
+    "objectID": "module-08.html#procedures",
+    "href": "module-08.html#procedures",
+    "title": "Module 8: Share Your Results",
+    "section": "Procedures",
+    "text": "Procedures\n\nLab Safety\n\nBefore Lab\n\nWear the correct PPE (lab coat, goggles, and gloves).\nWipe the lab bench with 70% ethanol.\nBefore working with microorganisms, carefully wipe pipettors with 70% ethanol.\n\n\n\nDuring Lab\n\nTreat all tips as potential biohazards.\nRemove your PPE if you are leaving the lab (water/bio break).\nDiscard samples and disposable lab items in the correct trash bins.\nTry to keep personal items (computers, phones, etc.) usage to a minimum.\n\n\n\nAfter Lab\n\nWipe your station with 70% ethanol.\nIf you touched any personal items during the lab, wipe them with 70% ethanol before leaving.\nDispose of gloves in the main biohazard waste container.\nDispose of used petri dishes in the biohazard bin.\nAll liquids containing bacteria must be poured into a beaker for bleach decontamination (found on the blue bench paper by the sink, labeled “liquid”).\nGlass tubes can be placed into a beaker (on the blue bench paper by the sink, labeled “glass”).\nAll bacterial growth plates can be thrown away in the biohazard trash.\nReturn all reusable materials to our storage drawers.\nWipe down all surfaces with ethanol.\nRemove PPE.\nWash your hands.\n\n\n\n\nMethods\nWrite your Methods/Procedures here. The purpose is to enable someone else to replicate your experiment, giving as much detail as needed. Include your data analysis plan as well.\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with the description of the methods you used.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Module 8: Share Your Results</span>"
+    ]
+  },
+  {
+    "objectID": "module-08.html#dataresults",
+    "href": "module-08.html#dataresults",
+    "title": "Module 8: Share Your Results",
+    "section": "Data/Results",
+    "text": "Data/Results\nWhat results did you get, and what do they mean? Share your results!\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your results; add images if applicable.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Module 8: Share Your Results</span>"
+    ]
+  },
+  {
+    "objectID": "module-08.html#result-analysis",
+    "href": "module-08.html#result-analysis",
+    "title": "Module 8: Share Your Results",
+    "section": "Result Analysis",
+    "text": "Result Analysis\nWrite an analysis of your results; explain what these results mean, and whether this matches what was expected.\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your result analysis.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Module 8: Share Your Results</span>"
+    ]
+  },
+  {
+    "objectID": "module-08.html#discussion",
+    "href": "module-08.html#discussion",
+    "title": "Module 8: Share Your Results",
+    "section": "Discussion",
+    "text": "Discussion\n\nWhat did you learn from exploring your genome assembly and annotation with BV-BRC and SeqHub?\nWere you able to conduct and repeat your proposed experiment at least once? Why or why not?\nWhat findings did you obtain, and what are their implications?\nWhat experiment would you do next, and why?\n\n\n\n\n\n\n\nNote\n\n\n\nReplace the note with your discussion.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Module 8: Share Your Results</span>"
+    ]
+  },
+  {
+    "objectID": "module-08.html#checklist-before-submission",
+    "href": "module-08.html#checklist-before-submission",
+    "title": "Module 8: Share Your Results",
+    "section": "Checklist Before Submission",
+    "text": "Checklist Before Submission\n\nAll sections completed\nImages pasted and labeled\nDiscussion questions answered\nReflection written\nNotebook saved and pushed to GitHub",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Module 8: Share Your Results</span>"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-08.html",
+    "href": "knowledge-check-08.html",
+    "title": "Module 8 Knowledge Check",
+    "section": "",
+    "text": "Question 1: Experimental Design Review\nReturn to Module 8 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 8: Share Your Results. Test your understanding of experimental design, data interpretation, and scientific communication.\nWhen designing your capstone experiment, what is the most important consideration?",
+    "crumbs": [
+      "Module 8 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-08.html#question-1-experimental-design-review",
+    "href": "knowledge-check-08.html#question-1-experimental-design-review",
+    "title": "Module 8 Knowledge Check",
+    "section": "",
+    "text": "Using the most expensive equipment available\nFormulating a clear research question that connects to your earlier experiments and can be answered with available methods\nConducting as many replicates as possible\nChoosing the most difficult procedure",
+    "crumbs": [
+      "Module 8 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-08.html#question-2-reproducibility-and-consistency",
+    "href": "knowledge-check-08.html#question-2-reproducibility-and-consistency",
+    "title": "Module 8 Knowledge Check",
+    "section": "Question 2: Reproducibility and Consistency",
+    "text": "Question 2: Reproducibility and Consistency\nThroughout this course, you have repeated techniques multiple times. Why is this emphasis on reproducibility important?\n\nTo waste time\nTo demonstrate that your results are reliable and not due to chance; consistent results indicate sound technique and methodology\nBecause lab time must be filled\nOnly the first attempt is scientifically valid",
+    "crumbs": [
+      "Module 8 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-08.html#question-3-integrating-multiple-data-types",
+    "href": "knowledge-check-08.html#question-3-integrating-multiple-data-types",
+    "title": "Module 8 Knowledge Check",
+    "section": "Question 3: Integrating Multiple Data Types",
+    "text": "Question 3: Integrating Multiple Data Types\nYour capstone project involves phenotypic (Biolog), growth curve, and genomic data. Why integrate all three data types?\n\nTo confuse readers\nTo provide multiple independent lines of evidence supporting your conclusions; different data types answer different questions about your isolate\nThey are redundant; only one is necessary\nTo increase the page count of your report",
+    "crumbs": [
+      "Module 8 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-08.html#question-4-communicating-scientific-results",
+    "href": "knowledge-check-08.html#question-4-communicating-scientific-results",
+    "title": "Module 8 Knowledge Check",
+    "section": "Question 4: Communicating Scientific Results",
+    "text": "Question 4: Communicating Scientific Results\nWhat is the primary audience for scientific communication of your results?\n\nOnly your instructor\nOther researchers and educators who need to understand your findings and methods to evaluate and build upon your work\nOnly people in your lab\nSocial media followers",
+    "crumbs": [
+      "Module 8 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-08.html#question-5-limitations-and-future-directions",
+    "href": "knowledge-check-08.html#question-5-limitations-and-future-directions",
+    "title": "Module 8 Knowledge Check",
+    "section": "Question 5: Limitations and Future Directions",
+    "text": "Question 5: Limitations and Future Directions\nAn important part of scientific communication is discussing limitations of your study. Which of the following is a valid limitation?\n\nThe experiment was hard to do\nWe only tested three carbon sources instead of all 94; conclusions may not apply to other conditions\nWe didn’t have enough time\nThe technique was not interesting",
+    "crumbs": [
+      "Module 8 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "knowledge-check-08.html#question-6-linking-results-to-broader-concepts",
+    "href": "knowledge-check-08.html#question-6-linking-results-to-broader-concepts",
+    "title": "Module 8 Knowledge Check",
+    "section": "Question 6: Linking Results to Broader Concepts",
+    "text": "Question 6: Linking Results to Broader Concepts\nThroughout this course, you have studied microbial metabolism, genomics, and interactions. When presenting your capstone results, how should you connect them to these broader concepts?\n\nThey should not be connected; focus only on your isolate\nDiscuss how your isolate’s characteristics fit into microbial biology, ecology, or biotechnology applications; explain why your findings matter beyond the lab\nOnly discuss equipment used\nConnect to random topics\n\n\nReview these learning outcomes to deepen your understanding:\n\nReview techniques, concepts, and experiments from the course\nPractice repeating experiments to improve consistency and reproducibility\nDescribe the purpose, methods, and results of your designed experiment\nInterpret genomic data, including gene annotations and protein interaction predictions\nAnalyze how your experiment contributes to your overall research goal\n\nNext Steps: If you found any questions challenging, revisit the experimental design and scientific communication sections in Module 8 as you finalize your capstone project.",
+    "crumbs": [
+      "Module 8 Knowledge Check"
+    ]
+  },
+  {
+    "objectID": "appendix-supplies-reagents.html",
+    "href": "appendix-supplies-reagents.html",
+    "title": "Appendix A: Supplies and Reagents",
+    "section": "",
+    "text": "Core Supplies and Equipment\nThis appendix provides a consolidated checklist of supplies and reagents used across Modules 1 through 8.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Appendix A: Supplies and Reagents</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-supplies-reagents.html#core-supplies-and-equipment",
+    "href": "appendix-supplies-reagents.html#core-supplies-and-equipment",
+    "title": "Appendix A: Supplies and Reagents",
+    "section": "",
+    "text": "Disposable lab coats, nitrile gloves, and safety goggles\nBenchtop disinfectant (70% ethanol)\nMicropipettes (single channel and multichannel)\nSterile pipette tips (appropriate volumes, preferably filtered)\nSterile reservoirs for multichannel loading\nSterile microcentrifuge tubes and culture tubes\nDNA LoBind 1.5 mL microfuge tubes (Eppendorf)\nCentrifuge and microcentrifuge\nVortex mixer\nShaking incubator for 30°C and 33°C incubation\nIncubator for 30–33°C static cultures and plates\n96-well microplates\nBreathe-Easy breathable plate seals\nPeg-lid biofilm assay plates\nCerillo Duet co-culture plate system\nPlate reader (OD600 kinetic and endpoint absorbance)\nInvitrogen Qubit fluorometer and assay tubes\nInvitrogen Qubit dsDNA HS Assay Kit\nTurbidimeter (Biolog Turbidimeter or equivalent)\nSterile loops for colony transfer\nBiohazard waste containers",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Appendix A: Supplies and Reagents</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-supplies-reagents.html#microbiology-media-and-biological-materials",
+    "href": "appendix-supplies-reagents.html#microbiology-media-and-biological-materials",
+    "title": "Appendix A: Supplies and Reagents",
+    "section": "Microbiology Media and Biological Materials",
+    "text": "Microbiology Media and Biological Materials\n\nDelftia acidovorans isolates and comparison isolates\nTryptic Soy Agar (TSA) plates (Teknova or Hardy Diagnostics)\nTryptic Soy Broth (TSB) for liquid cultures (Teknova or Hardy Diagnostics)\nBiolog Blood Universal Growth (BUG) agar\nBiolog GEN III Microplates\nBiolog IF-A inoculating fluid (for Biolog GEN III assays)\nPhosphate-buffered saline (PBS)",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Appendix A: Supplies and Reagents</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-supplies-reagents.html#reagents-for-pipetting-and-assay-setup",
+    "href": "appendix-supplies-reagents.html#reagents-for-pipetting-and-assay-setup",
+    "title": "Appendix A: Supplies and Reagents",
+    "section": "Reagents for Pipetting and Assay Setup",
+    "text": "Reagents for Pipetting and Assay Setup\n\nMiniPCR micropipetting cards\nCrystal violet solution (serial dilution activity)\nDyed water solutions (blue, yellow, red food coloring) for volume challenge\nDojindo biofilm viability detection reagent components:\n\nWST solution\nElectron mediator reagent\nTSB diluent",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Appendix A: Supplies and Reagents</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-supplies-reagents.html#dna-extraction-and-sequencing-reagents",
+    "href": "appendix-supplies-reagents.html#dna-extraction-and-sequencing-reagents",
+    "title": "Appendix A: Supplies and Reagents",
+    "section": "DNA Extraction and Sequencing Reagents",
+    "text": "DNA Extraction and Sequencing Reagents\n\nTE buffer (Ambion)\nSigma Lysozyme (10 mg/mL in TE; powder form stored at -80°C)\nNew England Biolabs (NEB) Monarch Proteinase K\nNew England Biolabs (NEB) Monarch RNase A\nCTAB buffer (Promega)\nNew England Biolabs (NEB) Monarch gDNA Binding Buffer\nNew England Biolabs (NEB) Monarch wash buffers\nNew England Biolabs (NEB) Monarch gDNA Elution Buffer\nOxford Nanopore Technologies (ONT) Rapid Barcoding Kit (SQK-RBK114.24) reagents\nONT Flow Cells (FLO-MIN114) and associated reagents for sequencing runs",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Appendix A: Supplies and Reagents</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-supplies-reagents.html#computational-and-data-resources",
+    "href": "appendix-supplies-reagents.html#computational-and-data-resources",
+    "title": "Appendix A: Supplies and Reagents",
+    "section": "Computational and Data Resources",
+    "text": "Computational and Data Resources\n\nElectronic lab notebook (ELN)\nQuarto for workbook rendering\nBV-BRC.org account and workspace for assembly and annotation workflows\nSeqHub.org for genome exploration",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Appendix A: Supplies and Reagents</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-supplies-reagents.html#notes",
+    "href": "appendix-supplies-reagents.html#notes",
+    "title": "Appendix A: Supplies and Reagents",
+    "section": "Notes",
+    "text": "Notes\n\nPrepare all sterile materials in advance and confirm lot numbers where required.\nRecord any reagent substitutions, concentration changes, or protocol deviations in the ELN.\nFollow institutional biosafety and chemical safety policies at all times.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Appendix A: Supplies and Reagents</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "This page lists the primary literature, protocols, and tools cited throughout the workbook. In-text citations in each module link to the entries below.\n\n\nAgilent Technologies. 2024. BioTek LogPhase 600\nMicrobiology Reader. Https://www.agilent.com/en/product/microplate-instrumentation/microplate-readers/multiplate-absorbance-reader/biotek-logphase-600-microbiology-reader-1623185.\n\n\nAuchincloss, Lisa Corwin, Sandra L. Laursen, Janet L. Branchaw, et al.\n2014. “Assessment of Course-Based Undergraduate Research\nExperiences: A Meeting Report.” CBE—Life Sciences\nEducation 13 (1): 29–40. https://doi.org/10.1187/cbe.14-01-0004.\n\n\nBiolog, Inc. 2024. GEN III MicroPlate Instructions for\nUse. Https://www.biolog.com/products/microbial-identification-microplates/gen-iii-test-panel/.\n\n\nBochner, Barry R. 2009. “Global Phenotypic Characterization of\nBacteria.” FEMS Microbiology Reviews 33 (1): 191–205. https://doi.org/10.1111/j.1574-6976.2008.00149.x.\n\n\nBochner, Barry R., Peter Gadzinski, and Eugenia Panomitros. 2001.\n“Phenotype Microarrays for High-Throughput Phenotypic Testing and\nAssay of Gene Function.” Genome Research 11 (7):\n1246–55. https://doi.org/10.1101/gr.186501.\n\n\nBrettin, Thomas, James J. Davis, Terry Disz, et al. 2015.\n“RASTtk: A Modular and Extensible Implementation of\nthe RAST Algorithm for Building Custom Annotation Pipelines\nand Annotating Batches of Genomes.” Scientific Reports\n5: 8365. https://doi.org/10.1038/srep08365.\n\n\nCerillo, Inc. 2024. Duet Co-Culture Plate. Https://cerillo.bio/.\n\n\nDarling, Aaron E., Bob Mau, and Nicole T. Perna. 2010. “progressiveMauve: Multiple Genome Alignment with\nGene Gain, Loss and Rearrangement.” PLoS ONE 5 (6):\ne11147. https://doi.org/10.1371/journal.pone.0011147.\n\n\nDojindo Molecular Technologies. 2024. Biofilm Viability Assay Kit\n(B603). Https://www.dojindo.com/products/B603/.\n\n\nFlemming, Hans-Curt, Jost Wingender, Ulrich Szewzyk, Peter Steinberg,\nScott A. Rice, and Staffan Kjelleberg. 2016. “Biofilms: An\nEmergent Form of Bacterial Life.” Nature Reviews\nMicrobiology 14 (9): 563–75. https://doi.org/10.1038/nrmicro.2016.94.\n\n\nGurevich, Alexey, Vladislav Saveliev, Nikolay Vyahhi, and Glenn Tesler.\n2013. “QUAST: Quality Assessment Tool for Genome\nAssemblies.” Bioinformatics 29 (8): 1072–75. https://doi.org/10.1093/bioinformatics/btt086.\n\n\nHall, Barry G., Hande Acar, Anna Nandipati, and Miriam Barlow. 2014.\n“Growth Rates Made Easy.” Molecular Biology and\nEvolution 31 (1): 232–38. https://doi.org/10.1093/molbev/mst187.\n\n\nKolmogorov, Mikhail, Jeffrey Yuan, Yu Lin, and Pavel A. Pevzner. 2019.\n“Assembly of Long, Error-Prone Reads Using Repeat Graphs.”\nNature Biotechnology 37 (5): 540–46. https://doi.org/10.1038/s41587-019-0072-8.\n\n\nMonod, Jacques. 1949. “The Growth of Bacterial Cultures.”\nAnnual Review of Microbiology 3: 371–94. https://doi.org/10.1146/annurev.mi.03.100149.002103.\n\n\nO’Toole, George A. 2011. “Microtiter Dish Biofilm Formation\nAssay.” Journal of Visualized Experiments, no. 47:\ne2437. https://doi.org/10.3791/2437.\n\n\nOlson, Robert D., Rida Assaf, Thomas Brettin, et al. 2023.\n“Introducing the Bacterial and Viral Bioinformatics Resource\nCenter (BV-BRC): A Resource Combining PATRIC,\nIRD and ViPR.” Nucleic Acids\nResearch 51 (D1): D678–89. https://doi.org/10.1093/nar/gkac1003.\n\n\nOndov, Brian D., Todd J. Treangen, Páll Melsted, et al. 2016.\n“Mash: Fast Genome and Metagenome Distance Estimation Using\nMinHash.” Genome Biology 17: 132. https://doi.org/10.1186/s13059-016-0997-x.\n\n\nOxford Nanopore Technologies. 2024a. Nanopore-Only Microbial Isolate\nSequencing Solution (NO-MISS) from Cell Cultures Using\nSQK-RBK114. Https://nanoporetech.com/document/no-miss-isolate-sequencing-rapid-barcoding-v14.\n\n\nOxford Nanopore Technologies. 2024b. Nanopore-Only Microbial Isolate\nSequencing Solution (NO-MISS): Associated Extraction\nMethods. Https://nanoporetech.com/document/extraction-method-group/nanopore-only-microbial-isolate-sequencing-solution-no-miss-associated.\n\n\nSchleheck, David, Thomas P. Knepper, Klaus Fischer, and Alasdair M.\nCook. 2004. “Mineralization of Individual Congeners of Linear\nAlkylbenzenesulfonate by Defined Pairs of Heterotrophic\nBacteria.” Applied and Environmental Microbiology 70\n(7): 4053–63. https://doi.org/10.1128/AEM.70.7.4053-4063.2004.\n\n\nSeqHub. 2024. SeqHub: Genome Exploration and Annotation\nPlatform. Https://seqhub.org/.\n\n\nShigematsu, Toru, Kazuhiro Yumihara, Yukie Ueda, Masahide Numaguchi,\nShigeru Morimura, and Kenji Kida. 2003. “Delftia\nTsuruhatensis Sp. Nov., a Terephthalate-Assimilating Bacterium\nIsolated from Activated Sludge.” International Journal of\nSystematic and Evolutionary Microbiology 53 (5): 1479–83. https://doi.org/10.1099/ijs.0.02285-0.\n\n\nThermo Fisher Scientific. 2024. Qubit dsDNA HS Assay Kit User\nGuide. Https://www.thermofisher.com/order/catalog/product/Q32851.\n\n\nWang, Yunhao, Yue Zhao, Audrey Bollas, Yuru Wang, and Kin Fai Au. 2021.\n“Nanopore Sequencing Technology, Bioinformatics and\nApplications.” Nature Biotechnology 39 (11): 1348–65. https://doi.org/10.1038/s41587-021-01108-x.\n\n\nWen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay\nI. Sly. 1999. “Phylogenetic Relationships Among Members of the\nComamonadaceae, and Description of Delftia Acidovorans\n(Den Dooren de Jong 1926 and Tamaoka Et Al. 1987) Gen. Nov., Comb.\nNov.” International Journal of Systematic Bacteriology\n49 (2): 567–76. https://doi.org/10.1099/00207713-49-2-567.\n\n\nWick, Ryan R., Louise M. Judd, Claire L. Gorrie, and Kathryn E. Holt.\n2017. “Completing Bacterial Genome Assemblies with Multiplex\nMinION Sequencing.” Microbial Genomics 3\n(10): e000132. https://doi.org/10.1099/mgen.0.000132.",
+    "crumbs": [
+      "References"
+    ]
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Carlos C. Goller",
+    "section": "",
+    "text": "Education\nCarlos C. Goller is a Teaching Professor at North Carolina State University in Raleigh, NC. He teaches microbiology, life science, public health, and other fun courses as part of the Department of Biological Sciences. When not playing with Delftia acidovorans or code, Carlos enjoys spending time with his family and playing with his dog Sunshine.",
+    "crumbs": [
+      "About the Authors",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Carlos C. Goller</span>"
+    ]
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "Carlos C. Goller",
+    "section": "",
+    "text": "North Carolina State University\nRaleigh, NC\nAdvisor: Dr. Sue Carson\nTopic: Biotechnology Education and Curriculum Development\n\n\nDuke University Medical Center\nDurham, NC\nAdvisor: Patrick C. Seed\nTopic: Bacterial Pathogenesis and Anti-infective Screening\nThe Hartwell Foundation Postdoctoral Fellowship\nSeptember 2008 - July 2012\n\n\nEmory University\nAtlanta, GA\nAdvisor: Tony Romeo\nTopic: Bacterial Biofilm Formation and Regulation\nPh.D. in Microbiology and Molecular Genetics\nAugust 2002 - September 2008\n\n\nWorcester Polytechnic Institute\nWorcester, MA\nB.S. in Biology and Biotechnology\nAugust 1998 - May 2002",
+    "crumbs": [
+      "About the Authors",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Carlos C. Goller</span>"
+    ]
+  },
+  {
+    "objectID": "about.html#experience",
+    "href": "about.html#experience",
+    "title": "Carlos C. Goller",
+    "section": "Experience",
+    "text": "Experience\n\nTeaching Professor, North Carolina State University Department of Biological Sciences, 2024 - Present\nAssociate Teaching Professor, North Carolina State University Department of Biological Sciences, 2019 - 2024\nAssistant Teaching Professor, North Carolina State University Department of Biological Sciences, 2015 - 2019",
+    "crumbs": [
+      "About the Authors",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Carlos C. Goller</span>"
+    ]
+  },
+  {
+    "objectID": "about.html#additional-links",
+    "href": "about.html#additional-links",
+    "title": "Carlos C. Goller",
+    "section": "Additional Links",
+    "text": "Additional Links\n\nBSC 495: The Hidden World’s Code\nAbout Camila Loyola (Teaching Assistant)\nGitHub Profile\nLinkedIn Profile",
+    "crumbs": [
+      "About the Authors",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Carlos C. Goller</span>"
+    ]
+  },
+  {
+    "objectID": "about-camila.html",
+    "href": "about-camila.html",
+    "title": "Camila Loyola",
+    "section": "",
+    "text": "Program\nCamila Loyola is a Graduate Teaching Assistant in MB 360 and a student in the Master of Microbial Biotechnology program at North Carolina State University.\nShe supports student learning across the workflow from foundational lab practice to data analysis and experimental design in microbial metabolism and genomics.\nMaster of Microbial Biotechnology\nNorth Carolina State University",
+    "crumbs": [
+      "About the Authors",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Camila Loyola</span>"
+    ]
+  },
+  {
+    "objectID": "about-camila.html#role-in-mb-360",
+    "href": "about-camila.html#role-in-mb-360",
+    "title": "Camila Loyola",
+    "section": "Role in MB 360",
+    "text": "Role in MB 360\n\nGraduate Teaching Assistant\n\nSpring 2026 semester\nFall 2026 semester\n\nSupports laboratory instruction and student mentoring\nContributes to workbook implementation and module delivery\n\nSee also: About Carlos C. Goller, Ph.D.",
+    "crumbs": [
+      "About the Authors",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Camila Loyola</span>"
+    ]
+  },
+  {
+    "objectID": "figures.html",
+    "href": "figures.html",
+    "title": "Figures",
+    "section": "",
+    "text": "About\nThis page provides a quick index to the figures embedded throughout the workbook. Created with BioRender.com.",
+    "crumbs": [
+      "Figures"
+    ]
+  },
+  {
+    "objectID": "figures.html#about",
+    "href": "figures.html#about",
+    "title": "Figures",
+    "section": "",
+    "text": "Author profile for Dr. Carlos C. Goller in About\nAuthor profile for Camila Loyola in About Camila Loyola",
+    "crumbs": [
+      "Figures"
+    ]
+  },
+  {
+    "objectID": "figures.html#module-1",
+    "href": "figures.html#module-1",
+    "title": "Figures",
+    "section": "Module 1",
+    "text": "Module 1\n\nFigure Figure 1.1 in Module 1: Micropipette volume display. Created with BioRender.com.\nFigure Figure 1.2 in Module 1: Serial dilution overview. Created with BioRender.com.\nFigure Figure 1.3 in Module 1: Top rows of a 96-well microplate. Created with BioRender.com.",
+    "crumbs": [
+      "Figures"
+    ]
+  },
+  {
+    "objectID": "figures.html#module-2",
+    "href": "figures.html#module-2",
+    "title": "Figures",
+    "section": "Module 2",
+    "text": "Module 2\n\nFigure Figure 2.1 in Module 2: Single-colony transfer onto a fresh TSA plate for streaking practice. Created with BioRender.com.\nFigure Figure 2.2 in Module 2: Correct placement of labels on the bottom of a TSA plate. Created with BioRender.com.",
+    "crumbs": [
+      "Figures"
+    ]
+  },
+  {
+    "objectID": "figures.html#module-3",
+    "href": "figures.html#module-3",
+    "title": "Figures",
+    "section": "Module 3",
+    "text": "Module 3\n\nFigure Figure 3.1 in Module 3: Growth-curve plate layout. Created with BioRender.com.\nFigure Figure 3.2 in Module 3: Biofilm viability workflow. Created with BioRender.com.",
+    "crumbs": [
+      "Figures"
+    ]
+  },
+  {
+    "objectID": "figures.html#module-4",
+    "href": "figures.html#module-4",
+    "title": "Figures",
+    "section": "Module 4",
+    "text": "Module 4\n\nFigure Figure 4.1 in Module 4: Biolog GEN III layout. Created with BioRender.com.\nFigure Figure 4.2 in Module 4: Multichannel loading of the Biolog plate. Created with BioRender.com.\nFigure Figure 4.3 in Module 4: Biolog plate after incubation. Created with BioRender.com.",
+    "crumbs": [
+      "Figures"
+    ]
+  },
+  {
+    "objectID": "figures.html#module-5",
+    "href": "figures.html#module-5",
+    "title": "Figures",
+    "section": "Module 5",
+    "text": "Module 5\n\nFigure Figure 5.1 in Module 5: Cerillo Duet co-culture plate layout. Created with BioRender.com.",
+    "crumbs": [
+      "Figures"
+    ]
+  },
+  {
+    "objectID": "figures.html#module-6",
+    "href": "figures.html#module-6",
+    "title": "Figures",
+    "section": "Module 6",
+    "text": "Module 6\n\nFigure Figure 6.1 in Module 6: Nanopore sequencing and downstream analysis workflow. Created with BioRender.com.\nFigure Figure 6.2 in Module 6: Qubit quantification workflow. Created with BioRender.com.\nFigure Figure 6.3 in Module 6: Oxford Nanopore Technologies (ONT) rapid barcoding workflow. Created with BioRender.com.",
+    "crumbs": [
+      "Figures"
+    ]
+  },
+  {
+    "objectID": "figures.html#module-7",
+    "href": "figures.html#module-7",
+    "title": "Figures",
+    "section": "Module 7",
+    "text": "Module 7\n\nFigure Figure 7.1 in Module 7: Sequencing analysis pipeline. Created with BioRender.com.",
+    "crumbs": [
+      "Figures"
+    ]
+  },
+  {
+    "objectID": "figures.html#module-8",
+    "href": "figures.html#module-8",
+    "title": "Figures",
+    "section": "Module 8",
+    "text": "Module 8\n\nFigure Figure 8.1 in Module 8: Capstone module banner. Created with BioRender.com.",
+    "crumbs": [
+      "Figures"
+    ]
+  }
+]

@@ -249,6 +249,25 @@ body.quarto-dark #quarto-header .navbar :is(a, button, input, .nav-link, .navbar
   text-underline-offset: 0.15em;
 }
 
+#refs,
+.references,
+.csl-entry,
+#quarto-document-content a {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 767.98px) {
+  .quarto-title-block.default .quarto-title-meta-author {
+    grid-template-columns: 1fr;
+  }
+
+  .quarto-title-block.default .quarto-title-meta-contents,
+  .quarto-title-block.default .quarto-title-meta-heading {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
 .quarto-title-block.default {
   margin-bottom: 2rem;
   padding: 0 0 1rem;
