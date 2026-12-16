@@ -1,0 +1,1695 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Module 3: Microbial Growth Curves – MB 360 Lab Workbook</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./knowledge-check-03.html" rel="next">
+<link href="./knowledge-check-02.html" rel="prev">
+<link href="./MB360logo.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-1eac07263ddf807bbe8a92ae0815254a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d353020219bfe6803d8b6d2dc5ae206d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-1eac07263ddf807bbe8a92ae0815254a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">MB 360 Lab Workbook</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-modules" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Modules</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-modules">    
+        <li>
+    <a class="dropdown-item" href="./module-01.html">
+ <span class="dropdown-text">Module 1: Getting Started</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-02.html">
+ <span class="dropdown-text">Module 2: Microbial Propagation</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-03.html">
+ <span class="dropdown-text">Module 3: Microbial Growth Curves</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-04.html">
+ <span class="dropdown-text">Module 4: Microbial Metabolism</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-05.html">
+ <span class="dropdown-text">Module 5: Microbial Interactions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-06.html">
+ <span class="dropdown-text">Module 6: Microbial Genome Sequencing</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-07.html">
+ <span class="dropdown-text">Module 7: Data Analysis and Experimental Design</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-08.html">
+ <span class="dropdown-text">Module 8: Share Your Results</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-knowledge-checks" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Knowledge Checks</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-knowledge-checks">    
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-01.html">
+ <span class="dropdown-text">Knowledge Check 1: Getting Started</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-02.html">
+ <span class="dropdown-text">Knowledge Check 2: Microbial Propagation</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-03.html">
+ <span class="dropdown-text">Knowledge Check 3: Microbial Growth Curves</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-04.html">
+ <span class="dropdown-text">Knowledge Check 4: Microbial Metabolism</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-05.html">
+ <span class="dropdown-text">Knowledge Check 5: Microbial Interactions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-06.html">
+ <span class="dropdown-text">Knowledge Check 6: Microbial Genome Sequencing</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-07.html">
+ <span class="dropdown-text">Knowledge Check 7: Data Analysis and Experimental Design</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-08.html">
+ <span class="dropdown-text">Knowledge Check 8: Share Your Results</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-slides" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Slides</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-slides">    
+        <li>
+    <a class="dropdown-item" href="./slides/module-01-slides.html">
+ <span class="dropdown-text">Module 1 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-02-slides.html">
+ <span class="dropdown-text">Module 2 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-03-slides.html">
+ <span class="dropdown-text">Module 3 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-04-slides.html">
+ <span class="dropdown-text">Module 4 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-05-slides.html">
+ <span class="dropdown-text">Module 5 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-06-slides.html">
+ <span class="dropdown-text">Module 6 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-07-slides.html">
+ <span class="dropdown-text">Module 7 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-08-slides.html">
+ <span class="dropdown-text">Module 8 Slides</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="https://mb360lab.ai.studio" target="_blank"> 
+<span class="menu-text">Virtual Labs</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-resources" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Resources</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-resources">    
+        <li>
+    <a class="dropdown-item" href="./appendix-supplies-reagents.html">
+ <span class="dropdown-text">Supplies and Reagents</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./references.html">
+ <span class="dropdown-text">References</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./figures.html">
+ <span class="dropdown-text">Figures Index</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./about.html">
+ <span class="dropdown-text">About Carlos C. Goller</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./about-camila.html">
+ <span class="dropdown-text">About Camila Loyola</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools tools-wide">
+    <a href="https://github.com/ccgoller/mb360workbook" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="./MB-360-Lab-Workbook.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="./MB-360-Lab-Workbook.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="./MB-360-Lab-Workbook.docx">
+              <i class="bi bi-file-word pe-1"></i>
+            Download Docx
+            </a>
+          </li>
+      </ul>
+    </div>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./module-03.html"><span class="chapter-title">Module 3: Microbial Growth Curves</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+  <div id="quarto-announcement" data-announcement-id="af8f9b28e80c0a0ff55a7389dc14b3b7" class="alert alert-secondary hidden"><i class="bi bi-info-circle quarto-announcement-icon"></i><div class="quarto-announcement-content">
+<p><strong>Information</strong> - Please read Module 1 before proceeding.</p>
+</div><i class="bi bi-x-lg quarto-announcement-action"></i></div>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Section">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./MB360logo-transparent.png" alt="MB 360 Lab Workbook home" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./MB360logo-transparent.png" alt="MB 360 Lab Workbook home" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">MB 360 ELN Workbook</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 1: Getting Started</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 1 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 2: Microbial Propagation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 2 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-03.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Module 3: Microbial Growth Curves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 3 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 4 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 5: Microbial Interactions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 5 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 6: Microbial Genome Sequencing</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 6 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 7: Data Analysis and Experimental Design</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 7 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 8: Share Your Results</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 8 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-supplies-reagents.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix A: Supplies and Reagents</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">About the Authors</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./about.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Carlos C. Goller</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./about-camila.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Camila Loyola</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./figures.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Figures</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#background" id="toc-background" class="nav-link active" data-scroll-target="#background">Background</a></li>
+  <li><a href="#criteria-for-success" id="toc-criteria-for-success" class="nav-link" data-scroll-target="#criteria-for-success">Criteria for Success</a></li>
+  <li><a href="#learning-outcomes" id="toc-learning-outcomes" class="nav-link" data-scroll-target="#learning-outcomes">Learning Outcomes</a></li>
+  <li><a href="#skills-and-knowledge" id="toc-skills-and-knowledge" class="nav-link" data-scroll-target="#skills-and-knowledge">Skills and Knowledge</a>
+  <ul class="collapse">
+  <li><a href="#skills" id="toc-skills" class="nav-link" data-scroll-target="#skills">Skills</a></li>
+  <li><a href="#knowledge" id="toc-knowledge" class="nav-link" data-scroll-target="#knowledge">Knowledge</a></li>
+  </ul></li>
+  <li><a href="#procedures" id="toc-procedures" class="nav-link" data-scroll-target="#procedures">Procedures</a>
+  <ul class="collapse">
+  <li><a href="#lab-safety" id="toc-lab-safety" class="nav-link" data-scroll-target="#lab-safety">Lab Safety</a></li>
+  <li><a href="#methods-liquid-culture-setup" id="toc-methods-liquid-culture-setup" class="nav-link" data-scroll-target="#methods-liquid-culture-setup">Methods: Liquid Culture Setup</a></li>
+  <li><a href="#methods-growth-assay-setup" id="toc-methods-growth-assay-setup" class="nav-link" data-scroll-target="#methods-growth-assay-setup">Methods: Growth Assay Setup</a></li>
+  <li><a href="#methods-biofilm-assay-setup" id="toc-methods-biofilm-assay-setup" class="nav-link" data-scroll-target="#methods-biofilm-assay-setup">Methods: Biofilm Assay Setup</a></li>
+  <li><a href="#methods-biofilm-viability" id="toc-methods-biofilm-viability" class="nav-link" data-scroll-target="#methods-biofilm-viability">Methods: Biofilm Viability</a></li>
+  <li><a href="#methods-growth-curves" id="toc-methods-growth-curves" class="nav-link" data-scroll-target="#methods-growth-curves">Methods: Growth Curves</a></li>
+  <li><a href="#methods-biofilm-viability-data-analysis" id="toc-methods-biofilm-viability-data-analysis" class="nav-link" data-scroll-target="#methods-biofilm-viability-data-analysis">Methods: Biofilm Viability Data Analysis</a></li>
+  </ul></li>
+  <li><a href="#dataresults" id="toc-dataresults" class="nav-link" data-scroll-target="#dataresults">Data/Results</a></li>
+  <li><a href="#result-analysis" id="toc-result-analysis" class="nav-link" data-scroll-target="#result-analysis">Result Analysis</a></li>
+  <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion">Discussion</a></li>
+  <li><a href="#checklist-before-submission" id="toc-checklist-before-submission" class="nav-link" data-scroll-target="#checklist-before-submission">Checklist Before Submission</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Module 3: Microbial Growth Curves</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="slides/module-03-slides.html" class="btn" target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 3 (opens in a new tab)">View Slide Deck</a> <a href="./knowledge-check-03.html" class="btn btn-outline" aria-label="Take Knowledge Check for Module 3">Take Knowledge Check</a> <a href="https://mb360lab.ai.studio" class="btn" target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Lab for Module 3 (opens in a new tab)">Open Virtual Lab</a></p>
+<section id="background" class="level2">
+<h2 class="anchored" data-anchor-id="background">Background</h2>
+<p>This module compares growth and biofilm formation in <em>Delftia acidovorans</em> <span class="citation" data-cites="wen1999delftia">(<a href="#ref-wen1999delftia" role="doc-biblioref">Wen et al. 1999</a>)</span>, <em>Delftia tsuruhatensis</em> <span class="citation" data-cites="shigematsu2003tsuruhatensis">(<a href="#ref-shigematsu2003tsuruhatensis" role="doc-biblioref">Shigematsu et al. 2003</a>)</span>, and student isolates while maintaining strong contamination control. Growth curves follow the classic lag, exponential, and stationary phases described by <span class="citation" data-cites="monod1949growth">Monod (<a href="#ref-monod1949growth" role="doc-biblioref">1949</a>)</span>, and growth rates can be estimated from optical density data <span class="citation" data-cites="hall2014growthrates">(<a href="#ref-hall2014growthrates" role="doc-biblioref">Hall et al. 2014</a>)</span>. Biofilms are structured, surface-attached communities that behave differently from planktonic cells <span class="citation" data-cites="flemming2016biofilms">(<a href="#ref-flemming2016biofilms" role="doc-biblioref">Flemming et al. 2016</a>)</span>; we quantify them with a microtiter-plate assay <span class="citation" data-cites="otoole2011biofilm dojindo_b603">(<a href="#ref-otoole2011biofilm" role="doc-biblioref">O’Toole 2011</a>; <a href="#ref-dojindo_b603" role="doc-biblioref">Dojindo Molecular Technologies 2024</a>)</span>.</p>
+</section>
+<section id="criteria-for-success" class="level2">
+<h2 class="anchored" data-anchor-id="criteria-for-success">Criteria for Success</h2>
+<p>Successful completion requires participation in both assay workflows, collection of analyzable data, and a complete ELN entry.</p>
+</section>
+<section id="learning-outcomes" class="level2">
+<h2 class="anchored" data-anchor-id="learning-outcomes">Learning Outcomes</h2>
+<ol type="1">
+<li><strong>List</strong> safety considerations for propagating microbes. <strong>(CO 3, 4, 5)</strong></li>
+<li><strong>Explain</strong> the differences between static and shaking growth. <strong>(CO 3, 4, 5)</strong></li>
+<li><strong>Describe</strong> the features of biofilms. <strong>(CO 5)</strong></li>
+<li><strong>Discuss</strong> the significance of growth curves. <strong>(CO 3, 4, 5)</strong></li>
+<li><strong>Practice</strong> using a multichannel pipette. <strong>(CO 3, 4, 5)</strong></li>
+<li><strong>Practice</strong> diluting an overnight culture and consistently seeding 96-well plates without contamination. <strong>(CO 3, 4, 5)</strong></li>
+<li><strong>Describe</strong> the purpose, methods, and preliminary results of your microbial propagation experiments. <strong>(CO 3, 8)</strong></li>
+<li><strong>Collect</strong> growth data and biofilm viability data. <strong>(CO 6, 8)</strong></li>
+<li><strong>Interpret</strong> growth data and biofilm data. <strong>(CO 6, 8)</strong></li>
+<li><strong>Create</strong> an annotated bibliography (five or more sources). <strong>(CO 3)</strong></li>
+</ol>
+</section>
+<section id="skills-and-knowledge" class="level2">
+<h2 class="anchored" data-anchor-id="skills-and-knowledge">Skills and Knowledge</h2>
+<p>Completing this module will help you develop and practice the following skills and knowledge, which you can include in your curriculum vitae.</p>
+<section id="skills" class="level3">
+<h3 class="anchored" data-anchor-id="skills">Skills</h3>
+<p>The purpose of this module is to help you practice the following skills that are essential to safe and effective lab work with microbial isolates:</p>
+<ul>
+<li>Working safely with liquid cultures in 96-well plates.</li>
+<li>Documenting lab work, including protocols and results.</li>
+<li>Interpreting growth curve and biofilm data.</li>
+<li>Propagating bacteria in liquid cultures.</li>
+</ul>
+</section>
+<section id="knowledge" class="level3">
+<h3 class="anchored" data-anchor-id="knowledge">Knowledge</h3>
+<p>This module will also help you become familiar with the following important content in microbial genomics lab settings:</p>
+<ul>
+<li>Understanding PPE requirements for microbial work.</li>
+<li>Familiarity with the propagation of microorganisms in liquid media.</li>
+<li>Seeding of 96-well plates for bacterial growth and biofilm analyses.</li>
+</ul>
+</section>
+</section>
+<section id="procedures" class="level2">
+<h2 class="anchored" data-anchor-id="procedures">Procedures</h2>
+<section id="lab-safety" class="level3">
+<h3 class="anchored" data-anchor-id="lab-safety">Lab Safety</h3>
+<section id="before-lab" class="level4">
+<h4 class="anchored" data-anchor-id="before-lab">Before Lab</h4>
+<ul>
+<li>Wear the correct PPE (lab coat, goggles, and gloves).</li>
+<li>Wipe the lab bench with 70% ethanol.</li>
+<li>Before working with microorganisms, carefully wipe pipettors with 70% ethanol.</li>
+</ul>
+</section>
+<section id="during-lab" class="level4">
+<h4 class="anchored" data-anchor-id="during-lab">During Lab</h4>
+<ul>
+<li>Treat all tips as potential biohazards.</li>
+<li>Remove your PPE if you are leaving the lab (water/bio break).</li>
+<li>Discard samples and disposable lab items in the correct trash bins.</li>
+<li>Try to keep personal items (computers, phones, etc.) usage to a minimum.</li>
+</ul>
+</section>
+<section id="after-lab" class="level4">
+<h4 class="anchored" data-anchor-id="after-lab">After Lab</h4>
+<ul>
+<li>Wipe your station with 70% ethanol.</li>
+<li>If you touched any personal items during the lab, wipe them with 70% ethanol before leaving.</li>
+<li>Dispose of gloves in the main biohazard waste container.</li>
+<li>Dispose of used petri dishes in the biohazard bin.</li>
+<li>All liquids containing bacteria must be poured into a beaker for bleach decontamination (found on the blue bench paper by the sink, labeled “liquid”).</li>
+<li>Glass tubes can be placed into a beaker (on the blue bench paper by the sink, labeled “glass”).</li>
+<li>All bacterial growth plates can be thrown away in the biohazard trash.</li>
+<li>Return all reusable materials to our storage drawers.</li>
+<li>Wipe down all surfaces with ethanol.</li>
+<li>Remove PPE.</li>
+<li>Wash your hands.</li>
+</ul>
+</section>
+</section>
+<section id="methods-liquid-culture-setup" class="level3">
+<h3 class="anchored" data-anchor-id="methods-liquid-culture-setup">Methods: Liquid Culture Setup</h3>
+<ol type="1">
+<li>Isolated colonies of your bacteria were picked and transferred to a liquid culture medium.</li>
+<li>Inoculated liquid culture tubes were placed in a shaker at 30°C overnight with shaking (200–250 RPM).</li>
+</ol>
+</section>
+<section id="methods-growth-assay-setup" class="level3">
+<h3 class="anchored" data-anchor-id="methods-growth-assay-setup">Methods: Growth Assay Setup</h3>
+<ol type="1">
+<li><p>For growth curves, obtain your overnight cultures and prepare <strong>1:1000</strong> dilutions as follows:</p>
+<ol type="a">
+<li><strong>25 µL</strong> of overnight culture into <strong>25 mL</strong> of fresh TSB prepared for you for your positive control (<em>Delftia acidovorans</em> SPH-1) and your isolate.</li>
+<li><strong>25 µL</strong> of the overnight TSB control into <strong>25 mL</strong> of fresh TSB prepared for you as your negative control.</li>
+</ol></li>
+<li><p>Mix each 50 mL conical tube by inverting several times and vortexing.</p></li>
+<li><p>Carefully pour your diluted cultures into a white plastic sterile reservoir.</p>
+<ol type="a">
+<li>Use one plastic reservoir for the positive control and use a separate one for the negative control.</li>
+<li>Prepare your plastic reservoir only when you are ready to use it to avoid contamination!</li>
+</ol></li>
+<li><p>With a multichannel set to <strong>100 µL</strong>, take 8 p200 tips and pipette <strong>100 µL</strong> of culture into columns of a 96-well plate as follows. Keep the plate covered with the lid whenever possible to prevent contamination.</p></li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Review the protocol changes in the Slides for Module 3. Follow the protocol on the slides to add your isolate to the correct columns.</p>
+</div>
+</div>
+<p>Figure <a href="#fig-module3-growth-layout" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-module3-growth-layout</span></a> provides a reusable 96-well template for mapping control wells and isolate conditions before loading the plate.</p>
+<div id="fig-module3-growth-layout" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Blank 96-well plate diagram for organizing growth-curve and control conditions.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-module3-growth-layout-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="images/module-03/growth-curve-96well-layout.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;3.1: Blank 96-well plate layout for planning growth-curve wells and controls. Created with BioRender.com."><img src="images/module-03/growth-curve-96well-layout.png" class="img-fluid figure-img" alt="Blank 96-well plate diagram for organizing growth-curve and control conditions."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-module3-growth-layout-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.1: Blank 96-well plate layout for planning growth-curve wells and controls. Created with BioRender.com.
+</figcaption>
+</figure>
+</div>
+<ol start="5" type="1">
+<li>Carefully seal the plate using Breathe-Easy seals to allow exchange of oxygen, carbon dioxide, and water vapor while preventing microbial/viral contamination and well-to-well cross-contamination. Follow this video on how to use Breathe-Easy:</li>
+</ol>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/rk_F4fURBMU" title="How to apply Breathe-Easy sealing film to a microplate" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<ol start="6" type="1">
+<li>Label the side of the plate with your <strong>team name, group number, <em>Delftia</em> isolate, and date.</strong></li>
+<li>Gently place the plate in the Agilent BioTek LogPhase 600 plate reader <span class="citation" data-cites="agilent_logphase600">(<a href="#ref-agilent_logphase600" role="doc-biblioref">Agilent Technologies 2024</a>)</span>, verifying that position A1 is on the top right. Ensure it is locked into position.</li>
+<li>Note the position (1–4) of your plate and wait for the instructors to start growth curves at 30°C with shaking for 48 hours.</li>
+<li>Instructors will share the spreadsheet with absorbance readings at 600 nm and time points when the run finishes.</li>
+</ol>
+</section>
+<section id="methods-biofilm-assay-setup" class="level3">
+<h3 class="anchored" data-anchor-id="methods-biofilm-assay-setup">Methods: Biofilm Assay Setup</h3>
+<p>For biofilm formation and viability, we will use the Dojindo Biofilm Viability Assay B603 <span class="citation" data-cites="dojindo_b603">(<a href="#ref-dojindo_b603" role="doc-biblioref">Dojindo Molecular Technologies 2024</a>)</span>:</p>
+<ol type="1">
+<li><p>For “seeding” your plate, take your overnight cultures and prepare <strong>1:1000 dilutions</strong> as follows:</p>
+<ol type="a">
+<li><strong>25 µL</strong> of overnight culture into <strong>25 mL</strong> of fresh TSB prepared for you for your positive control (<em>Delftia acidovorans</em> SPH-1) and your isolate.</li>
+<li><strong>25 µL</strong> of the overnight TSB control into <strong>25 mL</strong> of fresh TSB prepared for you as your negative control.</li>
+</ol></li>
+<li><p>Mix each 50 mL conical tube by inverting several times and vortexing.</p></li>
+<li><p>Carefully pour your diluted culture into a white plastic sterile reservoir.</p>
+<ol type="a">
+<li>Use one plastic reservoir for the positive control and use a separate one for the negative control.</li>
+<li>Prepare your plastic reservoir only when you are ready to use it to avoid contamination!</li>
+</ol></li>
+<li><p>With a multichannel set to <strong>180 µL</strong>, take 8 p200 tips and pipette <strong>180 µL</strong> of culture into columns of a 96-well plate as follows. Keep the plate covered with the lid whenever possible to prevent contamination.</p>
+<ol type="a">
+<li>Columns 1 and 12 will receive TSB alone — pipette last to minimize contamination.</li>
+<li>Columns 2, 3, 4, 5, and 6 will receive TSB + <em>Delftia acidovorans</em> SPH-1.</li>
+<li>Columns 7, 8, 9, 10, and 11 will receive TSB + your <em>Delftia</em> isolate.</li>
+</ol></li>
+<li><p>Carefully open a peg-lid container, ensuring the pegs do not touch any surfaces.</p></li>
+<li><p>Place the lid on the plate, submerging all pegs into the cultures and TSB.</p></li>
+<li><p>Label the side of the plate with your team name, group number, <em>Delftia</em> isolate, and date.</p></li>
+<li><p>Place the plate in the appropriate incubator, verifying that position A1 is on the top right.</p></li>
+<li><p>Check that the temperature is set to 30°C.</p></li>
+<li><p>We will remove the plate after 48 hours to wash the pegs and perform a viability stain as described below.</p></li>
+</ol>
+</section>
+<section id="methods-biofilm-viability" class="level3">
+<h3 class="anchored" data-anchor-id="methods-biofilm-viability">Methods: Biofilm Viability</h3>
+<p>Figure <a href="#fig-module3-biofilm-viability" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-module3-biofilm-viability</span></a> outlines the wash-and-detection workflow used to measure biofilm viability after incubation.</p>
+<div id="fig-module3-biofilm-viability" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Workflow diagram showing peg-lid washing and viability readout steps.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-module3-biofilm-viability-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="images/module-03/biofilm-viability-workflow.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;3.2: Biofilm viability workflow using wash plates and detection reagent. Created with BioRender.com."><img src="images/module-03/biofilm-viability-workflow.png" class="img-fluid figure-img" alt="Workflow diagram showing peg-lid washing and viability readout steps."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-module3-biofilm-viability-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.2: Biofilm viability workflow using wash plates and detection reagent. Created with BioRender.com.
+</figcaption>
+</figure>
+</div>
+<ol type="1">
+<li>Label new plates as Plate 2, Plate 3, and Plate 4.</li>
+<li>Add <strong>200 µL of sterile physiological saline or phosphate-buffered saline (PBS)</strong> solution to each well of 96-well Plate 2 and 96-well Plate 3.</li>
+<li>Wash the 96-peg lid from your plate with bacteria by soaking it gently in 96-well Plates 2 and 3.</li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Important:</strong> Please soak the lid in saline gently and avoid vigorous shaking. The incubation time for coloration depends on the species of microorganism and the test substance.</p>
+</div>
+</div>
+<ol start="4" type="1">
+<li>Mix <strong>990 µL</strong> of WST Solution and <strong>110 µL</strong> of Electron Mediator Reagent in a conical tube, and add <strong>20.9 mL</strong> of Tryptic Soy Broth (TSB) to prepare the <strong>detection reagent.</strong></li>
+<li>Carefully and accurately fill each well of Plate 4 with <strong>200 µL</strong> of the detection reagent.</li>
+<li>Place the 96-peg lid onto 96-well Plate 4 and incubate the plate at 37°C.</li>
+<li>Remove the 96-peg lid and measure the absorbance at <strong>450 nm with a microplate reader.</strong></li>
+</ol>
+</section>
+<section id="methods-growth-curves" class="level3">
+<h3 class="anchored" data-anchor-id="methods-growth-curves">Methods: Growth Curves</h3>
+<ol type="1">
+<li>Save your raw data and share it with your group. The spreadsheet includes readings at every time point for your plate.</li>
+<li>Upload the text file to your repository for analysis.</li>
+<li>Plot growth curves for your plate and compare each well and isolate.</li>
+</ol>
+</section>
+<section id="methods-biofilm-viability-data-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="methods-biofilm-viability-data-analysis">Methods: Biofilm Viability Data Analysis</h3>
+<ol type="1">
+<li>Save your raw data and share it with your group. The spreadsheet includes absorbance values for each well after using the WST assay, which produces a color change when cells are metabolically active.</li>
+<li>Duplicate the spreadsheet to create a copy you can edit and format for your calculations.</li>
+<li>Calculate the average absorbance for your negative (TSB-only) controls.</li>
+<li>Subtract the average TSB-only absorbance from all wells: this gives your background-corrected absorbance.</li>
+<li>Calculate the average absorbance for each column of background-corrected absorbance values.</li>
+<li>Calculate the standard deviation for each column of background-corrected absorbance values.</li>
+<li>Plot the average absorbance for each column and compare the average growth for each isolate.</li>
+</ol>
+</section>
+</section>
+<section id="dataresults" class="level2">
+<h2 class="anchored" data-anchor-id="dataresults">Data/Results</h2>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Run the code with your data to produce the results and charts necessary for results analysis.</p>
+</div>
+</div>
+</section>
+<section id="result-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="result-analysis">Result Analysis</h2>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Write an analysis of your results; explain what these results mean, and whether this matches what was expected.</p>
+</div>
+</div>
+</section>
+<section id="discussion" class="level2">
+<h2 class="anchored" data-anchor-id="discussion">Discussion</h2>
+<ul>
+<li>Biofilms are notoriously difficult to eliminate and often require physical removal. In many cases, however, physical removal isn’t possible, and antibiotics are surprisingly ineffective. What makes biofilms so tough? Explain how their structure and behavior help them survive antibiotic treatment!</li>
+<li>What results would you expect from your growth curve?</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Write your answers to the questions above here.</p>
+</div>
+</div>
+</section>
+<section id="checklist-before-submission" class="level2">
+<h2 class="anchored" data-anchor-id="checklist-before-submission">Checklist Before Submission</h2>
+<ul class="task-list">
+<li><label><input type="checkbox">All sections completed</label></li>
+<li><label><input type="checkbox">Images pasted and labeled</label></li>
+<li><label><input type="checkbox">Discussion questions answered</label></li>
+<li><label><input type="checkbox">Reflection written</label></li>
+<li><label><input type="checkbox">Notebook saved and pushed to GitHub</label></li>
+</ul>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-agilent_logphase600" class="csl-entry" role="listitem">
+Agilent Technologies. 2024. <em><span>BioTek LogPhase 600</span> Microbiology Reader</em>. <a href="https://www.agilent.com/en/product/microplate-instrumentation/microplate-readers/multiplate-absorbance-reader/biotek-logphase-600-microbiology-reader-1623185" class="uri">Https://www.agilent.com/en/product/microplate-instrumentation/microplate-readers/multiplate-absorbance-reader/biotek-logphase-600-microbiology-reader-1623185</a>.
+</div>
+<div id="ref-dojindo_b603" class="csl-entry" role="listitem">
+Dojindo Molecular Technologies. 2024. <em>Biofilm Viability Assay Kit (B603)</em>. <a href="https://www.dojindo.com/products/B603/" class="uri">Https://www.dojindo.com/products/B603/</a>.
+</div>
+<div id="ref-flemming2016biofilms" class="csl-entry" role="listitem">
+Flemming, Hans-Curt, Jost Wingender, Ulrich Szewzyk, Peter Steinberg, Scott A. Rice, and Staffan Kjelleberg. 2016. <span>“Biofilms: An Emergent Form of Bacterial Life.”</span> <em>Nature Reviews Microbiology</em> 14 (9): 563–75. <a href="https://doi.org/10.1038/nrmicro.2016.94">https://doi.org/10.1038/nrmicro.2016.94</a>.
+</div>
+<div id="ref-hall2014growthrates" class="csl-entry" role="listitem">
+Hall, Barry G., Hande Acar, Anna Nandipati, and Miriam Barlow. 2014. <span>“Growth Rates Made Easy.”</span> <em>Molecular Biology and Evolution</em> 31 (1): 232–38. <a href="https://doi.org/10.1093/molbev/mst187">https://doi.org/10.1093/molbev/mst187</a>.
+</div>
+<div id="ref-monod1949growth" class="csl-entry" role="listitem">
+Monod, Jacques. 1949. <span>“The Growth of Bacterial Cultures.”</span> <em>Annual Review of Microbiology</em> 3: 371–94. <a href="https://doi.org/10.1146/annurev.mi.03.100149.002103">https://doi.org/10.1146/annurev.mi.03.100149.002103</a>.
+</div>
+<div id="ref-otoole2011biofilm" class="csl-entry" role="listitem">
+O’Toole, George A. 2011. <span>“Microtiter Dish Biofilm Formation Assay.”</span> <em>Journal of Visualized Experiments</em>, no. 47: e2437. <a href="https://doi.org/10.3791/2437">https://doi.org/10.3791/2437</a>.
+</div>
+<div id="ref-shigematsu2003tsuruhatensis" class="csl-entry" role="listitem">
+Shigematsu, Toru, Kazuhiro Yumihara, Yukie Ueda, Masahide Numaguchi, Shigeru Morimura, and Kenji Kida. 2003. <span>“<em>Delftia Tsuruhatensis</em> Sp. Nov., a Terephthalate-Assimilating Bacterium Isolated from Activated Sludge.”</span> <em>International Journal of Systematic and Evolutionary Microbiology</em> 53 (5): 1479–83. <a href="https://doi.org/10.1099/ijs.0.02285-0">https://doi.org/10.1099/ijs.0.02285-0</a>.
+</div>
+<div id="ref-wen1999delftia" class="csl-entry" role="listitem">
+Wen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 1999. <span>“Phylogenetic Relationships Among Members of the <em>Comamonadaceae</em>, and Description of <em>Delftia Acidovorans</em> (Den Dooren de Jong 1926 and Tamaoka Et Al. 1987) Gen. Nov., Comb. Nov.”</span> <em>International Journal of Systematic Bacteriology</em> 49 (2): 567–76. <a href="https://doi.org/10.1099/00207713-49-2-567">https://doi.org/10.1099/00207713-49-2-567</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script>
+  (() => {
+    // Skip link must be the first focusable element; Quarto's include-before-body
+    // lands inside <main>, so insert it at the top of <body> instead.
+    if (!document.querySelector(".skip-link")) {
+      const skip = document.createElement("a");
+      skip.className = "skip-link visually-hidden-focusable";
+      skip.href = "#quarto-document-content";
+      skip.textContent = "Skip to main content";
+      document.body.prepend(skip);
+    }
+    const main = document.getElementById("quarto-document-content");
+    if (main && !main.hasAttribute("tabindex")) main.setAttribute("tabindex", "-1");
+
+    const enhance = () => {
+      document.querySelectorAll(".aa-DetachedSearchButton:not([aria-label])").forEach((btn) => {
+        btn.setAttribute("aria-label", "Search this book");
+      });
+      document.querySelectorAll('.aa-Autocomplete[role="combobox"]:not([aria-label])').forEach((box) => {
+        box.setAttribute("aria-label", "Search this book");
+      });
+      document.querySelectorAll(".aa-Input:not([aria-label])").forEach((input) => {
+        input.setAttribute("aria-label", "Search this book");
+      });
+
+      // Ensure navbar utility toggles expose accessible names instead of title-only attributes.
+      document.querySelectorAll(".quarto-color-scheme-toggle:not([aria-label])").forEach((toggle) => {
+        toggle.setAttribute("aria-label", toggle.getAttribute("title") || "Toggle dark mode");
+      });
+      document.querySelectorAll(".quarto-reader-toggle:not([aria-label])").forEach((toggle) => {
+        toggle.setAttribute("aria-label", toggle.getAttribute("title") || "Toggle reader mode");
+      });
+
+      // Visually nest Knowledge Check sidebar items under their parent module.
+      document.querySelectorAll('#quarto-sidebar .sidebar-item a[href*="knowledge-check-"]').forEach((link) => {
+        link.closest(".sidebar-item")?.classList.add("sidebar-item-nested");
+      });
+
+      // Indicate current page programmatically on active sidebar and navbar links.
+      document.querySelectorAll("#quarto-sidebar a.active, #quarto-header .navbar a.active").forEach((link) => {
+        if (!link.getAttribute("aria-current")) {
+          link.setAttribute("aria-current", "page");
+        }
+      });
+
+      // Ensure table column headers carry an explicit scope attribute.
+      document.querySelectorAll("main table th:not([scope])").forEach((th) => {
+        th.setAttribute("scope", "col");
+      });
+
+      // Give repeated landmarks distinguishable names.
+      const landmarks = [
+        ["#quarto-header .navbar", "Site navigation"],
+        ["#quarto-sidebar", "Book chapters"],
+        ["#TOC", "On this page"],
+        [".quarto-secondary-nav", "Chapter navigation"],
+        [".page-navigation", "Previous and next chapter"],
+      ];
+      landmarks.forEach(([selector, label]) => {
+        const node = document.querySelector(selector);
+        if (node && !node.getAttribute("aria-label")) node.setAttribute("aria-label", label);
+      });
+
+      // About pages render the title block and image outside <main>, which
+      // creates a second banner landmark and orphaned content.
+      const about = document.querySelector('[class^="quarto-about-"]');
+      if (about) {
+        const header = about.querySelector("header#title-block-header");
+        const aboutMain = about.querySelector("main#quarto-document-content");
+        if (header && aboutMain && header.nextElementSibling === aboutMain) {
+          aboutMain.prepend(header);
+        } else if (header && !header.getAttribute("role")) {
+          header.setAttribute("role", "group");
+          header.setAttribute("aria-label", "Page title");
+        }
+        about.querySelectorAll(".about-entity:not([role])").forEach((entity) => {
+          if (entity.children.length === 0) {
+            entity.setAttribute("aria-hidden", "true");
+            return;
+          }
+          entity.setAttribute("role", "complementary");
+          entity.setAttribute("aria-label", "Author photo and links");
+        });
+      }
+
+      // Quarto 1.6+ drops sidebar.logo-alt from the rendered sidebar logo.
+      document.querySelectorAll(".sidebar-logo-link").forEach((link) => {
+        if (!link.getAttribute("aria-label")) link.setAttribute("aria-label", "MB 360 Lab Workbook home");
+      });
+
+      // Prev/next links: include the visible text in the accessible name.
+      document.querySelectorAll(".page-navigation .pagination-link[aria-label]").forEach((link) => {
+        const visible = link.querySelector(".nav-page-text")?.textContent.trim().replace(/\s+/g, " ");
+        if (!visible) return;
+        const direction = link.closest(".nav-page-previous") ? "Previous" : link.closest(".nav-page-next") ? "Next" : "";
+        link.setAttribute("aria-label", direction ? `${direction}: ${visible}` : visible);
+      });
+    };
+
+    enhance();
+    const observer = new MutationObserver(enhance);
+    observer.observe(document.body, { childList: true, subtree: true });
+    window.addEventListener("load", () => setTimeout(() => observer.disconnect(), 5000));
+  })();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/ccgoller\.github\.io\/mb360workbook\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./knowledge-check-02.html" class="pagination-link" aria-label="Module 2 Knowledge Check">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Module 2 Knowledge Check</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./knowledge-check-03.html" class="pagination-link" aria-label="Module 3 Knowledge Check">
+        <span class="nav-page-text">Module 3 Knowledge Check</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>

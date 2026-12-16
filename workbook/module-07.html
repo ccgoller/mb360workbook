@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Module 7: Data Analysis and Experimental Design – MB 360 Lab Workbook</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./knowledge-check-07.html" rel="next">
+<link href="./knowledge-check-06.html" rel="prev">
+<link href="./MB360logo.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-1eac07263ddf807bbe8a92ae0815254a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d353020219bfe6803d8b6d2dc5ae206d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-1eac07263ddf807bbe8a92ae0815254a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">MB 360 Lab Workbook</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-modules" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Modules</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-modules">    
+        <li>
+    <a class="dropdown-item" href="./module-01.html">
+ <span class="dropdown-text">Module 1: Getting Started</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-02.html">
+ <span class="dropdown-text">Module 2: Microbial Propagation</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-03.html">
+ <span class="dropdown-text">Module 3: Microbial Growth Curves</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-04.html">
+ <span class="dropdown-text">Module 4: Microbial Metabolism</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-05.html">
+ <span class="dropdown-text">Module 5: Microbial Interactions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-06.html">
+ <span class="dropdown-text">Module 6: Microbial Genome Sequencing</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-07.html">
+ <span class="dropdown-text">Module 7: Data Analysis and Experimental Design</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module-08.html">
+ <span class="dropdown-text">Module 8: Share Your Results</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-knowledge-checks" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Knowledge Checks</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-knowledge-checks">    
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-01.html">
+ <span class="dropdown-text">Knowledge Check 1: Getting Started</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-02.html">
+ <span class="dropdown-text">Knowledge Check 2: Microbial Propagation</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-03.html">
+ <span class="dropdown-text">Knowledge Check 3: Microbial Growth Curves</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-04.html">
+ <span class="dropdown-text">Knowledge Check 4: Microbial Metabolism</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-05.html">
+ <span class="dropdown-text">Knowledge Check 5: Microbial Interactions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-06.html">
+ <span class="dropdown-text">Knowledge Check 6: Microbial Genome Sequencing</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-07.html">
+ <span class="dropdown-text">Knowledge Check 7: Data Analysis and Experimental Design</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./knowledge-check-08.html">
+ <span class="dropdown-text">Knowledge Check 8: Share Your Results</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-slides" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Slides</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-slides">    
+        <li>
+    <a class="dropdown-item" href="./slides/module-01-slides.html">
+ <span class="dropdown-text">Module 1 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-02-slides.html">
+ <span class="dropdown-text">Module 2 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-03-slides.html">
+ <span class="dropdown-text">Module 3 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-04-slides.html">
+ <span class="dropdown-text">Module 4 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-05-slides.html">
+ <span class="dropdown-text">Module 5 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-06-slides.html">
+ <span class="dropdown-text">Module 6 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-07-slides.html">
+ <span class="dropdown-text">Module 7 Slides</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./slides/module-08-slides.html">
+ <span class="dropdown-text">Module 8 Slides</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="https://mb360lab.ai.studio" target="_blank"> 
+<span class="menu-text">Virtual Labs</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-resources" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Resources</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-resources">    
+        <li>
+    <a class="dropdown-item" href="./appendix-supplies-reagents.html">
+ <span class="dropdown-text">Supplies and Reagents</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./references.html">
+ <span class="dropdown-text">References</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./figures.html">
+ <span class="dropdown-text">Figures Index</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./about.html">
+ <span class="dropdown-text">About Carlos C. Goller</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./about-camila.html">
+ <span class="dropdown-text">About Camila Loyola</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools tools-wide">
+    <a href="https://github.com/ccgoller/mb360workbook" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="./MB-360-Lab-Workbook.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="./MB-360-Lab-Workbook.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="./MB-360-Lab-Workbook.docx">
+              <i class="bi bi-file-word pe-1"></i>
+            Download Docx
+            </a>
+          </li>
+      </ul>
+    </div>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./module-07.html"><span class="chapter-title">Module 7: Data Analysis and Experimental Design</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+  <div id="quarto-announcement" data-announcement-id="af8f9b28e80c0a0ff55a7389dc14b3b7" class="alert alert-secondary hidden"><i class="bi bi-info-circle quarto-announcement-icon"></i><div class="quarto-announcement-content">
+<p><strong>Information</strong> - Please read Module 1 before proceeding.</p>
+</div><i class="bi bi-x-lg quarto-announcement-action"></i></div>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Section">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./MB360logo-transparent.png" alt="MB 360 Lab Workbook home" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./MB360logo-transparent.png" alt="MB 360 Lab Workbook home" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">MB 360 ELN Workbook</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 1: Getting Started</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 1 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 2: Microbial Propagation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 2 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 3: Microbial Growth Curves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 3 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 4 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 5: Microbial Interactions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 5 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 6: Microbial Genome Sequencing</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 6 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-07.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Module 7: Data Analysis and Experimental Design</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 7 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./module-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Module 8: Share Your Results</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./knowledge-check-08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Module 8 Knowledge Check</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-supplies-reagents.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix A: Supplies and Reagents</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">About the Authors</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./about.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Carlos C. Goller</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./about-camila.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Camila Loyola</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./figures.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Figures</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#background" id="toc-background" class="nav-link active" data-scroll-target="#background">Background</a></li>
+  <li><a href="#criteria-for-success" id="toc-criteria-for-success" class="nav-link" data-scroll-target="#criteria-for-success">Criteria for Success</a></li>
+  <li><a href="#learning-outcomes" id="toc-learning-outcomes" class="nav-link" data-scroll-target="#learning-outcomes">Learning Outcomes</a></li>
+  <li><a href="#skills-and-knowledge" id="toc-skills-and-knowledge" class="nav-link" data-scroll-target="#skills-and-knowledge">Skills and Knowledge</a>
+  <ul class="collapse">
+  <li><a href="#skills" id="toc-skills" class="nav-link" data-scroll-target="#skills">Skills</a></li>
+  <li><a href="#knowledge" id="toc-knowledge" class="nav-link" data-scroll-target="#knowledge">Knowledge</a></li>
+  </ul></li>
+  <li><a href="#procedures" id="toc-procedures" class="nav-link" data-scroll-target="#procedures">Procedures</a>
+  <ul class="collapse">
+  <li><a href="#lab-safety" id="toc-lab-safety" class="nav-link" data-scroll-target="#lab-safety">Lab Safety</a></li>
+  <li><a href="#methods-data-analysis" id="toc-methods-data-analysis" class="nav-link" data-scroll-target="#methods-data-analysis">Methods: Data Analysis</a></li>
+  <li><a href="#methods-genome-comparisons" id="toc-methods-genome-comparisons" class="nav-link" data-scroll-target="#methods-genome-comparisons">Methods: Genome Comparisons</a></li>
+  <li><a href="#methods-annotation-review-and-genome-exploration" id="toc-methods-annotation-review-and-genome-exploration" class="nav-link" data-scroll-target="#methods-annotation-review-and-genome-exploration">Methods: Annotation Review and Genome Exploration</a></li>
+  <li><a href="#methods-genome-exploration-with-seqhub" id="toc-methods-genome-exploration-with-seqhub" class="nav-link" data-scroll-target="#methods-genome-exploration-with-seqhub">Methods: Genome Exploration with SeqHub</a></li>
+  </ul></li>
+  <li><a href="#dataresults" id="toc-dataresults" class="nav-link" data-scroll-target="#dataresults">Data/Results</a></li>
+  <li><a href="#result-analysis" id="toc-result-analysis" class="nav-link" data-scroll-target="#result-analysis">Result Analysis</a></li>
+  <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion">Discussion</a></li>
+  <li><a href="#checklist-before-submission" id="toc-checklist-before-submission" class="nav-link" data-scroll-target="#checklist-before-submission">Checklist Before Submission</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Module 7: Data Analysis and Experimental Design</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="slides/module-07-slides.html" class="btn" target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 7 (opens in a new tab)">View Slide Deck</a> <a href="./knowledge-check-07.html" class="btn btn-outline" aria-label="Take Knowledge Check for Module 7">Take Knowledge Check</a> <a href="https://mb360lab.ai.studio" class="btn" target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Lab for Module 7 (opens in a new tab)">Open Virtual Lab</a></p>
+<section id="background" class="level2">
+<h2 class="anchored" data-anchor-id="background">Background</h2>
+<p>Students now use sequence data generated earlier in the course to compare isolates with <em>Delftia acidovorans</em> SPH-1 and other related genomes. The goal is to identify genetic features that explain the observed phenotype. The BV-BRC Comprehensive Genome Analysis service <span class="citation" data-cites="olson2023bvbrc">(<a href="#ref-olson2023bvbrc" role="doc-biblioref">Olson et al. 2023</a>)</span> assembles long reads with Flye <span class="citation" data-cites="kolmogorov2019flye">(<a href="#ref-kolmogorov2019flye" role="doc-biblioref">Kolmogorov et al. 2019</a>)</span>, evaluates assembly quality with QUAST <span class="citation" data-cites="gurevich2013quast">(<a href="#ref-gurevich2013quast" role="doc-biblioref">Gurevich et al. 2013</a>)</span>, and annotates genomes with RASTtk <span class="citation" data-cites="brettin2015rasttk">(<a href="#ref-brettin2015rasttk" role="doc-biblioref">Brettin et al. 2015</a>)</span>. The Similar Genome Finder uses Mash distances <span class="citation" data-cites="ondov2016mash">(<a href="#ref-ondov2016mash" role="doc-biblioref">Ondov et al. 2016</a>)</span>, and the Genome Alignment tool is built on progressiveMauve <span class="citation" data-cites="darling2010progressivemauve">(<a href="#ref-darling2010progressivemauve" role="doc-biblioref">Darling et al. 2010</a>)</span>. Annotated genomes can then be explored interactively in SeqHub <span class="citation" data-cites="seqhub">(<a href="#ref-seqhub" role="doc-biblioref">SeqHub 2024</a>)</span>.</p>
+<p>Figure <a href="#fig-module7-sequencing-overview" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-module7-sequencing-overview</span></a> is reused from the sequencing workflow to anchor where assembly, annotation, and comparative analysis fit into the broader pipeline.</p>
+<div id="fig-module7-sequencing-overview" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Workflow diagram showing how sequencing data feed into genome assembly and annotation.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-module7-sequencing-overview-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="images/module-06/nanopore-sequencing-analysis-workflow.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;7.1: Sequencing-analysis pipeline reused for genome assembly and comparative interpretation. Created with BioRender.com."><img src="images/module-06/nanopore-sequencing-analysis-workflow.png" class="img-fluid figure-img" alt="Workflow diagram showing how sequencing data feed into genome assembly and annotation."></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-module7-sequencing-overview-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7.1: Sequencing-analysis pipeline reused for genome assembly and comparative interpretation. Created with BioRender.com.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="criteria-for-success" class="level2">
+<h2 class="anchored" data-anchor-id="criteria-for-success">Criteria for Success</h2>
+<p>Successful completion requires use of BV-BRC and SeqHub, careful documentation of outputs, and a complete ELN entry.</p>
+</section>
+<section id="learning-outcomes" class="level2">
+<h2 class="anchored" data-anchor-id="learning-outcomes">Learning Outcomes</h2>
+<ol type="1">
+<li><strong>List</strong> safety considerations for extracting DNA from microbial isolates. <strong>(CO 3, 4, 5)</strong></li>
+<li><strong>Explain</strong> the purpose of the bioinformatics tools and workflows used. <strong>(CO 3, 4, 5)</strong></li>
+<li><strong>Discuss</strong> the significance of genome assembly. <strong>(CO 3, 4, 5)</strong></li>
+<li><strong>Practice</strong> using web-based bioinformatics tools. <strong>(CO 3, 4, 5)</strong></li>
+<li><strong>Practice</strong> exploring genome assemblies and gene annotations. <strong>(CO 3, 4, 5)</strong></li>
+<li><strong>Describe</strong> the workflow for assembly of microbial genomes. <strong>(CO 2, 3, 8, 9)</strong></li>
+<li><strong>Collect</strong> data from genome sequencing. <strong>(CO 6, 8)</strong></li>
+<li><strong>Interpret</strong> genomic data in the context of phenotypic analyses. <strong>(CO 6, 7, 8)</strong></li>
+<li><strong>Revise</strong> the draft for your individual and group projects. <strong>(CO 3, 9)</strong></li>
+<li><strong>Analyze</strong> how this experiment contributes to your overall experimental goal. <strong>(CO 1)</strong></li>
+</ol>
+</section>
+<section id="skills-and-knowledge" class="level2">
+<h2 class="anchored" data-anchor-id="skills-and-knowledge">Skills and Knowledge</h2>
+<p>Completing this module will help you develop and practice the following skills and knowledge, which you can include in your curriculum vitae.</p>
+<section id="skills" class="level3">
+<h3 class="anchored" data-anchor-id="skills">Skills</h3>
+<p>This module helps you practice the following essential skills for molecular biologists using sequencing technologies. You will learn to analyze sequence data using several tools. After completing this lab, you will gain the following lab skills:</p>
+<ul>
+<li>Sequence read quality control (trimming/filtering) for long and short reads</li>
+<li>Microbial genome assembly</li>
+<li>Genome annotation and exploration</li>
+</ul>
+</section>
+<section id="knowledge" class="level3">
+<h3 class="anchored" data-anchor-id="knowledge">Knowledge</h3>
+<p>This module will also help you become familiar with the following important content in microbial genomics lab settings:</p>
+<ul>
+<li>Understanding the steps required to assemble a microbial genome</li>
+<li>Familiarity with tools for read trimming/filtering, assembly, annotation, and metabolic modeling</li>
+<li>Understanding of cloud-based bioinformatics tool submission processes</li>
+</ul>
+</section>
+</section>
+<section id="procedures" class="level2">
+<h2 class="anchored" data-anchor-id="procedures">Procedures</h2>
+<section id="lab-safety" class="level3">
+<h3 class="anchored" data-anchor-id="lab-safety">Lab Safety</h3>
+<p>This is a bioinformatics lab.</p>
+</section>
+<section id="methods-data-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="methods-data-analysis">Methods: Data Analysis</h3>
+<ol type="1">
+<li><p>Create a free <a href="https://www.bv-brc.org/">BV-BRC.org</a> account. Share your username with your instructors via the <a href="https://docs.google.com/spreadsheets/d/1lpaj0t5079yliPTzHsdgZJLTRco8sIU4es0Z-gK1eII/edit?usp=sharing">BV-BRC Usernames Spreadsheet</a>.</p></li>
+<li><p>Access the sequences in our shared BV-BRC workspace.</p></li>
+<li><p>Obtain concatenated sequences for your isolate from the shared workspace.</p></li>
+<li><p>Follow the <a href="https://www.bv-brc.org/docs/tutorial/comprehensive_genome_analysis/comprehensive_genome_analysis.html">BV-BRC Comprehensive Genome Analysis Service Tutorial</a>.</p></li>
+<li><p>Start a job to assemble and annotate your genome by:</p>
+<ol type="a">
+<li>Indicating the file(s) for your long-read Nanopore sequences (<strong>single read</strong>). If available, include the Nanopore data from each run.</li>
+<li>Indicating the files for your paired Illumina sequences (<strong>paired reads</strong>). There should be R1 and R2 files for your isolate.</li>
+<li>Leaving the assembly parameters on <strong>auto</strong>.</li>
+</ol></li>
+<li><p>Create an output folder in your BV-BRC workspace. Label the folder with your isolate’s name.</p></li>
+<li><p><strong>Submit the job on <a href="https://www.bv-brc.org/">BV-BRC.org</a>.</strong></p></li>
+<li><p>Wait ~30 minutes to overnight, depending on server load and data used for assembly.</p></li>
+<li><p>Create a free <a href="https://seqhub.org/">SeqHub</a> account.</p></li>
+<li><p>Upload the assembled genome FASTA file from the <a href="https://www.bv-brc.org/">BV-BRC.org</a> Comprehensive Genome Analysis Service to annotate and explore in SeqHub.</p></li>
+</ol>
+</section>
+<section id="methods-genome-comparisons" class="level3">
+<h3 class="anchored" data-anchor-id="methods-genome-comparisons">Methods: Genome Comparisons</h3>
+<ol type="1">
+<li>Use BV-BRC to compare your genome to others in the database. For this, use the <strong>Similar Genome Finder</strong> tool. Review the <a href="https://www.bv-brc.org/docs/tutorial/similar_genome_finder/similar_genome_finder.html">Similar Genome Finder tutorial</a> for this workflow.</li>
+<li>Select your isolate’s genome.</li>
+<li>Run the workflow and compare results using Reference and Representative Genomes and all Public Genomes.</li>
+<li>Save your results and pie chart images.</li>
+<li>Record the similar genomes you identified:</li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Replace the note with your identified genomes.</p>
+</div>
+</div>
+<ol start="6" type="1">
+<li>Use the Genome Alignment tool to compare your isolate’s genome to one or more similar genomes you identified in the previous step. Review the <a href="https://www.bv-brc.org/docs/tutorial/genome_alignment/genome_alignment.html">Genome Alignment tutorial</a> for this tool.</li>
+</ol>
+</section>
+<section id="methods-annotation-review-and-genome-exploration" class="level3">
+<h3 class="anchored" data-anchor-id="methods-annotation-review-and-genome-exploration">Methods: Annotation Review and Genome Exploration</h3>
+<ol type="1">
+<li><p>Use the results from the <strong>BV-BRC Comprehensive Genome Analysis</strong> service to review the annotation results.</p></li>
+<li><p>Select the <strong>annotation report</strong> and review the findings.</p></li>
+<li><p>Record the number of coding sequences (CDS) and other features found for your discussion.</p></li>
+<li><p>Record the top functional assignments of the genes identified:</p>
+<ol type="a">
+<li>What metabolic properties are most abundant? Record for your Discussion section.</li>
+<li>How do these findings relate to your Biolog GEN III phenotypic data? Record for your Discussion section.</li>
+</ol></li>
+<li><p>Review the CGA report and note whether plasmids or antibiotic resistance genes were identified.</p></li>
+</ol>
+</section>
+<section id="methods-genome-exploration-with-seqhub" class="level3">
+<h3 class="anchored" data-anchor-id="methods-genome-exploration-with-seqhub">Methods: Genome Exploration with SeqHub</h3>
+<ol type="1">
+<li><p>Create a free SeqHub account.</p></li>
+<li><p>Review the features of this tool: <a href="https://seqhub.org/faq">SeqHub FAQ Documentation</a> and <a href="https://www.youtube.com/watch?v=H50FSLYy0CQ">SeqHub Tutorial Video</a> (7 min).</p></li>
+<li><p>Find the FASTA file for your genome in BV-BRC and download it.</p></li>
+<li><p>Upload the FASTA file to SeqHub.</p></li>
+<li><p>Explore the genome considering:</p>
+<ol type="a">
+<li>Low-confidence annotations: What are they? Are they novel genes?</li>
+<li>Hypothetical genes: What could they do? Are they similar to other sequences?</li>
+<li>Predicted Protein Interactions (PPI) tool: Are there protein interactions that are intriguing and could support your research question?</li>
+<li>AI Agent: What questions can you ask the agent to learn about the genomic potential of your isolate?</li>
+<li>Protein Folding: Are there proteins of interest that could be folded?</li>
+</ol></li>
+<li><p>Use the AI agent to help you understand and search for genes.</p></li>
+<li><p>Which genes of interest did you identify? Why are they intriguing? Keep these answers in mind when writing your <strong>Discussion</strong> section.</p></li>
+</ol>
+</section>
+</section>
+<section id="dataresults" class="level2">
+<h2 class="anchored" data-anchor-id="dataresults">Data/Results</h2>
+<p>Include any tables, figures, and images that you’ve generated from your data:</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Replace the note with your results; add images if applicable.</p>
+</div>
+</div>
+</section>
+<section id="result-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="result-analysis">Result Analysis</h2>
+<p>Explain how your isolate differs from the SPH-1 reference, how well the genomic data matches the phenotype, and what the assembly metrics suggest about data quality.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Replace the note with your result analysis.</p>
+</div>
+</div>
+</section>
+<section id="discussion" class="level2">
+<h2 class="anchored" data-anchor-id="discussion">Discussion</h2>
+<ul>
+<li>How did BV-BRC assemble your genome? How “good” was your assembly? Hint: review the Assembly results folder from BV-BRC and note the number of contigs, their sizes, and any other relevant information.</li>
+<li>What factors can affect the quality of the assembled genome? Compared to other isolates sequenced, is your genome larger?</li>
+<li>Apart from research, what other applications are there for gene prediction and annotation?</li>
+<li>What can the Predicted Protein Interactions (PPI) network contribute to your research?</li>
+<li>Identify at least one change made to the lab protocol, whether intentional or accidental (e.g., wrong amount of reagent used, contamination, etc.). How did, or could, this change or accident impact your final results?</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Replace the note with your discussion.</p>
+</div>
+</div>
+</section>
+<section id="checklist-before-submission" class="level2">
+<h2 class="anchored" data-anchor-id="checklist-before-submission">Checklist Before Submission</h2>
+<ul class="task-list">
+<li><label><input type="checkbox">All sections completed</label></li>
+<li><label><input type="checkbox">Images pasted and labeled</label></li>
+<li><label><input type="checkbox">Discussion questions answered</label></li>
+<li><label><input type="checkbox">Reflection written</label></li>
+<li><label><input type="checkbox">Notebook saved and pushed to GitHub</label></li>
+</ul>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-brettin2015rasttk" class="csl-entry" role="listitem">
+Brettin, Thomas, James J. Davis, Terry Disz, et al. 2015. <span>“<span>RASTtk</span>: A Modular and Extensible Implementation of the <span>RAST</span> Algorithm for Building Custom Annotation Pipelines and Annotating Batches of Genomes.”</span> <em>Scientific Reports</em> 5: 8365. <a href="https://doi.org/10.1038/srep08365">https://doi.org/10.1038/srep08365</a>.
+</div>
+<div id="ref-darling2010progressivemauve" class="csl-entry" role="listitem">
+Darling, Aaron E., Bob Mau, and Nicole T. Perna. 2010. <span>“<span class="nocase">progressiveMauve</span>: Multiple Genome Alignment with Gene Gain, Loss and Rearrangement.”</span> <em>PLoS ONE</em> 5 (6): e11147. <a href="https://doi.org/10.1371/journal.pone.0011147">https://doi.org/10.1371/journal.pone.0011147</a>.
+</div>
+<div id="ref-gurevich2013quast" class="csl-entry" role="listitem">
+Gurevich, Alexey, Vladislav Saveliev, Nikolay Vyahhi, and Glenn Tesler. 2013. <span>“<span>QUAST</span>: Quality Assessment Tool for Genome Assemblies.”</span> <em>Bioinformatics</em> 29 (8): 1072–75. <a href="https://doi.org/10.1093/bioinformatics/btt086">https://doi.org/10.1093/bioinformatics/btt086</a>.
+</div>
+<div id="ref-kolmogorov2019flye" class="csl-entry" role="listitem">
+Kolmogorov, Mikhail, Jeffrey Yuan, Yu Lin, and Pavel A. Pevzner. 2019. <span>“Assembly of Long, Error-Prone Reads Using Repeat Graphs.”</span> <em>Nature Biotechnology</em> 37 (5): 540–46. <a href="https://doi.org/10.1038/s41587-019-0072-8">https://doi.org/10.1038/s41587-019-0072-8</a>.
+</div>
+<div id="ref-olson2023bvbrc" class="csl-entry" role="listitem">
+Olson, Robert D., Rida Assaf, Thomas Brettin, et al. 2023. <span>“Introducing the Bacterial and Viral Bioinformatics Resource Center (<span>BV-BRC</span>): A Resource Combining <span>PATRIC</span>, <span>IRD</span> and <span>ViPR</span>.”</span> <em>Nucleic Acids Research</em> 51 (D1): D678–89. <a href="https://doi.org/10.1093/nar/gkac1003">https://doi.org/10.1093/nar/gkac1003</a>.
+</div>
+<div id="ref-ondov2016mash" class="csl-entry" role="listitem">
+Ondov, Brian D., Todd J. Treangen, Páll Melsted, et al. 2016. <span>“Mash: Fast Genome and Metagenome Distance Estimation Using <span>MinHash</span>.”</span> <em>Genome Biology</em> 17: 132. <a href="https://doi.org/10.1186/s13059-016-0997-x">https://doi.org/10.1186/s13059-016-0997-x</a>.
+</div>
+<div id="ref-seqhub" class="csl-entry" role="listitem">
+SeqHub. 2024. <em><span>SeqHub</span>: Genome Exploration and Annotation Platform</em>. <a href="https://seqhub.org/" class="uri">Https://seqhub.org/</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script>
+  (() => {
+    // Skip link must be the first focusable element; Quarto's include-before-body
+    // lands inside <main>, so insert it at the top of <body> instead.
+    if (!document.querySelector(".skip-link")) {
+      const skip = document.createElement("a");
+      skip.className = "skip-link visually-hidden-focusable";
+      skip.href = "#quarto-document-content";
+      skip.textContent = "Skip to main content";
+      document.body.prepend(skip);
+    }
+    const main = document.getElementById("quarto-document-content");
+    if (main && !main.hasAttribute("tabindex")) main.setAttribute("tabindex", "-1");
+
+    const enhance = () => {
+      document.querySelectorAll(".aa-DetachedSearchButton:not([aria-label])").forEach((btn) => {
+        btn.setAttribute("aria-label", "Search this book");
+      });
+      document.querySelectorAll('.aa-Autocomplete[role="combobox"]:not([aria-label])').forEach((box) => {
+        box.setAttribute("aria-label", "Search this book");
+      });
+      document.querySelectorAll(".aa-Input:not([aria-label])").forEach((input) => {
+        input.setAttribute("aria-label", "Search this book");
+      });
+
+      // Ensure navbar utility toggles expose accessible names instead of title-only attributes.
+      document.querySelectorAll(".quarto-color-scheme-toggle:not([aria-label])").forEach((toggle) => {
+        toggle.setAttribute("aria-label", toggle.getAttribute("title") || "Toggle dark mode");
+      });
+      document.querySelectorAll(".quarto-reader-toggle:not([aria-label])").forEach((toggle) => {
+        toggle.setAttribute("aria-label", toggle.getAttribute("title") || "Toggle reader mode");
+      });
+
+      // Visually nest Knowledge Check sidebar items under their parent module.
+      document.querySelectorAll('#quarto-sidebar .sidebar-item a[href*="knowledge-check-"]').forEach((link) => {
+        link.closest(".sidebar-item")?.classList.add("sidebar-item-nested");
+      });
+
+      // Indicate current page programmatically on active sidebar and navbar links.
+      document.querySelectorAll("#quarto-sidebar a.active, #quarto-header .navbar a.active").forEach((link) => {
+        if (!link.getAttribute("aria-current")) {
+          link.setAttribute("aria-current", "page");
+        }
+      });
+
+      // Ensure table column headers carry an explicit scope attribute.
+      document.querySelectorAll("main table th:not([scope])").forEach((th) => {
+        th.setAttribute("scope", "col");
+      });
+
+      // Give repeated landmarks distinguishable names.
+      const landmarks = [
+        ["#quarto-header .navbar", "Site navigation"],
+        ["#quarto-sidebar", "Book chapters"],
+        ["#TOC", "On this page"],
+        [".quarto-secondary-nav", "Chapter navigation"],
+        [".page-navigation", "Previous and next chapter"],
+      ];
+      landmarks.forEach(([selector, label]) => {
+        const node = document.querySelector(selector);
+        if (node && !node.getAttribute("aria-label")) node.setAttribute("aria-label", label);
+      });
+
+      // About pages render the title block and image outside <main>, which
+      // creates a second banner landmark and orphaned content.
+      const about = document.querySelector('[class^="quarto-about-"]');
+      if (about) {
+        const header = about.querySelector("header#title-block-header");
+        const aboutMain = about.querySelector("main#quarto-document-content");
+        if (header && aboutMain && header.nextElementSibling === aboutMain) {
+          aboutMain.prepend(header);
+        } else if (header && !header.getAttribute("role")) {
+          header.setAttribute("role", "group");
+          header.setAttribute("aria-label", "Page title");
+        }
+        about.querySelectorAll(".about-entity:not([role])").forEach((entity) => {
+          if (entity.children.length === 0) {
+            entity.setAttribute("aria-hidden", "true");
+            return;
+          }
+          entity.setAttribute("role", "complementary");
+          entity.setAttribute("aria-label", "Author photo and links");
+        });
+      }
+
+      // Quarto 1.6+ drops sidebar.logo-alt from the rendered sidebar logo.
+      document.querySelectorAll(".sidebar-logo-link").forEach((link) => {
+        if (!link.getAttribute("aria-label")) link.setAttribute("aria-label", "MB 360 Lab Workbook home");
+      });
+
+      // Prev/next links: include the visible text in the accessible name.
+      document.querySelectorAll(".page-navigation .pagination-link[aria-label]").forEach((link) => {
+        const visible = link.querySelector(".nav-page-text")?.textContent.trim().replace(/\s+/g, " ");
+        if (!visible) return;
+        const direction = link.closest(".nav-page-previous") ? "Previous" : link.closest(".nav-page-next") ? "Next" : "";
+        link.setAttribute("aria-label", direction ? `${direction}: ${visible}` : visible);
+      });
+    };
+
+    enhance();
+    const observer = new MutationObserver(enhance);
+    observer.observe(document.body, { childList: true, subtree: true });
+    window.addEventListener("load", () => setTimeout(() => observer.disconnect(), 5000));
+  })();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/ccgoller\.github\.io\/mb360workbook\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./knowledge-check-06.html" class="pagination-link" aria-label="Module 6 Knowledge Check">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Module 6 Knowledge Check</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./knowledge-check-07.html" class="pagination-link" aria-label="Module 7 Knowledge Check">
+        <span class="nav-page-text">Module 7 Knowledge Check</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>
