@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.12.16)  16 DEC 2026 17:03
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.12.16)  16 DEC 2026 17:04
  restricted system commands enabled.
 **index.tex
 (./index.tex
@@ -1841,9 +1841,9 @@ Package caption Info: New subtype `subtable' on input line 238.
 Package hyperref Info: Option `colorlinks' set `true' on input line 251.
 LaTeX Font Info:    Font shape `TU/Roboto(0)/m/n' will be
 (Font)              scaled to size 12.0pt on input line 266.
-No file index.aux.
-
+(./index.aux)
 \openout1 = index.aux
+
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 266.
 LaTeX Font Info:    ... okay on input line 266.
 LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 266.
@@ -2066,4 +2066,184 @@ LaTeX Font Info:    Font shape `TU/Roboto(0)/m/n' will be
 
 
 
-{/home/antigravity/.TinyTeX/texmf-var/
+{/home/antigravity/.TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
+chapter without number
+Package tocbasic Info: character protrusion at toc deactivated on input line 273.
+(./index.toc [2
+
+] [3] [4] [5] [6]
+LaTeX Font Info:    Font shape `TU/Roboto(0)/m/n' will be
+(Font)              scaled to size 14.4pt on input line 239.
+
+Overfull \hbox (0.55196pt too wide) detected at line 256
+ []\TU/Roboto(0)/m/n/12 󰁻󰃹󰃹
+ []
+
+
+Overfull \hbox (0.55196pt too wide) detected at line 257
+ []\TU/Roboto(0)/m/n/12 󰁻󰃹󰃹
+ []
+
+
+Overfull \hbox (0.55196pt too wide) detected at line 258
+ []\TU/Roboto(0)/m/n/12 󰁻󰃹󰃹
+ []
+
+
+Overfull \hbox (0.55196pt too wide) detected at line 259
+ []\TU/Roboto(0)/m/n/12 󰁻󰃹󰃹
+ []
+
+
+Overfull \hbox (0.55196pt too wide) detected at line 260
+ []\TU/Roboto(0)/m/n/12 󰁻󰃹󰃹
+ []
+
+)
+\tf@toc=\write4
+
+\openout4 = index.toc
+[7]
+chapter without number
+LaTeX Font Info:    Font shape `TU/Roboto(0)/b/n' will be
+(Font)              scaled to size 17.28pt on input line 292.
+[8
+
+] [9]
+chapter 1.
+[10
+
+]
+LaTeX Font Info:    Font shape `TU/Roboto(0)/m/it' will be
+(Font)              scaled to size 12.0pt on input line 482.
+<images/module-01/micropipette-volume-display.png, id=545, 2055.68pt x 1472.50125pt>
+File: images/module-01/micropipette-volume-display.png Graphic file (type png)
+<use images/module-01/micropipette-volume-display.png>
+Package luatex.def Info: images/module-01/micropipette-volume-display.png  used on input line 512.
+(luatex.def)             Requested size: 2055.675pt x 1472.49768pt.
+[11] [12<./images/module-01/micropipette-volume-display.png>] [13]
+LaTeX Font Info:    Font shape `TU/Roboto(0)/m/n' will be
+(Font)              scaled to size 8.4pt on input line 649.
+<images/module-01/serial-dilution-overview.jpg, id=577, 722.7pt x 570.933pt>
+File: images/module-01/serial-dilution-overview.jpg Graphic file (type jpg)
+<use images/module-01/serial-dilution-overview.jpg>
+Package luatex.def Info: images/module-01/serial-dilution-overview.jpg  used on input line 663.
+(luatex.def)             Requested size: 722.69823pt x 570.9316pt.
+<images/module-01/serial-dilution-microplate-plan.jpg, id=579, 722.7pt x 570.933pt>
+File: images/module-01/serial-dilution-microplate-plan.jpg Graphic file (type jpg)
+<use images/module-01/serial-dilution-microplate-plan.jpg>
+Package luatex.def Info: images/module-01/serial-dilution-microplate-plan.jpg  used on input line 682.
+(luatex.def)             Requested size: 722.69823pt x 570.9316pt.
+[14] [15<./images/module-01/serial-dilution-overview.jpg>] [16<./images/module-01/serial-dilution-microplate-plan.jpg>] [17] [18] [19]
+chapter without number
+[20
+
+] [21]
+chapter 2.
+[22
+
+] (/home/antigravity/.TinyTeX/texmf-dist/tex/latex/microtype/mt-TU-empty.cfg
+File: mt-TU-empty.cfg 2021/06/22 v1.1 microtype config. file: fonts with nonstandard glyph set (RS)
+) [23]
+<images/PlateStreaking.png, id=668, 722.7pt x 570.933pt>
+File: images/PlateStreaking.png Graphic file (type png)
+<use images/PlateStreaking.png>
+Package luatex.def Info: images/PlateStreaking.png  used on input line 1179.
+(luatex.def)             Requested size: 722.69823pt x 570.9316pt.
+[24] [25<./images/PlateStreaking.png>]
+<images/PlateLabeling.png, id=689, 722.7pt x 570.933pt>
+File: images/PlateLabeling.png Graphic file (type png)
+<use images/PlateLabeling.png>
+Package luatex.def Info: images/PlateLabeling.png  used on input line 1213.
+(luatex.def)             Requested size: 722.69823pt x 570.9316pt.
+[26] [27<./images/PlateLabeling.png>] [28] [29]
+chapter without number
+[30
+
+] [31]
+chapter 3.
+[32
+
+] [33] [34]
+<images/module-03/growth-curve-96well-layout.png, id=777, 2055.68pt x 2055.68pt>
+File: images/module-03/growth-curve-96well-layout.png Graphic file (type png)
+<use images/module-03/growth-curve-96well-layout.png>
+Package luatex.def Info: images/module-03/growth-curve-96well-layout.png  used on input line 1775.
+(luatex.def)             Requested size: 2055.675pt x 2055.675pt.
+LaTeX Font Info:    Font shape `TU/Roboto(0)/b/it' will be
+(Font)              scaled to size 12.0pt on input line 1804.
+[35] [36<./images/module-03/growth-curve-96well-layout.png>]
+<images/module-03/biofilm-viability-workflow.png, id=803, 2055.68pt x 1436.36626pt>
+File: images/module-03/biofilm-viability-workflow.png Graphic file (type png)
+<use images/module-03/biofilm-viability-workflow.png>
+Package luatex.def Info: images/module-03/biofilm-viability-workflow.png  used on input line 1904.
+(luatex.def)             Requested size: 2055.675pt x 1436.36276pt.
+[37] [38<./images/module-03/biofilm-viability-workflow.png>]
+Underfull \hbox (badness 3199) in paragraph at lines 1991--1994
+[]\TU/Roboto(0)/m/n/12 Cal-cu-late the stan-dard de-vi-a-tion for each col-umn of background-corrected
+ []
+
+[39] [40]
+chapter without number
+[41
+
+] [42]
+chapter 4.
+<images/module-04/biolog-geniii-layout.png, id=872, 865.73438pt x 540.51938pt>
+File: images/module-04/biolog-geniii-layout.png Graphic file (type png)
+<use images/module-04/biolog-geniii-layout.png>
+Package luatex.def Info: images/module-04/biolog-geniii-layout.png  used on input line 2237.
+(luatex.def)             Requested size: 865.73227pt x 540.51805pt.
+[43
+
+<./images/module-04/biolog-geniii-layout.png>] [44] [45] [46]
+<images/module-04/biolog-geniii-loading-pattern.png, id=918, 2055.68pt x 1438.37375pt>
+File: images/module-04/biolog-geniii-loading-pattern.png Graphic file (type png)
+<use images/module-04/biolog-geniii-loading-pattern.png>
+Package luatex.def Info: images/module-04/biolog-geniii-loading-pattern.png  used on input line 2496.
+(luatex.def)             Requested size: 2055.675pt x 1438.37025pt.
+[47<./images/module-04/biolog-geniii-loading-pattern.png>]
+<images/module-04/biolog-geniii-incubation-results.png, id=933, 2055.68pt x 1438.37375pt>
+File: images/module-04/biolog-geniii-incubation-results.png Graphic file (type png)
+<use images/module-04/biolog-geniii-incubation-results.png>
+Package luatex.def Info: images/module-04/biolog-geniii-incubation-results.png  used on input line 2552.
+(luatex.def)             Requested size: 2055.675pt x 1438.37025pt.
+[48<./images/module-04/biolog-geniii-incubation-results.png>] [49] [50]
+chapter without number
+[51
+
+] [52] [53]
+chapter 5.
+[54
+
+] [55]
+<images/module-05/cerillo-duet-coculture-layout.png, id=1004, 2007.5pt x 1550.79375pt>
+File: images/module-05/cerillo-duet-coculture-layout.png Graphic file (type png)
+<use images/module-05/cerillo-duet-coculture-layout.png>
+Package luatex.def Info: images/module-05/cerillo-duet-coculture-layout.png  used on input line 3020.
+(luatex.def)             Requested size: 2007.49512pt x 1550.78998pt.
+[56] [57<./images/module-05/cerillo-duet-coculture-layout.png>] [58] [59]
+chapter without number
+[60
+
+] [61] [62]
+chapter 6.
+<images/module-06/nanopore-sequencing-analysis-workflow.png, id=1060, 2055.68pt x 1439.3775pt>
+File: images/module-06/nanopore-sequencing-analysis-workflow.png Graphic file (type png)
+<use images/module-06/nanopore-sequencing-analysis-workflow.png>
+Package luatex.def Info: images/module-06/nanopore-sequencing-analysis-workflow.png  used on input line 3341.
+(luatex.def)             Requested size: 2055.675pt x 1439.374pt.
+[63
+
+] [64<./images/module-06/nanopore-sequencing-analysis-workflow.png>] [65] [66] [67] [68]
+<images/module-06/qubit-dna-quantification-workflow.png, id=1139, 2055.68pt x 1439.3775pt>
+File: images/module-06/qubit-dna-quantification-workflow.png Graphic file (type png)
+<use images/module-06/qubit-dna-quantification-workflow.png>
+Package luatex.def Info: images/module-06/qubit-dna-quantification-workflow.png  used on input line 3735.
+(luatex.def)             Requested size: 2055.675pt x 1439.374pt.
+<images/module-06/nanopore-rapid-barcoding-workflow.png, id=1141, 2055.68pt x 1439.3775pt>
+File: images/module-06/nanopore-rapid-barcoding-workflow.png Graphic file (type png)
+<use images/module-06/nanopore-rapid-barcoding-workflow.png>
+Package luatex.def Info: images/module-06/nanopore-rapid-barcoding-workflow.png  used on input line 3751.
+(luatex.def)             Requested size: 2055.675pt x 1439.374pt.
+[69] [70<./images/module-06/qubit-dna-quantification-workflow.png>] [71<./images/module-06/nanopore-rapid-barcoding-workfl
