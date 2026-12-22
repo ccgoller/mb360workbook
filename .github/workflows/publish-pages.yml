@@ -52,6 +52,8 @@ jobs:
           test -s "workbook/_book/MB-360-Lab-Workbook.pdf"
           test -s "workbook/_book/appendix-supplies-reagents.pdf"
           test -s "workbook/_book/glossary.html"
+          test -s "workbook/_book/listen-player.js"
+          test -s "workbook/_book/audio/manifest.json"
 
       - name: Set up Pages
         uses: actions/configure-pages@v5

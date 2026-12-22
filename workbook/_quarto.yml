@@ -6,6 +6,8 @@ project:
   resources:
     - appendix-supplies-reagents.pdf
     - appendix-supplies-reagents.docx
+    - listen-player.js
+    - audio/**
 
 book:
   announcement:

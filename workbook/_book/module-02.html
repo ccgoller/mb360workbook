@@ -704,7 +704,9 @@ div.csl-indent {
 </header>
 
 
+<div class="slide-link">
 <p><a href="slides/module-02-slides.html" class="btn" target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 2 (opens in a new tab)">View Slide Deck</a> <a href="./knowledge-check-02.html" class="btn btn-outline" aria-label="Take Knowledge Check for Module 2">Take Knowledge Check</a> <a href="https://mb360lab.ai.studio" class="btn" target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Lab for Module 2 (opens in a new tab)">Open Virtual Lab</a></p>
+</div>
 <section id="overview" class="level2">
 <h2 class="anchored" data-anchor-id="overview">Overview</h2>
 <p>Weeks 2 and 3 focus on plate streaking, colony observation, and starting liquid cultures for later growth analysis.</p>
@@ -1004,6 +1006,71 @@ Wen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 
     const main = document.getElementById("quarto-document-content");
     if (main && !main.hasAttribute("tabindex")) main.setAttribute("tabindex", "-1");
 
+    const buildMobileToc = () => {
+      if (document.querySelector(".mobile-toc")) return;
+      if (!main) return;
+      const headings = Array.from(main.querySelectorAll("section.level2 > h2")).filter(
+        (h) => h.parentElement && h.parentElement.id
+      );
+      if (headings.length < 3) return;
+
+      const nav = document.createElement("nav");
+      nav.className = "mobile-toc";
+      nav.setAttribute("aria-label", "On this page (mobile)");
+
+      const toggle = document.createElement("button");
+      toggle.type = "button";
+      toggle.className = "mobile-toc-toggle";
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-controls", "mobile-toc-list");
+
+      const labelSpan = document.createElement("span");
+      labelSpan.textContent = "Jump to section";
+      const countSpan = document.createElement("span");
+      countSpan.className = "mobile-toc-count";
+      countSpan.textContent = `${headings.length} sections`;
+      const chevron = document.createElement("i");
+      chevron.className = "bi bi-chevron-down mobile-toc-chevron";
+      chevron.setAttribute("aria-hidden", "true");
+      toggle.append(labelSpan, countSpan, chevron);
+
+      const list = document.createElement("ul");
+      list.id = "mobile-toc-list";
+      list.className = "mobile-toc-list";
+      list.hidden = true;
+
+      headings.forEach((h) => {
+        const li = document.createElement("li");
+        const a = document.createElement("a");
+        a.href = `#${h.parentElement.id}`;
+        a.textContent = h.textContent.trim();
+        a.addEventListener("click", () => {
+          list.hidden = true;
+          toggle.setAttribute("aria-expanded", "false");
+        });
+        li.append(a);
+        list.append(li);
+      });
+
+      toggle.addEventListener("click", () => {
+        const nextOpen = list.hidden;
+        list.hidden = !nextOpen;
+        toggle.setAttribute("aria-expanded", String(nextOpen));
+      });
+
+      nav.append(toggle, list);
+
+      const slideLink = main.querySelector(".slide-link");
+      const titleHeader = main.querySelector("header#title-block-header");
+      if (slideLink && slideLink.parentElement) {
+        slideLink.insertAdjacentElement("afterend", nav);
+      } else if (titleHeader) {
+        titleHeader.insertAdjacentElement("afterend", nav);
+      } else {
+        main.prepend(nav);
+      }
+    };
+
     const enhance = () => {
       document.querySelectorAll(".aa-DetachedSearchButton:not([aria-label])").forEach((btn) => {
         btn.setAttribute("aria-label", "Search this book");
@@ -1019,8 +1086,49 @@ Wen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 
       document.querySelectorAll(".quarto-color-scheme-toggle:not([aria-label])").forEach((toggle) => {
         toggle.setAttribute("aria-label", toggle.getAttribute("title") || "Toggle dark mode");
       });
-      document.querySelectorAll(".quarto-reader-toggle:not([aria-label])").forEach((toggle) => {
-        toggle.setAttribute("aria-label", toggle.getAttribute("title") || "Toggle reader mode");
+      document.querySelectorAll(".quarto-reader-toggle").forEach((toggle) => {
+        if (!toggle.getAttribute("aria-label")) {
+          toggle.setAttribute("aria-label", toggle.getAttribute("title") || "Toggle reader mode");
+        }
+        toggle.setAttribute("role", "button");
+        toggle.setAttribute(
+          "aria-pressed",
+          String(document.body.classList.contains("quarto-reader-mode"))
+        );
+        if (!toggle.dataset.readerBound) {
+          toggle.dataset.readerBound = "true";
+          toggle.addEventListener("click", () => {
+            setTimeout(() => {
+              toggle.setAttribute(
+                "aria-pressed",
+                String(document.body.classList.contains("quarto-reader-mode"))
+              );
+            }, 0);
+          });
+        }
+      });
+
+      // Make announcement dismiss icon a proper keyboard-accessible button with label and target size.
+      document.querySelectorAll(".quarto-announcement-action").forEach((btn) => {
+        if (!btn.getAttribute("role")) btn.setAttribute("role", "button");
+        if (!btn.hasAttribute("tabindex")) btn.setAttribute("tabindex", "0");
+        if (!btn.getAttribute("aria-label")) btn.setAttribute("aria-label", "Dismiss announcement");
+        if (!btn.dataset.a11yKeyBound) {
+          btn.dataset.a11yKeyBound = "true";
+          btn.addEventListener("keydown", (e) => {
+            if (e.key === "Enter") {
+              e.preventDefault();
+              btn.click();
+            } else if (e.key === " ") {
+              e.preventDefault();
+            }
+          });
+          btn.addEventListener("keyup", (e) => {
+            if (e.key === " ") {
+              btn.click();
+            }
+          });
+        }
       });
 
       // Visually nest Knowledge Check sidebar items under their parent module.
@@ -1028,16 +1136,40 @@ Wen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 
         link.closest(".sidebar-item")?.classList.add("sidebar-item-nested");
       });
 
-      // Indicate current page programmatically on active sidebar and navbar links.
+      // Indicate current page programmatically on active sidebar and navbar links, including dropdown items.
+      const currentFile = window.location.pathname.split("/").pop() || "index.html";
+      document.querySelectorAll("#quarto-header .navbar .dropdown-item[href]").forEach((link) => {
+        const hrefFile = (link.getAttribute("href") || "").split("#")[0].split("/").pop();
+        if (hrefFile && hrefFile === currentFile) {
+          link.classList.add("active");
+          link.setAttribute("aria-current", "page");
+        }
+      });
       document.querySelectorAll("#quarto-sidebar a.active, #quarto-header .navbar a.active").forEach((link) => {
         if (!link.getAttribute("aria-current")) {
           link.setAttribute("aria-current", "page");
         }
       });
 
-      // Ensure table column headers carry an explicit scope attribute.
+      // Ensure table column headers carry an explicit scope attribute and link float captions as accessible names.
       document.querySelectorAll("main table th:not([scope])").forEach((th) => {
         th.setAttribute("scope", "col");
+      });
+      document.querySelectorAll("main figure.quarto-float-tbl").forEach((fig, idx) => {
+        const table = fig.querySelector("table");
+        const caption = fig.querySelector("figcaption");
+        if (table && caption && !table.querySelector("caption") && !table.getAttribute("aria-labelledby")) {
+          if (!caption.id) caption.id = `tbl-caption-${idx + 1}`;
+          table.setAttribute("aria-labelledby", caption.id);
+        }
+      });
+      document.querySelectorAll("main table").forEach((table) => {
+        if (table.scrollWidth > table.clientWidth + 2 && !table.hasAttribute("tabindex")) {
+          table.setAttribute("tabindex", "0");
+          if (!table.getAttribute("aria-label") && !table.getAttribute("aria-labelledby")) {
+            table.setAttribute("aria-label", "Scrollable data table");
+          }
+        }
       });
 
       // Give repeated landmarks distinguishable names.
@@ -1123,6 +1255,8 @@ Wen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 
           } catch (err) {}
         });
       });
+
+      buildMobileToc();
     };
 
     enhance();
@@ -1131,6 +1265,7 @@ Wen, Aimin, Mark Fegan, Chris Hayward, Sukumar Chakraborty, and Lindsay I. Sly. 
     window.addEventListener("load", () => setTimeout(() => observer.disconnect(), 5000));
   })();
 </script>
+<script src="listen-player.js" defer=""></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

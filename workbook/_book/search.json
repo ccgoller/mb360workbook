@@ -54,7 +54,7 @@
     "href": "module-01.html",
     "title": "Module 1: Getting Started",
     "section": "",
-    "text": "Overview\nView Slide Deck Take Knowledge Check Open Virtual Lab\nWeek 1 focuses on safe lab practice, pipetting fundamentals, and the first ELN entries for MB 360. Students review lab safety, practice using micropipettes, and document results in a way that prepares them for the rest of the course.",
+    "text": "Overview\nWeek 1 focuses on safe lab practice, pipetting fundamentals, and the first ELN entries for MB 360. Students review lab safety, practice using micropipettes, and document results in a way that prepares them for the rest of the course.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Module 1: Getting Started</span>"
     ]
@@ -184,7 +184,7 @@
     "href": "knowledge-check-01.html",
     "title": "Module 1 Knowledge Check",
     "section": "",
-    "text": "Question 1: Pipette Volume Practice\nReturn to Module 1 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 1: Getting Started. Test your understanding of pipetting techniques and volume measurement accuracy.\nWhen combining four 4 µL additions into a single spot on the practice card, what total volume should you predict before testing recovery?",
+    "text": "Question 1: Pipette Volume Practice\nThis knowledge check covers the key learning outcomes from Module 1: Getting Started. Test your understanding of pipetting techniques and volume measurement accuracy.\nWhen combining four 4 µL additions into a single spot on the practice card, what total volume should you predict before testing recovery?",
     "crumbs": [
       "Module 1 Knowledge Check"
     ]
@@ -244,7 +244,7 @@
     "href": "module-02.html",
     "title": "Module 2: Microbial Propagation",
     "section": "",
-    "text": "Overview\nView Slide Deck Take Knowledge Check Open Virtual Lab\nWeeks 2 and 3 focus on plate streaking, colony observation, and starting liquid cultures for later growth analysis.",
+    "text": "Overview\nWeeks 2 and 3 focus on plate streaking, colony observation, and starting liquid cultures for later growth analysis.",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Module 2: Microbial Propagation</span>"
     ]
@@ -384,7 +384,7 @@
     "href": "knowledge-check-02.html",
     "title": "Module 2 Knowledge Check",
     "section": "",
-    "text": "Question 1: Colony Morphology Observation\nReturn to Module 2 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 2: Microbial Propagation. Test your understanding of plate streaking, colony morphology, and bacterial culture propagation.\nWhen observing colony morphology on a TSA plate, which of the following should you do?",
+    "text": "Question 1: Colony Morphology Observation\nThis knowledge check covers the key learning outcomes from Module 2: Microbial Propagation. Test your understanding of plate streaking, colony morphology, and bacterial culture propagation.\nWhen observing colony morphology on a TSA plate, which of the following should you do?",
     "crumbs": [
       "Module 2 Knowledge Check"
     ]
@@ -454,7 +454,7 @@
     "href": "module-03.html",
     "title": "Module 3: Microbial Growth Curves",
     "section": "",
-    "text": "Background\nView Slide Deck Take Knowledge Check Open Virtual Lab\nThis module compares growth and biofilm formation in Delftia acidovorans (Wen et al. 1999), Delftia tsuruhatensis (Shigematsu et al. 2003), and student isolates while maintaining strong contamination control. Growth curves follow the classic lag, exponential, and stationary phases described by Monod (1949), and growth rates can be estimated from optical density data (Hall et al. 2014). Biofilms are structured, surface-attached communities that behave differently from planktonic cells (Flemming et al. 2016); we quantify them with a microtiter-plate assay (O’Toole 2011; Dojindo Molecular Technologies 2024).",
+    "text": "Background\nThis module compares growth and biofilm formation in Delftia acidovorans (Wen et al. 1999), Delftia tsuruhatensis (Shigematsu et al. 2003), and student isolates while maintaining strong contamination control. Growth curves follow the classic lag, exponential, and stationary phases described by Monod (1949), and growth rates can be estimated from optical density data (Hall et al. 2014). Biofilms are structured, surface-attached communities that behave differently from planktonic cells (Flemming et al. 2016); we quantify them with a microtiter-plate assay (O’Toole 2011; Dojindo Molecular Technologies 2024).",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Module 3: Microbial Growth Curves</span>"
     ]
@@ -544,7 +544,7 @@
     "href": "knowledge-check-03.html",
     "title": "Module 3 Knowledge Check",
     "section": "",
-    "text": "Question 1: Static vs. Shaking Growth\nReturn to Module 3 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 3: Microbial Growth Curves. Test your understanding of static versus shaking growth, biofilms, and growth curve interpretation.\nWhat is the primary difference between static and shaking liquid culture growth?",
+    "text": "Question 1: Static vs. Shaking Growth\nThis knowledge check covers the key learning outcomes from Module 3: Microbial Growth Curves. Test your understanding of static versus shaking growth, biofilms, and growth curve interpretation.\nWhat is the primary difference between static and shaking liquid culture growth?",
     "crumbs": [
       "Module 3 Knowledge Check"
     ]
@@ -614,7 +614,7 @@
     "href": "module-04.html",
     "title": "Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains",
     "section": "",
-    "text": "Background\nView Slide Deck Take Knowledge Check Open Virtual Lab\nBiolog Blood Universal Growth agar and GEN III MicroPlates make it possible to test bacterial growth across many environmental and chemical conditions at once. The plate uses metabolic dye chemistry to report growth and biochemical activity across up to 94 tests (Biolog, Inc. 2024). This phenotype microarray approach was developed to characterize bacterial metabolism at high throughput (Bochner et al. 2001; Bochner 2009).\nFigure Figure 4.1 shows the overall GEN III plate layout used to interpret the phenotypic results.",
+    "text": "Background\nBiolog Blood Universal Growth agar and GEN III MicroPlates make it possible to test bacterial growth across many environmental and chemical conditions at once. The plate uses metabolic dye chemistry to report growth and biochemical activity across up to 94 tests (Biolog, Inc. 2024). This phenotype microarray approach was developed to characterize bacterial metabolism at high throughput (Bochner et al. 2001; Bochner 2009).\nFigure Figure 4.1 shows the overall GEN III plate layout used to interpret the phenotypic results.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains</span>"
     ]
@@ -714,7 +714,7 @@
     "href": "knowledge-check-04.html",
     "title": "Module 4 Knowledge Check",
     "section": "",
-    "text": "Question 1: Purpose of Biolog GEN III Plates\nReturn to Module 4 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 4: Microbial Metabolism. Test your understanding of Biolog GEN III phenotypic characterization and metabolic profiling.\nWhat is the primary purpose of using Biolog GEN III MicroPlates?",
+    "text": "Question 1: Purpose of Biolog GEN III Plates\nThis knowledge check covers the key learning outcomes from Module 4: Microbial Metabolism. Test your understanding of Biolog GEN III phenotypic characterization and metabolic profiling.\nWhat is the primary purpose of using Biolog GEN III MicroPlates?",
     "crumbs": [
       "Module 4 Knowledge Check"
     ]
@@ -784,7 +784,7 @@
     "href": "module-05.html",
     "title": "Module 5: Microbial Interactions",
     "section": "",
-    "text": "Background\nView Slide Deck Take Knowledge Check Open Virtual Lab\nAfter characterizing individual growth and metabolism, this module asks how isolates behave in the presence of other organisms. The Cerillo Duet co-culture platform (Cerillo, Inc. 2024) allows isolates to grow in adjacent chambers separated by a membrane that permits exchange of metabolites without direct mixing of cells. Defined pairs of bacteria, including Delftia acidovorans SPH-1, have long been used to study how metabolic exchange shapes community function (Schleheck et al. 2004).",
+    "text": "Background\nAfter characterizing individual growth and metabolism, this module asks how isolates behave in the presence of other organisms. The Cerillo Duet co-culture platform (Cerillo, Inc. 2024) allows isolates to grow in adjacent chambers separated by a membrane that permits exchange of metabolites without direct mixing of cells. Defined pairs of bacteria, including Delftia acidovorans SPH-1, have long been used to study how metabolic exchange shapes community function (Schleheck et al. 2004).",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Module 5: Microbial Interactions</span>"
     ]
@@ -874,7 +874,7 @@
     "href": "knowledge-check-05.html",
     "title": "Module 5 Knowledge Check",
     "section": "",
-    "text": "Question 1: Purpose of Co-culture Assays\nReturn to Module 5 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 5: Microbial Interactions. Test your understanding of co-culture assays and microbial interactions using Duet plates.\nWhat is the primary purpose of using co-culture assays in this module?",
+    "text": "Question 1: Purpose of Co-culture Assays\nThis knowledge check covers the key learning outcomes from Module 5: Microbial Interactions. Test your understanding of co-culture assays and microbial interactions using Duet plates.\nWhat is the primary purpose of using co-culture assays in this module?",
     "crumbs": [
       "Module 5 Knowledge Check"
     ]
@@ -944,7 +944,7 @@
     "href": "module-06.html",
     "title": "Module 6: Microbial Genome Sequencing",
     "section": "",
-    "text": "Background\nView Slide Deck Take Knowledge Check Open Virtual Lab\nThis module connects phenotype to genotype by sequencing the genome of the isolate. DNA is extracted using the NO-MISS workflow (Oxford Nanopore Technologies 2024b, 2024a), quantified with a Qubit fluorometer (Thermo Fisher Scientific 2024), and analyzed with Oxford Nanopore long-read sequencing (Wang et al. 2021; Wick et al. 2017) and downstream genome assembly tools in the Bacterial and Viral Bioinformatics Resource Center (BV-BRC) (Olson et al. 2023).\nFigure Figure 6.1 summarizes the sequencing and downstream analysis pipeline from isolate DNA to annotated genome.",
+    "text": "Background\nThis module connects phenotype to genotype by sequencing the genome of the isolate. DNA is extracted using the NO-MISS workflow (Oxford Nanopore Technologies 2024b, 2024a), quantified with a Qubit fluorometer (Thermo Fisher Scientific 2024), and analyzed with Oxford Nanopore long-read sequencing (Wang et al. 2021; Wick et al. 2017) and downstream genome assembly tools in the Bacterial and Viral Bioinformatics Resource Center (BV-BRC) (Olson et al. 2023).\nFigure Figure 6.1 summarizes the sequencing and downstream analysis pipeline from isolate DNA to annotated genome.",
     "crumbs": [
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Module 6: Microbial Genome Sequencing</span>"
     ]
@@ -1044,7 +1044,7 @@
     "href": "knowledge-check-06.html",
     "title": "Module 6 Knowledge Check",
     "section": "",
-    "text": "Question 1: Purpose of DNA Extraction\nReturn to Module 6 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 6: Microbial Genome Sequencing. Test your understanding of DNA extraction, quantification, and preparation for sequencing.\nWhat is the primary goal of the DNA extraction protocol in this module?",
+    "text": "Question 1: Purpose of DNA Extraction\nThis knowledge check covers the key learning outcomes from Module 6: Microbial Genome Sequencing. Test your understanding of DNA extraction, quantification, and preparation for sequencing.\nWhat is the primary goal of the DNA extraction protocol in this module?",
     "crumbs": [
       "Module 6 Knowledge Check"
     ]
@@ -1114,7 +1114,7 @@
     "href": "module-07.html",
     "title": "Module 7: Data Analysis and Experimental Design",
     "section": "",
-    "text": "Background\nView Slide Deck Take Knowledge Check Open Virtual Lab\nStudents now use sequence data generated earlier in the course to compare isolates with Delftia acidovorans SPH-1 and other related genomes. The goal is to identify genetic features that explain the observed phenotype. The Bacterial and Viral Bioinformatics Resource Center (BV-BRC) Comprehensive Genome Analysis (CGA) service (Olson et al. 2023) assembles long reads with Flye (Kolmogorov et al. 2019), evaluates assembly quality with QUAST (Gurevich et al. 2013), and annotates genomes with RASTtk (Brettin et al. 2015). The Similar Genome Finder uses Mash distances (Ondov et al. 2016), and the Genome Alignment tool is built on progressiveMauve (Darling et al. 2010). Annotated genomes can then be explored interactively in SeqHub (SeqHub 2024).\nFigure Figure 7.1 is reused from the sequencing workflow to anchor where assembly, annotation, and comparative analysis fit into the broader pipeline.",
+    "text": "Background\nStudents now use sequence data generated earlier in the course to compare isolates with Delftia acidovorans SPH-1 and other related genomes. The goal is to identify genetic features that explain the observed phenotype. The Bacterial and Viral Bioinformatics Resource Center (BV-BRC) Comprehensive Genome Analysis (CGA) service (Olson et al. 2023) assembles long reads with Flye (Kolmogorov et al. 2019), evaluates assembly quality with QUAST (Gurevich et al. 2013), and annotates genomes with RASTtk (Brettin et al. 2015). The Similar Genome Finder uses Mash distances (Ondov et al. 2016), and the Genome Alignment tool is built on progressiveMauve (Darling et al. 2010). Annotated genomes can then be explored interactively in SeqHub (SeqHub 2024).\nFigure Figure 7.1 is reused from the sequencing workflow to anchor where assembly, annotation, and comparative analysis fit into the broader pipeline.",
     "crumbs": [
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>Module 7: Data Analysis and Experimental Design</span>"
     ]
@@ -1214,7 +1214,7 @@
     "href": "knowledge-check-07.html",
     "title": "Module 7 Knowledge Check",
     "section": "",
-    "text": "Question 1: Genome Assembly Purpose\nReturn to Module 7 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 7: Data Analysis and Experimental Design. Test your understanding of bioinformatics tools, genome assembly, and data interpretation.\nWhat is the primary purpose of genome assembly in bioinformatics?",
+    "text": "Question 1: Genome Assembly Purpose\nThis knowledge check covers the key learning outcomes from Module 7: Data Analysis and Experimental Design. Test your understanding of bioinformatics tools, genome assembly, and data interpretation.\nWhat is the primary purpose of genome assembly in bioinformatics?",
     "crumbs": [
       "Module 7 Knowledge Check"
     ]
@@ -1284,7 +1284,7 @@
     "href": "module-08.html",
     "title": "Module 8: Share Your Results",
     "section": "",
-    "text": "Overview\nView Slide Deck Take Knowledge Check Open Virtual Lab\nWeek 15 is the capstone module. Students design or repeat an experiment, analyze the results, and connect the final experiment back to the semester’s genomic and phenotypic findings.\nFigure Figure 8.1 provides a visual divider for the capstone week highlighting bacterial colonies streaked on agar.",
+    "text": "Overview\nWeek 15 is the capstone module. Students design or repeat an experiment, analyze the results, and connect the final experiment back to the semester’s genomic and phenotypic findings.\nFigure Figure 8.1 provides a visual divider for the capstone week highlighting bacterial colonies streaked on agar.",
     "crumbs": [
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>Module 8: Share Your Results</span>"
     ]
@@ -1394,7 +1394,7 @@
     "href": "knowledge-check-08.html",
     "title": "Module 8 Knowledge Check",
     "section": "",
-    "text": "Question 1: Experimental Design Review\nReturn to Module 8 View Slide Deck\nThis knowledge check covers the key learning outcomes from Module 8: Share Your Results. Test your understanding of experimental design, data interpretation, and scientific communication.\nWhen designing your capstone experiment, what is the most important consideration?",
+    "text": "Question 1: Experimental Design Review\nThis knowledge check covers the key learning outcomes from Module 8: Share Your Results. Test your understanding of experimental design, data interpretation, and scientific communication.\nWhen designing your capstone experiment, what is the most important consideration?",
     "crumbs": [
       "Module 8 Knowledge Check"
     ]

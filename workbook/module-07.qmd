@@ -1,10 +1,12 @@
 # Module 7: Data Analysis and Experimental Design
 
-:::{.slide-link .content-visible when-format="html"}
+:::: {.content-visible when-format="html"}
+::: {.slide-link}
 [View Slide Deck](slides/module-07-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 7 (opens in a new tab)"}
 [Take Knowledge Check](knowledge-check-07.qmd){.btn .btn-outline aria-label="Take Knowledge Check for Module 7"}
 [Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Lab for Module 7 (opens in a new tab)"}
 :::
+::::
 
 ## Background
 

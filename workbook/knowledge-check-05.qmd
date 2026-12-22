@@ -9,10 +9,12 @@ format:
 
 # Module 5 Knowledge Check {.unnumbered}
 
-:::{.slide-link .content-visible when-format="html"}
+:::: {.content-visible when-format="html"}
+::: {.slide-link}
 [Return to Module 5](module-05.qmd){.btn .btn-outline aria-label="Return to Module 5"}
 [View Slide Deck](slides/module-05-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 5 (opens in a new tab)"}
 :::
+::::
 
 This knowledge check covers the key learning outcomes from [Module 5: Microbial Interactions](module-05.qmd). Test your understanding of co-culture assays and microbial interactions using Duet plates.
 

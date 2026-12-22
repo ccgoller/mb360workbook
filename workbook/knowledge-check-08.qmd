@@ -9,10 +9,12 @@ format:
 
 # Module 8 Knowledge Check {.unnumbered}
 
-:::{.slide-link .content-visible when-format="html"}
+:::: {.content-visible when-format="html"}
+::: {.slide-link}
 [Return to Module 8](module-08.qmd){.btn .btn-outline aria-label="Return to Module 8"}
 [View Slide Deck](slides/module-08-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 8 (opens in a new tab)"}
 :::
+::::
 
 This knowledge check covers the key learning outcomes from [Module 8: Share Your Results](module-08.qmd). Test your understanding of experimental design, data interpretation, and scientific communication.
 

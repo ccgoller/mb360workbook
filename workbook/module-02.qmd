@@ -1,10 +1,12 @@
 # Module 2: Microbial Propagation
 
-:::{.slide-link .content-visible when-format="html"}
+:::: {.content-visible when-format="html"}
+::: {.slide-link}
 [View Slide Deck](slides/module-02-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 2 (opens in a new tab)"}
 [Take Knowledge Check](knowledge-check-02.qmd){.btn .btn-outline aria-label="Take Knowledge Check for Module 2"}
 [Open Virtual Lab](https://mb360lab.ai.studio){.btn target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Lab for Module 2 (opens in a new tab)"}
 :::
+::::
 
 ## Overview
 

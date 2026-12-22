@@ -9,10 +9,12 @@ format:
 
 # Module 4 Knowledge Check {.unnumbered}
 
-:::{.slide-link .content-visible when-format="html"}
+:::: {.content-visible when-format="html"}
+::: {.slide-link}
 [Return to Module 4](module-04.qmd){.btn .btn-outline aria-label="Return to Module 4"}
 [View Slide Deck](slides/module-04-slides.html){.btn target="_blank" rel="noopener noreferrer" aria-label="View Slide Deck for Module 4 (opens in a new tab)"}
 :::
+::::
 
 This knowledge check covers the key learning outcomes from [Module 4: Microbial Metabolism](module-04.qmd). Test your understanding of Biolog GEN III phenotypic characterization and metabolic profiling.
 

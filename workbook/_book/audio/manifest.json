@@ -1,0 +1,1123 @@
+{
+  "voices": {
+    "ava": {
+      "id": "en-US-AvaMultilingualNeural",
+      "label": "Ava (Female, Neural)",
+      "gender": "female"
+    },
+    "andrew": {
+      "id": "en-US-AndrewMultilingualNeural",
+      "label": "Andrew (Male, Neural)",
+      "gender": "male"
+    }
+  },
+  "defaultVoice": "ava",
+  "modules": {
+    "module-01": {
+      "title": "Module 1: Getting Started",
+      "sections": [
+        {
+          "id": "overview",
+          "title": "Overview",
+          "hash": "a0f09fc60cdae82c",
+          "files": {
+            "ava": "audio/module-01/00-overview-ava.mp3",
+            "andrew": "audio/module-01/00-overview-andrew.mp3"
+          },
+          "durations": {
+            "ava": 17.4,
+            "andrew": 17.26
+          }
+        },
+        {
+          "id": "purpose",
+          "title": "Purpose",
+          "hash": "8c84bb953818dbdf",
+          "files": {
+            "ava": "audio/module-01/01-purpose-ava.mp3",
+            "andrew": "audio/module-01/01-purpose-andrew.mp3"
+          },
+          "durations": {
+            "ava": 17.78,
+            "andrew": 17.74
+          }
+        },
+        {
+          "id": "learning-outcomes",
+          "title": "Learning Outcomes",
+          "hash": "c6fd7efd67d828c7",
+          "files": {
+            "ava": "audio/module-01/02-learning-outcomes-ava.mp3",
+            "andrew": "audio/module-01/02-learning-outcomes-andrew.mp3"
+          },
+          "durations": {
+            "ava": 26.62,
+            "andrew": 26.95
+          }
+        },
+        {
+          "id": "skills-and-knowledge",
+          "title": "Skills and Knowledge",
+          "hash": "2a88d5141de5edff",
+          "files": {
+            "ava": "audio/module-01/03-skills-and-knowledge-ava.mp3",
+            "andrew": "audio/module-01/03-skills-and-knowledge-andrew.mp3"
+          },
+          "durations": {
+            "ava": 27.07,
+            "andrew": 27.74
+          }
+        },
+        {
+          "id": "task",
+          "title": "Task",
+          "hash": "d8ab06a7246d5f11",
+          "files": {
+            "ava": "audio/module-01/04-task-ava.mp3",
+            "andrew": "audio/module-01/04-task-andrew.mp3"
+          },
+          "durations": {
+            "ava": 13.03,
+            "andrew": 13.78
+          }
+        },
+        {
+          "id": "criteria-for-success",
+          "title": "Criteria for Success",
+          "hash": "e52fe60fc22a8f15",
+          "files": {
+            "ava": "audio/module-01/05-criteria-for-success-ava.mp3",
+            "andrew": "audio/module-01/05-criteria-for-success-andrew.mp3"
+          },
+          "durations": {
+            "ava": 14.45,
+            "andrew": 14.93
+          }
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "hash": "4964bc303ad883ad",
+          "files": {
+            "ava": "audio/module-01/06-background-ava.mp3",
+            "andrew": "audio/module-01/06-background-andrew.mp3"
+          },
+          "durations": {
+            "ava": 17.74,
+            "andrew": 18.26
+          }
+        },
+        {
+          "id": "procedures",
+          "title": "Procedures",
+          "hash": "8e75c31f2f650ea7",
+          "files": {
+            "ava": "audio/module-01/07-procedures-ava.mp3",
+            "andrew": "audio/module-01/07-procedures-andrew.mp3"
+          },
+          "durations": {
+            "ava": 132.96,
+            "andrew": 137.74
+          }
+        },
+        {
+          "id": "results",
+          "title": "Results",
+          "hash": "970d03989f078812",
+          "files": {
+            "ava": "audio/module-01/08-results-ava.mp3",
+            "andrew": "audio/module-01/08-results-andrew.mp3"
+          },
+          "durations": {
+            "ava": 7.54,
+            "andrew": 7.97
+          }
+        },
+        {
+          "id": "result-analysis",
+          "title": "Result Analysis",
+          "hash": "1707ea5154a16672",
+          "files": {
+            "ava": "audio/module-01/09-result-analysis-ava.mp3",
+            "andrew": "audio/module-01/09-result-analysis-andrew.mp3"
+          },
+          "durations": {
+            "ava": 9.6,
+            "andrew": 9.19
+          }
+        },
+        {
+          "id": "discussion-questions",
+          "title": "Discussion Questions",
+          "hash": "13c8c4ace1b31870",
+          "files": {
+            "ava": "audio/module-01/10-discussion-questions-ava.mp3",
+            "andrew": "audio/module-01/10-discussion-questions-andrew.mp3"
+          },
+          "durations": {
+            "ava": 14.09,
+            "andrew": 13.7
+          }
+        },
+        {
+          "id": "serial-dilutions",
+          "title": "Serial Dilutions",
+          "hash": "9e718f768f2e3a6b",
+          "files": {
+            "ava": "audio/module-01/11-serial-dilutions-ava.mp3",
+            "andrew": "audio/module-01/11-serial-dilutions-andrew.mp3"
+          },
+          "durations": {
+            "ava": 499.34,
+            "andrew": 509.09
+          }
+        },
+        {
+          "id": "checklist-before-submission",
+          "title": "Checklist Before Submission",
+          "hash": "5bffe90c32c9f66f",
+          "files": {
+            "ava": "audio/module-01/12-checklist-before-submission-ava.mp3",
+            "andrew": "audio/module-01/12-checklist-before-submission-andrew.mp3"
+          },
+          "durations": {
+            "ava": 11.64,
+            "andrew": 10.99
+          }
+        }
+      ]
+    },
+    "module-02": {
+      "title": "Module 2: Microbial Propagation",
+      "sections": [
+        {
+          "id": "overview",
+          "title": "Overview",
+          "hash": "ce3bcdabfdf0f86c",
+          "files": {
+            "ava": "audio/module-02/00-overview-ava.mp3",
+            "andrew": "audio/module-02/00-overview-andrew.mp3"
+          },
+          "durations": {
+            "ava": 9.17,
+            "andrew": 8.95
+          }
+        },
+        {
+          "id": "purpose",
+          "title": "Purpose",
+          "hash": "eebbf7c27ae90d25",
+          "files": {
+            "ava": "audio/module-02/01-purpose-ava.mp3",
+            "andrew": "audio/module-02/01-purpose-andrew.mp3"
+          },
+          "durations": {
+            "ava": 14.38,
+            "andrew": 15.02
+          }
+        },
+        {
+          "id": "learning-outcomes",
+          "title": "Learning Outcomes",
+          "hash": "407708a580062561",
+          "files": {
+            "ava": "audio/module-02/02-learning-outcomes-ava.mp3",
+            "andrew": "audio/module-02/02-learning-outcomes-andrew.mp3"
+          },
+          "durations": {
+            "ava": 35.14,
+            "andrew": 36.29
+          }
+        },
+        {
+          "id": "skills-and-knowledge",
+          "title": "Skills and Knowledge",
+          "hash": "56bece9bbe02e805",
+          "files": {
+            "ava": "audio/module-02/03-skills-and-knowledge-ava.mp3",
+            "andrew": "audio/module-02/03-skills-and-knowledge-andrew.mp3"
+          },
+          "durations": {
+            "ava": 29.95,
+            "andrew": 29.54
+          }
+        },
+        {
+          "id": "task",
+          "title": "Task",
+          "hash": "741dc7c6a7ef03d4",
+          "files": {
+            "ava": "audio/module-02/04-task-ava.mp3",
+            "andrew": "audio/module-02/04-task-andrew.mp3"
+          },
+          "durations": {
+            "ava": 9.38,
+            "andrew": 10.25
+          }
+        },
+        {
+          "id": "criteria-for-success",
+          "title": "Criteria for Success",
+          "hash": "238f22d48bf29568",
+          "files": {
+            "ava": "audio/module-02/05-criteria-for-success-ava.mp3",
+            "andrew": "audio/module-02/05-criteria-for-success-andrew.mp3"
+          },
+          "durations": {
+            "ava": 10.94,
+            "andrew": 10.87
+          }
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "hash": "fc60319d40bdb306",
+          "files": {
+            "ava": "audio/module-02/06-background-ava.mp3",
+            "andrew": "audio/module-02/06-background-andrew.mp3"
+          },
+          "durations": {
+            "ava": 28.03,
+            "andrew": 28.2
+          }
+        },
+        {
+          "id": "procedures",
+          "title": "Procedures",
+          "hash": "a4626b3637c177b4",
+          "files": {
+            "ava": "audio/module-02/07-procedures-ava.mp3",
+            "andrew": "audio/module-02/07-procedures-andrew.mp3"
+          },
+          "durations": {
+            "ava": 198.94,
+            "andrew": 205.66
+          }
+        },
+        {
+          "id": "data",
+          "title": "Data",
+          "hash": "44627891dd214f00",
+          "files": {
+            "ava": "audio/module-02/08-data-ava.mp3",
+            "andrew": "audio/module-02/08-data-andrew.mp3"
+          },
+          "durations": {
+            "ava": 18.7,
+            "andrew": 17.93
+          }
+        },
+        {
+          "id": "results",
+          "title": "Results",
+          "hash": "f15a236a80dbefda",
+          "files": {
+            "ava": "audio/module-02/09-results-ava.mp3",
+            "andrew": "audio/module-02/09-results-andrew.mp3"
+          },
+          "durations": {
+            "ava": 14.76,
+            "andrew": 13.94
+          }
+        },
+        {
+          "id": "result-analysis",
+          "title": "Result Analysis",
+          "hash": "ffb66a4ef5ce3ff2",
+          "files": {
+            "ava": "audio/module-02/10-result-analysis-ava.mp3",
+            "andrew": "audio/module-02/10-result-analysis-andrew.mp3"
+          },
+          "durations": {
+            "ava": 7.99,
+            "andrew": 7.9
+          }
+        },
+        {
+          "id": "discussion",
+          "title": "Discussion",
+          "hash": "d46c05df2e2fa3f2",
+          "files": {
+            "ava": "audio/module-02/11-discussion-ava.mp3",
+            "andrew": "audio/module-02/11-discussion-andrew.mp3"
+          },
+          "durations": {
+            "ava": 17.02,
+            "andrew": 16.27
+          }
+        },
+        {
+          "id": "reflection",
+          "title": "Reflection",
+          "hash": "e0ac078f00cbeb41",
+          "files": {
+            "ava": "audio/module-02/12-reflection-ava.mp3",
+            "andrew": "audio/module-02/12-reflection-andrew.mp3"
+          },
+          "durations": {
+            "ava": 10.3,
+            "andrew": 9.5
+          }
+        },
+        {
+          "id": "checklist-before-submission",
+          "title": "Checklist Before Submission",
+          "hash": "5bffe90c32c9f66f",
+          "files": {
+            "ava": "audio/module-02/13-checklist-before-submission-ava.mp3",
+            "andrew": "audio/module-02/13-checklist-before-submission-andrew.mp3"
+          },
+          "durations": {
+            "ava": 11.64,
+            "andrew": 10.99
+          }
+        }
+      ]
+    },
+    "module-03": {
+      "title": "Module 3: Microbial Growth Curves",
+      "sections": [
+        {
+          "id": "background",
+          "title": "Background",
+          "hash": "2f54f51b9aa4e870",
+          "files": {
+            "ava": "audio/module-03/00-background-ava.mp3",
+            "andrew": "audio/module-03/00-background-andrew.mp3"
+          },
+          "durations": {
+            "ava": 46.2,
+            "andrew": 47.9
+          }
+        },
+        {
+          "id": "criteria-for-success",
+          "title": "Criteria for Success",
+          "hash": "aa3faeda819a9bee",
+          "files": {
+            "ava": "audio/module-03/01-criteria-for-success-ava.mp3",
+            "andrew": "audio/module-03/01-criteria-for-success-andrew.mp3"
+          },
+          "durations": {
+            "ava": 10.82,
+            "andrew": 11.52
+          }
+        },
+        {
+          "id": "learning-outcomes",
+          "title": "Learning Outcomes",
+          "hash": "fa41f2b6c71bcd03",
+          "files": {
+            "ava": "audio/module-03/02-learning-outcomes-ava.mp3",
+            "andrew": "audio/module-03/02-learning-outcomes-andrew.mp3"
+          },
+          "durations": {
+            "ava": 67.92,
+            "andrew": 65.16
+          }
+        },
+        {
+          "id": "skills-and-knowledge",
+          "title": "Skills and Knowledge",
+          "hash": "e98e754fa8d3d498",
+          "files": {
+            "ava": "audio/module-03/03-skills-and-knowledge-ava.mp3",
+            "andrew": "audio/module-03/03-skills-and-knowledge-andrew.mp3"
+          },
+          "durations": {
+            "ava": 52.73,
+            "andrew": 54.19
+          }
+        },
+        {
+          "id": "procedures",
+          "title": "Procedures",
+          "hash": "45c69af3db131fe4",
+          "files": {
+            "ava": "audio/module-03/04-procedures-ava.mp3",
+            "andrew": "audio/module-03/04-procedures-andrew.mp3"
+          },
+          "durations": {
+            "ava": 445.87,
+            "andrew": 553.68
+          }
+        },
+        {
+          "id": "dataresults",
+          "title": "Data/Results",
+          "hash": "73ed401f764b042b",
+          "files": {
+            "ava": "audio/module-03/05-dataresults-ava.mp3",
+            "andrew": "audio/module-03/05-dataresults-andrew.mp3"
+          },
+          "durations": {
+            "ava": 7.49,
+            "andrew": 8.66
+          }
+        },
+        {
+          "id": "result-analysis",
+          "title": "Result Analysis",
+          "hash": "ffb66a4ef5ce3ff2",
+          "files": {
+            "ava": "audio/module-03/06-result-analysis-ava.mp3",
+            "andrew": "audio/module-03/06-result-analysis-andrew.mp3"
+          },
+          "durations": {
+            "ava": 7.99,
+            "andrew": 7.9
+          }
+        },
+        {
+          "id": "discussion",
+          "title": "Discussion",
+          "hash": "9a5c8782a14f774e",
+          "files": {
+            "ava": "audio/module-03/07-discussion-ava.mp3",
+            "andrew": "audio/module-03/07-discussion-andrew.mp3"
+          },
+          "durations": {
+            "ava": 25.34,
+            "andrew": 27.12
+          }
+        },
+        {
+          "id": "checklist-before-submission",
+          "title": "Checklist Before Submission",
+          "hash": "5bffe90c32c9f66f",
+          "files": {
+            "ava": "audio/module-03/08-checklist-before-submission-ava.mp3",
+            "andrew": "audio/module-03/08-checklist-before-submission-andrew.mp3"
+          },
+          "durations": {
+            "ava": 11.64,
+            "andrew": 10.99
+          }
+        }
+      ]
+    },
+    "module-04": {
+      "title": "Module 4: Microbial Metabolism: Biolog GEN III Characterization of Strains",
+      "sections": [
+        {
+          "id": "background",
+          "title": "Background",
+          "hash": "6a2e8615c6fdaf24",
+          "files": {
+            "ava": "audio/module-04/00-background-ava.mp3",
+            "andrew": "audio/module-04/00-background-andrew.mp3"
+          },
+          "durations": {
+            "ava": 45.74,
+            "andrew": 49.03
+          }
+        },
+        {
+          "id": "criteria-for-success",
+          "title": "Criteria for Success",
+          "hash": "7fef5f5b3ef971e8",
+          "files": {
+            "ava": "audio/module-04/01-criteria-for-success-ava.mp3",
+            "andrew": "audio/module-04/01-criteria-for-success-andrew.mp3"
+          },
+          "durations": {
+            "ava": 10.68,
+            "andrew": 11.28
+          }
+        },
+        {
+          "id": "learning-outcomes",
+          "title": "Learning Outcomes",
+          "hash": "50a280fcde25ed04",
+          "files": {
+            "ava": "audio/module-04/02-learning-outcomes-ava.mp3",
+            "andrew": "audio/module-04/02-learning-outcomes-andrew.mp3"
+          },
+          "durations": {
+            "ava": 82.94,
+            "andrew": 79.46
+          }
+        },
+        {
+          "id": "skills-and-knowledge",
+          "title": "Skills and Knowledge",
+          "hash": "8868ac67b2a4ee3a",
+          "files": {
+            "ava": "audio/module-04/03-skills-and-knowledge-ava.mp3",
+            "andrew": "audio/module-04/03-skills-and-knowledge-andrew.mp3"
+          },
+          "durations": {
+            "ava": 62.09,
+            "andrew": 64.54
+          }
+        },
+        {
+          "id": "procedures",
+          "title": "Procedures",
+          "hash": "d57155c04a95f8af",
+          "files": {
+            "ava": "audio/module-04/04-procedures-ava.mp3",
+            "andrew": "audio/module-04/04-procedures-andrew.mp3"
+          },
+          "durations": {
+            "ava": 363.72,
+            "andrew": 335.35
+          }
+        },
+        {
+          "id": "dataresults",
+          "title": "Data/Results",
+          "hash": "7f767be66707e55e",
+          "files": {
+            "ava": "audio/module-04/05-dataresults-ava.mp3",
+            "andrew": "audio/module-04/05-dataresults-andrew.mp3"
+          },
+          "durations": {
+            "ava": 48.19,
+            "andrew": 51.26
+          }
+        },
+        {
+          "id": "result-analysis",
+          "title": "Result Analysis",
+          "hash": "fb8c7c6b49ee02ed",
+          "files": {
+            "ava": "audio/module-04/06-result-analysis-ava.mp3",
+            "andrew": "audio/module-04/06-result-analysis-andrew.mp3"
+          },
+          "durations": {
+            "ava": 31.06,
+            "andrew": 31.75
+          }
+        },
+        {
+          "id": "discussion",
+          "title": "Discussion",
+          "hash": "082e5341e1b44d00",
+          "files": {
+            "ava": "audio/module-04/07-discussion-ava.mp3",
+            "andrew": "audio/module-04/07-discussion-andrew.mp3"
+          },
+          "durations": {
+            "ava": 29.9,
+            "andrew": 31.25
+          }
+        },
+        {
+          "id": "checklist-before-submission",
+          "title": "Checklist Before Submission",
+          "hash": "5bffe90c32c9f66f",
+          "files": {
+            "ava": "audio/module-04/08-checklist-before-submission-ava.mp3",
+            "andrew": "audio/module-04/08-checklist-before-submission-andrew.mp3"
+          },
+          "durations": {
+            "ava": 11.64,
+            "andrew": 10.99
+          }
+        }
+      ]
+    },
+    "module-05": {
+      "title": "Module 5: Microbial Interactions",
+      "sections": [
+        {
+          "id": "background",
+          "title": "Background",
+          "hash": "c5dfe23d0ac5f928",
+          "files": {
+            "ava": "audio/module-05/00-background-ava.mp3",
+            "andrew": "audio/module-05/00-background-andrew.mp3"
+          },
+          "durations": {
+            "ava": 34.68,
+            "andrew": 37.63
+          }
+        },
+        {
+          "id": "criteria-for-success",
+          "title": "Criteria for Success",
+          "hash": "cce01a4cca4af744",
+          "files": {
+            "ava": "audio/module-05/01-criteria-for-success-ava.mp3",
+            "andrew": "audio/module-05/01-criteria-for-success-andrew.mp3"
+          },
+          "durations": {
+            "ava": 17.33,
+            "andrew": 17.59
+          }
+        },
+        {
+          "id": "learning-outcomes",
+          "title": "Learning Outcomes",
+          "hash": "7e0313b7f1fbd072",
+          "files": {
+            "ava": "audio/module-05/02-learning-outcomes-ava.mp3",
+            "andrew": "audio/module-05/02-learning-outcomes-andrew.mp3"
+          },
+          "durations": {
+            "ava": 69.62,
+            "andrew": 66.55
+          }
+        },
+        {
+          "id": "skills-and-knowledge",
+          "title": "Skills and Knowledge",
+          "hash": "4dce061f4b26e37d",
+          "files": {
+            "ava": "audio/module-05/03-skills-and-knowledge-ava.mp3",
+            "andrew": "audio/module-05/03-skills-and-knowledge-andrew.mp3"
+          },
+          "durations": {
+            "ava": 55.73,
+            "andrew": 57.94
+          }
+        },
+        {
+          "id": "procedures",
+          "title": "Procedures",
+          "hash": "4188fe9ef8448715",
+          "files": {
+            "ava": "audio/module-05/04-procedures-ava.mp3",
+            "andrew": "audio/module-05/04-procedures-andrew.mp3"
+          },
+          "durations": {
+            "ava": 220.85,
+            "andrew": 218.47
+          }
+        },
+        {
+          "id": "dataresults",
+          "title": "Data/Results",
+          "hash": "1fdf2f464e2b8cba",
+          "files": {
+            "ava": "audio/module-05/05-dataresults-ava.mp3",
+            "andrew": "audio/module-05/05-dataresults-andrew.mp3"
+          },
+          "durations": {
+            "ava": 11.14,
+            "andrew": 11.38
+          }
+        },
+        {
+          "id": "result-analysis",
+          "title": "Result Analysis",
+          "hash": "0666b9e975b4a5db",
+          "files": {
+            "ava": "audio/module-05/06-result-analysis-ava.mp3",
+            "andrew": "audio/module-05/06-result-analysis-andrew.mp3"
+          },
+          "durations": {
+            "ava": 15.05,
+            "andrew": 16.06
+          }
+        },
+        {
+          "id": "discussion",
+          "title": "Discussion",
+          "hash": "962ec641730bb42d",
+          "files": {
+            "ava": "audio/module-05/07-discussion-ava.mp3",
+            "andrew": "audio/module-05/07-discussion-andrew.mp3"
+          },
+          "durations": {
+            "ava": 46.34,
+            "andrew": 48.65
+          }
+        },
+        {
+          "id": "checklist-before-submission",
+          "title": "Checklist Before Submission",
+          "hash": "5bffe90c32c9f66f",
+          "files": {
+            "ava": "audio/module-05/08-checklist-before-submission-ava.mp3",
+            "andrew": "audio/module-05/08-checklist-before-submission-andrew.mp3"
+          },
+          "durations": {
+            "ava": 11.64,
+            "andrew": 10.99
+          }
+        }
+      ]
+    },
+    "module-06": {
+      "title": "Module 6: Microbial Genome Sequencing",
+      "sections": [
+        {
+          "id": "background",
+          "title": "Background",
+          "hash": "ab72e28dfada0670",
+          "files": {
+            "ava": "audio/module-06/00-background-ava.mp3",
+            "andrew": "audio/module-06/00-background-andrew.mp3"
+          },
+          "durations": {
+            "ava": 51.62,
+            "andrew": 53.69
+          }
+        },
+        {
+          "id": "criteria-for-success",
+          "title": "Criteria for Success",
+          "hash": "00c9b402c75a7c4f",
+          "files": {
+            "ava": "audio/module-06/01-criteria-for-success-ava.mp3",
+            "andrew": "audio/module-06/01-criteria-for-success-andrew.mp3"
+          },
+          "durations": {
+            "ava": 12.48,
+            "andrew": 12.77
+          }
+        },
+        {
+          "id": "learning-outcomes",
+          "title": "Learning Outcomes",
+          "hash": "e89cf664b41aaa86",
+          "files": {
+            "ava": "audio/module-06/02-learning-outcomes-ava.mp3",
+            "andrew": "audio/module-06/02-learning-outcomes-andrew.mp3"
+          },
+          "durations": {
+            "ava": 74.11,
+            "andrew": 69.86
+          }
+        },
+        {
+          "id": "skills-and-knowledge",
+          "title": "Skills and Knowledge",
+          "hash": "96feb45bca1f4fd8",
+          "files": {
+            "ava": "audio/module-06/03-skills-and-knowledge-ava.mp3",
+            "andrew": "audio/module-06/03-skills-and-knowledge-andrew.mp3"
+          },
+          "durations": {
+            "ava": 59.95,
+            "andrew": 61.78
+          }
+        },
+        {
+          "id": "procedures",
+          "title": "Procedures",
+          "hash": "9034080d1c225cb6",
+          "files": {
+            "ava": "audio/module-06/04-procedures-ava.mp3",
+            "andrew": "audio/module-06/04-procedures-andrew.mp3"
+          },
+          "durations": {
+            "ava": 647.69,
+            "andrew": 674.09
+          }
+        },
+        {
+          "id": "dataresults",
+          "title": "Data/Results",
+          "hash": "ce448825f7eaeca6",
+          "files": {
+            "ava": "audio/module-06/05-dataresults-ava.mp3",
+            "andrew": "audio/module-06/05-dataresults-andrew.mp3"
+          },
+          "durations": {
+            "ava": 8.33,
+            "andrew": 9.14
+          }
+        },
+        {
+          "id": "result-analysis",
+          "title": "Result Analysis",
+          "hash": "f8f2cdf9a232a5a0",
+          "files": {
+            "ava": "audio/module-06/06-result-analysis-ava.mp3",
+            "andrew": "audio/module-06/06-result-analysis-andrew.mp3"
+          },
+          "durations": {
+            "ava": 16.08,
+            "andrew": 15.91
+          }
+        },
+        {
+          "id": "discussion",
+          "title": "Discussion",
+          "hash": "2c4a49010a09261f",
+          "files": {
+            "ava": "audio/module-06/07-discussion-ava.mp3",
+            "andrew": "audio/module-06/07-discussion-andrew.mp3"
+          },
+          "durations": {
+            "ava": 32.78,
+            "andrew": 33.62
+          }
+        },
+        {
+          "id": "checklist-before-submission",
+          "title": "Checklist Before Submission",
+          "hash": "5bffe90c32c9f66f",
+          "files": {
+            "ava": "audio/module-06/08-checklist-before-submission-ava.mp3",
+            "andrew": "audio/module-06/08-checklist-before-submission-andrew.mp3"
+          },
+          "durations": {
+            "ava": 11.64,
+            "andrew": 10.99
+          }
+        }
+      ]
+    },
+    "module-07": {
+      "title": "Module 7: Data Analysis and Experimental Design",
+      "sections": [
+        {
+          "id": "background",
+          "title": "Background",
+          "hash": "f70a63afa8ad7186",
+          "files": {
+            "ava": "audio/module-07/00-background-ava.mp3",
+            "andrew": "audio/module-07/00-background-andrew.mp3"
+          },
+          "durations": {
+            "ava": 78.17,
+            "andrew": 82.97
+          }
+        },
+        {
+          "id": "criteria-for-success",
+          "title": "Criteria for Success",
+          "hash": "a71c9c67fa95f509",
+          "files": {
+            "ava": "audio/module-07/01-criteria-for-success-ava.mp3",
+            "andrew": "audio/module-07/01-criteria-for-success-andrew.mp3"
+          },
+          "durations": {
+            "ava": 11.35,
+            "andrew": 11.33
+          }
+        },
+        {
+          "id": "learning-outcomes",
+          "title": "Learning Outcomes",
+          "hash": "18ca68fb65b9e7a3",
+          "files": {
+            "ava": "audio/module-07/02-learning-outcomes-ava.mp3",
+            "andrew": "audio/module-07/02-learning-outcomes-andrew.mp3"
+          },
+          "durations": {
+            "ava": 69.38,
+            "andrew": 65.54
+          }
+        },
+        {
+          "id": "skills-and-knowledge",
+          "title": "Skills and Knowledge",
+          "hash": "1344975b7adb07f5",
+          "files": {
+            "ava": "audio/module-07/03-skills-and-knowledge-ava.mp3",
+            "andrew": "audio/module-07/03-skills-and-knowledge-andrew.mp3"
+          },
+          "durations": {
+            "ava": 57.82,
+            "andrew": 59.74
+          }
+        },
+        {
+          "id": "procedures",
+          "title": "Procedures",
+          "hash": "b7395a58e86ae82b",
+          "files": {
+            "ava": "audio/module-07/04-procedures-ava.mp3",
+            "andrew": "audio/module-07/04-procedures-andrew.mp3"
+          },
+          "durations": {
+            "ava": 227.14,
+            "andrew": 233.04
+          }
+        },
+        {
+          "id": "dataresults",
+          "title": "Data/Results",
+          "hash": "0ab3f66f04e80008",
+          "files": {
+            "ava": "audio/module-07/05-dataresults-ava.mp3",
+            "andrew": "audio/module-07/05-dataresults-andrew.mp3"
+          },
+          "durations": {
+            "ava": 10.8,
+            "andrew": 11.62
+          }
+        },
+        {
+          "id": "result-analysis",
+          "title": "Result Analysis",
+          "hash": "3db2fa7daf422de8",
+          "files": {
+            "ava": "audio/module-07/06-result-analysis-ava.mp3",
+            "andrew": "audio/module-07/06-result-analysis-andrew.mp3"
+          },
+          "durations": {
+            "ava": 14.06,
+            "andrew": 15.34
+          }
+        },
+        {
+          "id": "discussion",
+          "title": "Discussion",
+          "hash": "98ee19e3ac37162b",
+          "files": {
+            "ava": "audio/module-07/07-discussion-ava.mp3",
+            "andrew": "audio/module-07/07-discussion-andrew.mp3"
+          },
+          "durations": {
+            "ava": 51.79,
+            "andrew": 52.03
+          }
+        },
+        {
+          "id": "checklist-before-submission",
+          "title": "Checklist Before Submission",
+          "hash": "5bffe90c32c9f66f",
+          "files": {
+            "ava": "audio/module-07/08-checklist-before-submission-ava.mp3",
+            "andrew": "audio/module-07/08-checklist-before-submission-andrew.mp3"
+          },
+          "durations": {
+            "ava": 11.64,
+            "andrew": 10.99
+          }
+        }
+      ]
+    },
+    "module-08": {
+      "title": "Module 8: Share Your Results",
+      "sections": [
+        {
+          "id": "overview",
+          "title": "Overview",
+          "hash": "29044b32dbd3d605",
+          "files": {
+            "ava": "audio/module-08/00-overview-ava.mp3",
+            "andrew": "audio/module-08/00-overview-andrew.mp3"
+          },
+          "durations": {
+            "ava": 29.06,
+            "andrew": 30.96
+          }
+        },
+        {
+          "id": "background",
+          "title": "Background",
+          "hash": "5754c677b1d97ef8",
+          "files": {
+            "ava": "audio/module-08/01-background-ava.mp3",
+            "andrew": "audio/module-08/01-background-andrew.mp3"
+          },
+          "durations": {
+            "ava": 17.14,
+            "andrew": 17.11
+          }
+        },
+        {
+          "id": "criteria-for-success",
+          "title": "Criteria for Success",
+          "hash": "495240c068d594ca",
+          "files": {
+            "ava": "audio/module-08/02-criteria-for-success-ava.mp3",
+            "andrew": "audio/module-08/02-criteria-for-success-andrew.mp3"
+          },
+          "durations": {
+            "ava": 12.48,
+            "andrew": 12.12
+          }
+        },
+        {
+          "id": "learning-outcomes",
+          "title": "Learning Outcomes",
+          "hash": "0af72732dc7e7322",
+          "files": {
+            "ava": "audio/module-08/03-learning-outcomes-ava.mp3",
+            "andrew": "audio/module-08/03-learning-outcomes-andrew.mp3"
+          },
+          "durations": {
+            "ava": 52.7,
+            "andrew": 53.28
+          }
+        },
+        {
+          "id": "skills-and-knowledge",
+          "title": "Skills and Knowledge",
+          "hash": "15c0076a20edcb57",
+          "files": {
+            "ava": "audio/module-08/04-skills-and-knowledge-ava.mp3",
+            "andrew": "audio/module-08/04-skills-and-knowledge-andrew.mp3"
+          },
+          "durations": {
+            "ava": 31.18,
+            "andrew": 31.54
+          }
+        },
+        {
+          "id": "procedures",
+          "title": "Procedures",
+          "hash": "1693b9b10df74832",
+          "files": {
+            "ava": "audio/module-08/05-procedures-ava.mp3",
+            "andrew": "audio/module-08/05-procedures-andrew.mp3"
+          },
+          "durations": {
+            "ava": 98.14,
+            "andrew": 100.27
+          }
+        },
+        {
+          "id": "dataresults",
+          "title": "Data/Results",
+          "hash": "8496a3e939e5f265",
+          "files": {
+            "ava": "audio/module-08/06-dataresults-ava.mp3",
+            "andrew": "audio/module-08/06-dataresults-andrew.mp3"
+          },
+          "durations": {
+            "ava": 10.49,
+            "andrew": 10.37
+          }
+        },
+        {
+          "id": "result-analysis",
+          "title": "Result Analysis",
+          "hash": "fd1ac8f40722a687",
+          "files": {
+            "ava": "audio/module-08/07-result-analysis-ava.mp3",
+            "andrew": "audio/module-08/07-result-analysis-andrew.mp3"
+          },
+          "durations": {
+            "ava": 10.54,
+            "andrew": 10.58
+          }
+        },
+        {
+          "id": "discussion",
+          "title": "Discussion",
+          "hash": "23a13061b12681c0",
+          "files": {
+            "ava": "audio/module-08/08-discussion-ava.mp3",
+            "andrew": "audio/module-08/08-discussion-andrew.mp3"
+          },
+          "durations": {
+            "ava": 25.73,
+            "andrew": 26.04
+          }
+        },
+        {
+          "id": "checklist-before-submission",
+          "title": "Checklist Before Submission",
+          "hash": "5bffe90c32c9f66f",
+          "files": {
+            "ava": "audio/module-08/09-checklist-before-submission-ava.mp3",
+            "andrew": "audio/module-08/09-checklist-before-submission-andrew.mp3"
+          },
+          "durations": {
+            "ava": 11.64,
+            "andrew": 10.99
+          }
+        }
+      ]
+    }
+  }
+}
