@@ -84,7 +84,7 @@ Quick accessibility/rendering checks for each deck and PDF:
 - Tab through links and slide controls to verify visible focus indicators
 - Verify dark-background slides keep high-contrast text and informative image alt text
 
-If you want a CI-equivalent full render that includes the downloadable PDF output, install TinyTeX (`quarto install tinytex --no-prompt`), system Roboto fonts (`sudo apt-get install -y fonts-roboto`), and the TeX Live `roboto` package (`~/.TinyTeX/bin/*/tlmgr install roboto`).
+If you want a CI-equivalent full render that includes the downloadable PDF output, install TinyTeX (`quarto install tinytex --no-prompt`), system Roboto fonts (`sudo apt-get install -y fonts-roboto`), update the TeX Live package manager (`~/.TinyTeX/bin/*/tlmgr update --self`), and install the TeX Live `roboto` package (`~/.TinyTeX/bin/*/tlmgr install roboto`).
 
 ## Publishing
 
