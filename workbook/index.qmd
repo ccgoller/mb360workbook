@@ -4,6 +4,34 @@ This Quarto book reorganizes the MB 360 schedule and ELN outline into eight modu
 
 **Recommended background:** Prior or current enrollment in MB 352 or MB 354.
 
+::: {.content-visible when-format="html"}
+```{=html}
+<figure class="home-video-figure">
+  <video
+    class="home-intro-video"
+    controls
+    playsinline
+    preload="metadata"
+    width="1280"
+    height="720"
+    poster="media/mb360-intro-poster.jpg"
+    aria-labelledby="home-video-caption"
+  >
+    <source src="media/mb360-intro.mp4" type="video/mp4">
+    <track kind="captions" src="media/mb360-intro.vtt" srclang="en" label="English" default>
+    Your browser does not support embedded video. <a href="https://flow.google.com/shared/video/c9b1745d-2b35-4e90-867d-e941af9b0ed1" target="_blank" rel="noopener noreferrer">Watch the MB 360 intro video on Google Flow (opens in a new tab)</a>.
+  </video>
+  <figcaption id="home-video-caption">
+    MB 360: Microbial Metabolism animated petri-dish introduction (<a href="https://flow.google.com/shared/video/c9b1745d-2b35-4e90-867d-e941af9b0ed1" target="_blank" rel="noopener noreferrer" aria-label="view on Google Flow (opens in a new tab)">view on Google Flow</a>).
+  </figcaption>
+</figure>
+```
+:::
+
+::: {.content-visible unless-format="html"}
+**Course Introduction Video:** Watch the [MB 360: Microbial Metabolism intro video on Google Flow](https://flow.google.com/shared/video/c9b1745d-2b35-4e90-867d-e941af9b0ed1).
+:::
+
 ## Course Outcomes
 
 Upon completion of this course, students will be able to:

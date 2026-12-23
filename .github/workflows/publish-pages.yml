@@ -55,6 +55,8 @@ jobs:
           test -s "workbook/_book/glossary.html"
           test -s "workbook/_book/listen-player.js"
           test -s "workbook/_book/audio/manifest.json"
+          test -s "workbook/_book/media/mb360-intro.mp4"
+          test -s "workbook/_book/media/mb360-intro-poster.jpg"
 
       - name: Set up Pages
         uses: actions/configure-pages@v5

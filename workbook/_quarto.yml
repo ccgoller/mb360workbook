@@ -8,6 +8,7 @@ project:
     - appendix-supplies-reagents.docx
     - listen-player.js
     - audio/**
+    - media/**
 
 book:
   announcement:
