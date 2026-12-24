@@ -326,21 +326,30 @@ body.quarto-dark #quarto-header .navbar :is(a, button, input, .nav-link, .navbar
 }
 
 .quarto-cover-image {
-  width: min(100%, 220px);
-  max-width: 220px;
-  height: auto;
+  float: none !important;
   display: block;
-  margin: 0.75rem auto 0;
+  width: min(100%, 160px);
+  max-width: 160px;
+  height: auto;
+  margin: 0.75rem auto 1.25rem !important;
 }
 
-@media (max-width: 767.98px) {
+@media (min-width: 1200px) {
   .quarto-cover-image {
-    float: none !important;
-    display: block;
-    width: min(100%, 160px);
-    max-width: 160px;
-    margin: 0.5rem auto 1rem !important;
+    float: right !important;
+    width: 180px;
+    max-width: 180px;
+    margin: 0.25rem 0 1.25rem 2rem !important;
   }
+}
+
+#mb-360-eln-workbook > section {
+  clear: both;
+}
+
+.sidebar-logo-link {
+  display: block;
+  margin-bottom: 0.75rem;
 }
 
 .sidebar {
