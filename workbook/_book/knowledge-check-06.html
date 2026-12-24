@@ -1011,6 +1011,72 @@ ul.task-list li input[type="checkbox"] {
     const observer = new MutationObserver(enhance);
     observer.observe(document.body, { childList: true, subtree: true });
     window.addEventListener("load", () => setTimeout(() => observer.disconnect(), 5000));
+
+    // Scroll progress bar (uses CSS scroll-driven animations when supported, JS fallback otherwise).
+    if (!document.getElementById("mb360-scroll-progress")) {
+      const bar = document.createElement("div");
+      bar.id = "mb360-scroll-progress";
+      bar.className = "scroll-progress";
+      bar.setAttribute("aria-hidden", "true");
+      bar.dataset.visible = "false";
+
+      const fill = document.createElement("div");
+      fill.className = "scroll-progress-fill";
+      bar.append(fill);
+      document.body.append(bar);
+
+      const header = document.getElementById("quarto-header");
+      const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+      let ticking = false;
+
+      const updateScrollProgress = () => {
+        ticking = false;
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        const y = window.scrollY || document.documentElement.scrollTop || 0;
+        const shouldShow = scrollable >= 120 && y > 8;
+        bar.dataset.visible = String(shouldShow);
+
+        const topOffset = header ? Math.max(0, Math.round(header.getBoundingClientRect().bottom)) : 0;
+        bar.style.setProperty("--scroll-progress-top", `${topOffset}px`);
+
+        const supportsNative =
+          window.CSS &&
+          CSS.supports("animation-timeline", "scroll()") &&
+          !reducedMotionQuery.matches;
+        if (!supportsNative) {
+          const pct = scrollable > 0 ? Math.min(1, Math.max(0, y / scrollable)) : 0;
+          fill.style.transform = `scaleX(${pct})`;
+        } else if (fill.style.transform) {
+          fill.style.removeProperty("transform");
+        }
+      };
+
+      const scheduleUpdate = () => {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(updateScrollProgress);
+        }
+      };
+
+      window.addEventListener("scroll", scheduleUpdate, { passive: true });
+      window.addEventListener("resize", scheduleUpdate, { passive: true });
+      window.addEventListener("load", scheduleUpdate);
+      reducedMotionQuery.addEventListener("change", scheduleUpdate);
+
+      if (header) {
+        header.addEventListener("transitionend", scheduleUpdate);
+        const headerObserver = new MutationObserver(scheduleUpdate);
+        headerObserver.observe(header, { attributes: true, attributeFilter: ["class", "style"] });
+      }
+
+      if ("ResizeObserver" in window) {
+        const ro = new ResizeObserver(scheduleUpdate);
+        ro.observe(document.documentElement);
+        if (header) ro.observe(header);
+      }
+
+      scheduleUpdate();
+    }
   })();
 </script>
 <script src="listen-player.js" defer=""></script>
