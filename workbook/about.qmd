@@ -1,5 +1,6 @@
 ---
-title: "Carlos C. Goller"
+title: "About"
+subtitle: "Carlos C. Goller, Ph.D. · Department of Biological Sciences, NC State University"
 numbered: false
 unnumbered: true
 number-sections: false
@@ -9,23 +10,80 @@ about:
   image-alt: "Portrait of Carlos C. Goller"
   image-shape: rounded
   links:
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com/in/ccgoller
+    - icon: envelope
+      text: Email
+      href: mailto:ccgoller@ncsu.edu
+    - icon: building
+      text: NC State Profile
+      href: https://bio.sciences.ncsu.edu/people/ccgoller/
+    - icon: globe
+      text: Website
+      href: https://ccgoller.com/
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0002-2013-0334
     - icon: github
       text: GitHub
       href: https://github.com/ccgoller
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/ccgoller
 ---
 
-Carlos C. Goller is a Teaching Professor at North Carolina State University in Raleigh, NC. He teaches microbiology, life science, public health, and other fun courses as part of the Department of Biological Sciences. When not playing with *Delftia acidovorans* or code, Carlos enjoys spending time with his family and playing with his dog Sunshine.
+Carlos C. Goller, Ph.D., is a Teaching Professor in the **Department of Biological Sciences** in the College of Sciences at North Carolina State University in Raleigh, NC. He teaches microbiology, life science, public health, and course-based undergraduate research (CURE) courses including MB 360. When not playing with *Delftia acidovorans* or code, Carlos enjoys spending time with his family and playing with his dog Sunshine.
+
+## Contact Information {#contact}
+
+- **Instructor / Lead Author:** Carlos C. Goller, Ph.D. (he/him), Teaching Professor
+- **Department:** [Department of Biological Sciences](https://bio.sciences.ncsu.edu/), College of Sciences, North Carolina State University
+- **Office:** David Clark Labs 132, NC State University, Raleigh, NC
+- **Email:** [ccgoller@ncsu.edu](mailto:ccgoller@ncsu.edu)
+- **Phone:** [919-513-3311](tel:+19195133311)
+- **Faculty Profile:** [bio.sciences.ncsu.edu/people/ccgoller](https://bio.sciences.ncsu.edu/people/ccgoller/)
+- **Personal Website:** [ccgoller.com](https://ccgoller.com/)
+- **ORCID:** [0000-0002-2013-0334](https://orcid.org/0000-0002-2013-0334)
+- **Workbook Repository & Feedback:** [github.com/ccgoller/mb360workbook](https://github.com/ccgoller/mb360workbook) (use GitHub Issues to report typos, accessibility issues, or adaptation suggestions)
+- **Co-Author / Graduate Teaching Assistant:** [Camila Loyola](about-camila.qmd), Master of Microbial Biotechnology, NC State University
+
+## Open License {#license}
+
+Original text, laboratory protocols, slide decks, knowledge checks, and audio narrations in the **MB 360 Lab Workbook** are openly licensed under a **[Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**.
+
+Under CC BY 4.0, you are free to:
+
+- **Share** — copy and redistribute the material in any medium or format.
+- **Adapt** — remix, transform, and build upon the material for any purpose, including classroom and institutional adaptation.
+- **Under the condition of Attribution** — give appropriate credit, provide a link to the license, and indicate if changes were made.
+
+*Third-party content note:* Third-party figures and diagrams (such as illustrations created with BioRender.com or externally cited materials) remain subject to their original credits and terms. See the [Figures Index](figures.qmd) and [References](references.qmd) for source attributions.
+
+## Suggested Citation {#citation}
+
+**APA-style citation:**
+
+> Goller, C. C., & Loyola, C. (2026). *MB 360 Lab Workbook: Scientific Inquiry in Microbiology At the Bench — Microbial Metabolism and Genomics*. Department of Biological Sciences, North Carolina State University. https://ccgoller.github.io/mb360workbook/
+
+**BibTeX:**
+
+```bibtex
+@book{goller2026mb360,
+  author    = {Goller, Carlos C. and Loyola, Camila},
+  title     = {{MB 360 Lab Workbook: Scientific Inquiry in Microbiology At the Bench | Microbial Metabolism and Genomics}},
+  year      = {2026},
+  publisher = {Department of Biological Sciences, North Carolina State University},
+  url       = {https://ccgoller.github.io/mb360workbook/},
+  note      = {Licensed under CC BY 4.0}
+}
+```
 
 ## Education
 
 ### North Carolina State University
 
 Raleigh, NC  
+Postdoctoral Teaching Scholar (2012 - 2015)  
 Advisor: Dr. Sue Carson  
-Topic: Biotechnology Education and Curriculum Development
+Topic: Molecular Biology Education and Metagenomics
 
 ### Duke University Medical Center
 
@@ -59,6 +117,6 @@ August 1998 - May 2002
 
 - [BSC 495: The Hidden World's Code](https://go.ncsu.edu/mycoed)
 - [About Camila Loyola (Teaching Assistant)](about-camila.qmd)
+- [Department of Biological Sciences Faculty Profile](https://bio.sciences.ncsu.edu/people/ccgoller/)
 - [GitHub Profile](https://github.com/ccgoller)
 - [LinkedIn Profile](https://linkedin.com/in/ccgoller)
-

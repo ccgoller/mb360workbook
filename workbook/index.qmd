@@ -56,7 +56,7 @@ Each module is structured as a working lab-book chapter with the same core parts
 - background and procedures
 - results, analysis, and discussion prompts
 
-Each module links directly to its companion slides, interactive knowledge check, and virtual lab. Additional reference sections include [Appendix A: Supplies and Reagents](appendix-supplies-reagents.qmd), the [Glossary](glossary.qmd), and [References](references.qmd).
+Each module links directly to its companion slides, interactive knowledge check, and virtual lab. Additional reference sections include [Appendix A: Supplies and Reagents](appendix-supplies-reagents.qmd), the [Glossary](glossary.qmd), [References](references.qmd), and [About, Contact & License](about.qmd).
 
 ## Module Sequence
 

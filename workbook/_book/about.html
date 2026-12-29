@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Carlos C. Goller – MB 360 Lab Workbook</title>
+<title>About – MB 360 Lab Workbook</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -25,6 +25,41 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -414,7 +449,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
         <li>
     <a class="dropdown-item" href="./about.html">
- <span class="dropdown-text">About Carlos C. Goller</span></a>
+ <span class="dropdown-text">About, Contact &amp; License</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./about-camila.html">
@@ -464,7 +499,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./about.html">About the Authors</a></li><li class="breadcrumb-item"><a href="./about.html"><span class="chapter-title">Carlos C. Goller</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./about.html">About</a></li><li class="breadcrumb-item"><a href="./about.html"><span class="chapter-title">About</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -599,12 +634,12 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-1-label">About the Authors</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-1-label">About</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./about.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Carlos C. Goller</span></a>
+  <a href="./about.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">About</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -629,7 +664,10 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
   <ul>
-  <li><a href="#education" id="toc-education" class="nav-link active" data-scroll-target="#education">Education</a>
+  <li><a href="#contact" id="toc-contact" class="nav-link active" data-scroll-target="#contact">Contact Information</a></li>
+  <li><a href="#license" id="toc-license" class="nav-link" data-scroll-target="#license">Open License</a></li>
+  <li><a href="#citation" id="toc-citation" class="nav-link" data-scroll-target="#citation">Suggested Citation</a></li>
+  <li><a href="#education" id="toc-education" class="nav-link" data-scroll-target="#education">Education</a>
   <ul class="collapse">
   <li><a href="#north-carolina-state-university" id="toc-north-carolina-state-university" class="nav-link" data-scroll-target="#north-carolina-state-university">North Carolina State University</a></li>
   <li><a href="#duke-university-medical-center" id="toc-duke-university-medical-center" class="nav-link" data-scroll-target="#duke-university-medical-center">Duke University Medical Center</a></li>
@@ -646,35 +684,95 @@ ul.task-list li input[type="checkbox"] {
   <div class="about-entity">
     <img src="images/about/carlos-goller-portrait.jpg" alt="Portrait of Carlos C. Goller" class="about-image
   rounded " style="width: 20em;">
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./about.html">About the Authors</a></li><li class="breadcrumb-item"><a href="./about.html"><span class="chapter-title">Carlos C. Goller</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./about.html">About</a></li><li class="breadcrumb-item"><a href="./about.html"><span class="chapter-title">About</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">Carlos C. Goller</span></h1>
+<h1 class="title"><span class="chapter-title">About</span></h1>
+<p class="subtitle lead">Carlos C. Goller, Ph.D.&nbsp;· Department of Biological Sciences, NC State University</p>
 </div>
 <div class="quarto-title-meta">
   </div>
 </header>
     <div class="about-links">
-  <a href="https://linkedin.com/in/ccgoller" class="about-link" rel="" target="">
-    <i class="bi bi-linkedin"></i>
-     <span class="about-link-text">LinkedIn</span>
+  <a href="mailto:ccgoller@ncsu.edu" class="about-link" rel="" target="">
+    <i class="bi bi-envelope"></i>
+     <span class="about-link-text">Email</span>
+  </a>
+  <a href="https://bio.sciences.ncsu.edu/people/ccgoller/" class="about-link" rel="" target="">
+    <i class="bi bi-building"></i>
+     <span class="about-link-text">NC State Profile</span>
+  </a>
+  <a href="https://ccgoller.com/" class="about-link" rel="" target="">
+    <i class="bi bi-globe"></i>
+     <span class="about-link-text">Website</span>
+  </a>
+  <a href="https://orcid.org/0000-0002-2013-0334" class="about-link" rel="" target="">
+    <i class="bi bi-person-badge"></i>
+     <span class="about-link-text">ORCID</span>
   </a>
   <a href="https://github.com/ccgoller" class="about-link" rel="" target="">
     <i class="bi bi-github"></i>
      <span class="about-link-text">GitHub</span>
+  </a>
+  <a href="https://linkedin.com/in/ccgoller" class="about-link" rel="" target="">
+    <i class="bi bi-linkedin"></i>
+     <span class="about-link-text">LinkedIn</span>
   </a>
 </div>
   </div>
   <div class="about-contents"><main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<p>Carlos C. Goller is a Teaching Professor at North Carolina State University in Raleigh, NC. He teaches microbiology, life science, public health, and other fun courses as part of the Department of Biological Sciences. When not playing with <em>Delftia acidovorans</em> or code, Carlos enjoys spending time with his family and playing with his dog Sunshine.</p>
+<p>Carlos C. Goller, Ph.D., is a Teaching Professor in the <strong>Department of Biological Sciences</strong> in the College of Sciences at North Carolina State University in Raleigh, NC. He teaches microbiology, life science, public health, and course-based undergraduate research (CURE) courses including MB 360. When not playing with <em>Delftia acidovorans</em> or code, Carlos enjoys spending time with his family and playing with his dog Sunshine.</p>
+<section id="contact" class="level2">
+<h2 data-anchor-id="contact">Contact Information</h2>
+<ul>
+<li><strong>Instructor / Lead Author:</strong> Carlos C. Goller, Ph.D.&nbsp;(he/him), Teaching Professor</li>
+<li><strong>Department:</strong> <a href="https://bio.sciences.ncsu.edu/">Department of Biological Sciences</a>, College of Sciences, North Carolina State University</li>
+<li><strong>Office:</strong> David Clark Labs 132, NC State University, Raleigh, NC</li>
+<li><strong>Email:</strong> <a href="mailto:ccgoller@ncsu.edu">ccgoller@ncsu.edu</a></li>
+<li><strong>Phone:</strong> <a href="tel:+19195133311">919-513-3311</a></li>
+<li><strong>Faculty Profile:</strong> <a href="https://bio.sciences.ncsu.edu/people/ccgoller/">bio.sciences.ncsu.edu/people/ccgoller</a></li>
+<li><strong>Personal Website:</strong> <a href="https://ccgoller.com/">ccgoller.com</a></li>
+<li><strong>ORCID:</strong> <a href="https://orcid.org/0000-0002-2013-0334">0000-0002-2013-0334</a></li>
+<li><strong>Workbook Repository &amp; Feedback:</strong> <a href="https://github.com/ccgoller/mb360workbook">github.com/ccgoller/mb360workbook</a> (use GitHub Issues to report typos, accessibility issues, or adaptation suggestions)</li>
+<li><strong>Co-Author / Graduate Teaching Assistant:</strong> <a href="./about-camila.html">Camila Loyola</a>, Master of Microbial Biotechnology, NC State University</li>
+</ul>
+</section>
+<section id="license" class="level2">
+<h2 data-anchor-id="license">Open License</h2>
+<p>Original text, laboratory protocols, slide decks, knowledge checks, and audio narrations in the <strong>MB 360 Lab Workbook</strong> are openly licensed under a <strong><a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a></strong>.</p>
+<p>Under CC BY 4.0, you are free to:</p>
+<ul>
+<li><strong>Share</strong> — copy and redistribute the material in any medium or format.</li>
+<li><strong>Adapt</strong> — remix, transform, and build upon the material for any purpose, including classroom and institutional adaptation.</li>
+<li><strong>Under the condition of Attribution</strong> — give appropriate credit, provide a link to the license, and indicate if changes were made.</li>
+</ul>
+<p><em>Third-party content note:</em> Third-party figures and diagrams (such as illustrations created with BioRender.com or externally cited materials) remain subject to their original credits and terms. See the <a href="./figures.html">Figures Index</a> and <a href="./references.html">References</a> for source attributions.</p>
+</section>
+<section id="citation" class="level2">
+<h2 data-anchor-id="citation">Suggested Citation</h2>
+<p><strong>APA-style citation:</strong></p>
+<blockquote class="blockquote">
+<p>Goller, C. C., &amp; Loyola, C. (2026). <em>MB 360 Lab Workbook: Scientific Inquiry in Microbiology At the Bench — Microbial Metabolism and Genomics</em>. Department of Biological Sciences, North Carolina State University. https://ccgoller.github.io/mb360workbook/</p>
+</blockquote>
+<p><strong>BibTeX:</strong></p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bibtex code-with-copy"><code class="sourceCode bibtex"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="va">@book</span>{<span class="ot">goller2026mb360</span>,</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">author</span>    = {Goller, Carlos C. and Loyola, Camila},</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">title</span>     = {{MB 360 Lab Workbook: Scientific Inquiry in Microbiology At the Bench | Microbial Metabolism and Genomics}},</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">year</span>      = {2026},</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">publisher</span> = {Department of Biological Sciences, North Carolina State University},</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="dt">url</span>       = {https://ccgoller.github.io/mb360workbook/},</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  <span class="dt">note</span>      = {Licensed under CC BY 4.0}</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
 <section id="education" class="level2">
 <h2 data-anchor-id="education">Education</h2>
 <section id="north-carolina-state-university" class="level3">
 <h3 data-anchor-id="north-carolina-state-university">North Carolina State University</h3>
 <p>Raleigh, NC<br>
+Postdoctoral Teaching Scholar (2012 - 2015)<br>
 Advisor: Dr.&nbsp;Sue Carson<br>
-Topic: Biotechnology Education and Curriculum Development</p>
+Topic: Molecular Biology Education and Metagenomics</p>
 </section>
 <section id="duke-university-medical-center" class="level3">
 <h3 data-anchor-id="duke-university-medical-center">Duke University Medical Center</h3>
@@ -712,6 +810,7 @@ August 1998 - May 2002</p>
 <ul>
 <li><a href="https://go.ncsu.edu/mycoed">BSC 495: The Hidden World’s Code</a></li>
 <li><a href="./about-camila.html">About Camila Loyola (Teaching Assistant)</a></li>
+<li><a href="https://bio.sciences.ncsu.edu/people/ccgoller/">Department of Biological Sciences Faculty Profile</a></li>
 <li><a href="https://github.com/ccgoller">GitHub Profile</a></li>
 <li><a href="https://linkedin.com/in/ccgoller">LinkedIn Profile</a></li>
 </ul>
@@ -1591,6 +1690,19 @@ August 1998 - May 2002</p>
   </div>
 </nav>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>MB 360 Lab Workbook · Department of Biological Sciences, NC State University · <a href="./about.html">CC BY 4.0 · About, Contact &amp; Citation</a></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
 
 
 

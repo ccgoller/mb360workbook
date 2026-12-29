@@ -26,6 +26,8 @@ book:
   reader-mode: true
   repo-url: https://github.com/ccgoller/mb360workbook
   downloads: [pdf, epub, docx]
+  page-footer:
+    center: "MB 360 Lab Workbook · Department of Biological Sciences, NC State University · [CC BY 4.0 · About, Contact & Citation](about.qmd)"
 
   navbar:
     left:
@@ -96,7 +98,7 @@ book:
           href: references.qmd
         - text: "Figures Index"
           href: figures.qmd
-        - text: "About Carlos C. Goller"
+        - text: "About, Contact & License"
           href: about.qmd
         - text: "About Camila Loyola"
           href: about-camila.qmd
@@ -134,7 +136,7 @@ book:
     - appendix-supplies-reagents.qmd
     - glossary.qmd
     - references.qmd
-    - part: "About the Authors"
+    - part: "About"
       chapters:
         - about.qmd
         - about-camila.qmd
@@ -159,8 +161,6 @@ format:
     number-sections: false
     include-after-body: a11y-enhancements.html
     lightbox: true
-    page-footer:
-      center: "MB 360 Lab Workbook | Carlos C. Goller, Ph.D."
   pdf:
     documentclass: scrreprt
     fontsize: 12pt

@@ -1673,7 +1673,7 @@ body.quarto-dark .home-video-figure figcaption {
   background-color: rgba(212, 212, 212, 0.48);
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.2s ease, visibility 0.2s ease, top 0.15s ease;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
 }
 
 body.quarto-dark .scroll-progress {
@@ -1713,6 +1713,31 @@ body.quarto-dark .scroll-progress-fill {
       animation-timeline: scroll(root block);
     }
   }
+}
+
+.code-copy-button {
+  min-width: 32px;
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+footer.footer .nav-footer {
+  border-top: 1px solid var(--bs-border-color);
+  font-size: 0.88rem;
+  color: #595959;
+}
+
+footer.footer .nav-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  white-space: nowrap;
+}
+
+body.quarto-dark footer.footer .nav-footer {
+  color: #c4c4c4;
 }
 
 @media print {

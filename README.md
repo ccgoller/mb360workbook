@@ -114,3 +114,12 @@ HTML-only script metadata. When editing questions, keep those positions aligned
 with the options. Render with `quarto render --to html` and confirm all eight
 pages have nested navigation, no preselected answers, and feedback that remains
 hidden until submission.
+
+## License & Citation
+
+Original content in the **MB 360 Lab Workbook** (text, protocols, slides, knowledge checks, and audio narrations) is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Third-party figures and diagrams (such as BioRender.com illustrations) remain subject to their original credits and terms; see [workbook/figures.qmd](workbook/figures.qmd) and [workbook/references.qmd](workbook/references.qmd).
+
+**Suggested citation:**
+
+> Goller, C. C., & Loyola, C. (2026). *MB 360 Lab Workbook: Scientific Inquiry in Microbiology At the Bench — Microbial Metabolism and Genomics*. Department of Biological Sciences, North Carolina State University. https://ccgoller.github.io/mb360workbook/
+
