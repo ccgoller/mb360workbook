@@ -29,8 +29,6 @@ format:
 
 ## Overview {.overview-slide}
 
-:::{.columns}
-:::{.column width="55%"}
 :::{.overview-summary}
 **Week 15 — Capstone Module**
 
@@ -38,12 +36,8 @@ format:
 - Analyze results in the context of the semester's genomic and phenotypic findings
 - Connect everything back to your overall research goal
 :::
-:::
 
-:::{.column width="41%"}
-![Capstone module banner illustrating streaked bacterial colonies on agar.](../images/template/image6.png){fig-alt="Banner photo of bacterial colonies streaked across an agar plate."}
-:::
-:::
+![Capstone module banner illustrating streaked bacterial colonies on agar. Created with BioRender.com.](../images/template/image6.png){fig-alt="Banner photo of bacterial colonies streaked across an agar plate."}
 
 ## Learning Outcomes
 
@@ -59,9 +53,7 @@ format:
 
 :::{.columns}
 :::{.column}
-:::{.column-label}
-Skills
-:::
+### Skills {.column-label}
 
 Specify the lab skills your final experiment develops.
 
@@ -70,9 +62,7 @@ Specify the lab skills your final experiment develops.
 :::
 
 :::{.column}
-:::{.column-label}
-Knowledge
-:::
+### Knowledge {.column-label}
 
 Specify concepts, tools, and analysis techniques reinforced.
 
@@ -85,9 +75,7 @@ Specify concepts, tools, and analysis techniques reinforced.
 
 :::{.columns}
 :::{.column}
-:::{.column-label}
-Experiment Goals
-:::
+### Experiment Goals {.column-label}
 
 State at least two specific, testable goals for your final experiment:
 
@@ -96,9 +84,7 @@ State at least two specific, testable goals for your final experiment:
 :::
 
 :::{.column}
-:::{.column-label}
-Background
-:::
+### Background {.column-label}
 
 Summarize for your team's notebook:
 
@@ -112,12 +98,12 @@ Summarize for your team's notebook:
 
 :::{.columns}
 :::{.column}
-**Before Lab**
+### Before Lab
 
-- Wear lab coat, goggles, and gloves
+- Wear personal protective equipment (PPE): lab coat, goggles, and gloves
 - Wipe bench and pipettors with 70% ethanol
 
-**During Lab**
+### During Lab
 
 - Treat all tips as potential biohazards
 - Remove PPE if leaving the lab
@@ -125,7 +111,7 @@ Summarize for your team's notebook:
 :::
 
 :::{.column}
-**After Lab**
+### After Lab
 
 - Wipe your station and any touched personal items with 70% ethanol
 - Dispose of gloves, plates, liquids, and glass correctly

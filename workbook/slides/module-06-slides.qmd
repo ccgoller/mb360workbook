@@ -33,8 +33,8 @@ format:
 DNA isolation · Quantification · Sequencing preparation · Early genome analysis
 
 - Connect phenotype to genotype by sequencing the isolate genome
-- Use the NO-MISS workflow for high-molecular-weight DNA extraction
-- Analyze with Oxford Nanopore sequencing, BV-BRC, and SeqHub
+- Use the Nanopore-only Microbial Isolate Sequencing Solution (NO-MISS) workflow for high-molecular-weight DNA extraction
+- Analyze with Oxford Nanopore sequencing, the Bacterial and Viral Bioinformatics Resource Center (BV-BRC), and SeqHub
 :::
 
 ## Learning Outcomes
@@ -50,19 +50,15 @@ DNA isolation · Quantification · Sequencing preparation · Early genome analys
 
 :::{.columns}
 :::{.column}
-:::{.column-label}
-Skills
-:::
+### Skills {.column-label}
 
-- Follow lab safety and PPE procedures
+- Follow lab safety and personal protective equipment (PPE) procedures
 - Extract and quantify microbial DNA
 - Analyze microbial DNA sequence data
 :::
 
 :::{.column}
-:::{.column-label}
-Knowledge
-:::
+### Knowledge {.column-label}
 
 - PPE requirements for DNA isolation
 - DNA extraction and quantification methods
@@ -74,13 +70,13 @@ Knowledge
 
 :::{.columns}
 :::{.column width="50%"}
-- **NO-MISS extraction:** yields intact high-molecular-weight genomic DNA using CTAB + Monarch Spin Columns
-- **Qubit dsDNA HS:** quantifies double-stranded DNA yield prior to barcoding
+- **NO-MISS extraction:** yields intact high-molecular-weight genomic DNA using CTAB (cetyltrimethylammonium bromide) buffer and Monarch Spin Columns
+- **Qubit dsDNA HS (High Sensitivity) assay:** quantifies double-stranded DNA (dsDNA) yield before barcoding
 - **ONT SQK-RBK114 + BV-BRC + SeqHub:** rapid-barcoding library prep, then assembly, annotation, and exploration of the genome
 :::
 
 :::{.column width="50%"}
-![Nanopore sequencing and downstream analysis workflow.](../images/module-06/nanopore-sequencing-analysis-workflow.png){fig-alt="Workflow diagram showing nanopore sequencing, assembly, and downstream analysis steps."}
+![Nanopore sequencing and downstream analysis workflow. Created with BioRender.com.](../images/module-06/nanopore-sequencing-analysis-workflow.png){fig-alt="Four-step workflow for nanopore sequencing of bacterial genomes. Step 1: nanopore sequencing of genomic DNA. Step 2: basecalling and quality control. Step 3: assembly of sequences into contigs and scaffolds. Step 4: genome exploration to characterize your isolate."}
 :::
 :::
 
@@ -93,13 +89,13 @@ Knowledge
 
 ## Methods: DNA Extraction (NO-MISS)
 
-1. Pellet **1.0 mL** overnight TSB culture in a DNA LoBind tube (`12,000 × g`, 1 min)
+1. Pellet **1.0 mL** overnight Tryptic Soy Broth (TSB) culture in a DNA LoBind tube (12,000 × *g*, 1 min)
 2. Resuspend in **100 µL TE buffer** + **10 µL freshly prepared lysozyme** (10 mg/mL; **37 °C, 10 min**, 500 RPM)
 3. Add **10 µL Proteinase K** + **3 µL RNase A** (**113 µL** total); vortex thoroughly
 4. Add **200 µL CTAB buffer**, vortex, and incubate at **56 °C for 30 min** (1,000 RPM)
-5. Mix **200 µL lysate** + **400 µL Monarch gDNA Binding Buffer** (**2:1** ratio) until homogeneous
-6. Bind (`1,000 × g` 3 min, then `> 12,000 × g` 1 min); wash ×2 with **500 µL Wash Buffer** (**do not vortex**)
-7. Elute with **100 µL preheated elution buffer (60 °C)** after 1 min RT; pass eluate through column twice
+5. Mix **200 µL lysate** + **400 µL Monarch genomic DNA (gDNA) Binding Buffer** (**2:1** buffer-to-lysate ratio) until homogeneous
+6. Bind on the spin column (1,000 × *g* for 3 min, then > 12,000 × *g* for 1 min); wash twice with **500 µL Wash Buffer** (**do not vortex**)
+7. Add **100 µL preheated (60 °C) Elution Buffer**, wait 1 min at room temperature, and spin 1 min at > 12,000 × *g*; pass the eluate through the column **once more**
 
 ## Methods: DNA Quantification (Qubit)
 
@@ -108,12 +104,12 @@ Knowledge
 1. Prepare **199 µL** of 1X Qubit **dsDNA HS** working mix per tube
 2. Add **1 µL** of eluted gDNA sample to the 199 µL mix
 3. Read on the Qubit fluorometer
-4. Record concentration (expected **~15–20 ng/µL**, **DIN ~9**)
-5. Store eluted DNA at **4 °C or -20 °C** until library preparation
+4. Record the concentration (expected **~15–20 ng/µL**; DNA Integrity Number, **DIN ~9**)
+5. Store eluted DNA at **4 °C or −20 °C** until library preparation
 :::
 
 :::{.column width="44%"}
-![Qubit fluorometer workflow for DNA quantification.](../images/module-06/qubit-dna-quantification-workflow.png){fig-alt="Workflow diagram showing preparation of a Qubit assay tube and fluorometer-based DNA quantification."}
+![Qubit fluorometer workflow for DNA quantification. Created with BioRender.com.](../images/module-06/qubit-dna-quantification-workflow.png){fig-alt="A Qubit assay tube with a magnified view of double-stranded DNA, beside a Qubit fluorometer. Notes read: fluorometer, accurate DNA concentration, and high sensitivity with fluorescent dye."}
 :::
 :::
 
@@ -128,7 +124,7 @@ Knowledge
 :::
 
 :::{.column width="44%"}
-![Nanopore rapid barcoding workflow for sequencing library preparation.](../images/module-06/nanopore-rapid-barcoding-workflow.png){fig-alt="Workflow diagram showing the rapid barcoding steps used to prepare DNA for nanopore sequencing."}
+![Nanopore rapid barcoding workflow for sequencing library preparation. Created with BioRender.com.](../images/module-06/nanopore-rapid-barcoding-workflow.png){fig-alt="Three-step nanopore rapid barcoding procedure. Step 1, 5 minutes: a barcoded transposome complex cleaves genomic DNA and adds barcoded adapters. Step 2, 5 minutes: barcoded libraries are pooled and sequencing adapters are attached. Step 3: the flow cell is loaded and sequenced."}
 :::
 :::
 

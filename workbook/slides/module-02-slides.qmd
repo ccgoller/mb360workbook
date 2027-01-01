@@ -51,9 +51,7 @@ format:
 
 :::{.columns}
 :::{.column}
-:::{.column-label}
-Skills
-:::
+### Skills {.column-label}
 
 - Work safely with bacterial growth on agar plates
 - Document protocols and results clearly
@@ -62,11 +60,9 @@ Skills
 :::
 
 :::{.column}
-:::{.column-label}
-Knowledge
-:::
+### Knowledge {.column-label}
 
-- PPE for microbial work
+- Personal protective equipment (PPE) for microbial work
 - Loop use, sterilization, and streaking methods
 - Propagation in solid and liquid media
 :::
@@ -76,12 +72,12 @@ Knowledge
 
 :::{.columns}
 :::{.column}
-**Before Lab**
+### Before Lab
 
 - Wear lab coat, goggles, and gloves
 - Wipe the bench and pipettors with 70% ethanol
 
-**During Lab**
+### During Lab
 
 - Treat all tips as potential biohazards
 - Remove PPE when leaving the lab
@@ -90,7 +86,7 @@ Knowledge
 :::
 
 :::{.column}
-**After Lab**
+### After Lab
 
 - Wipe the station with 70% ethanol
 - Decontaminate any personal items touched during lab
@@ -100,7 +96,7 @@ Knowledge
 
 ## Methods: Colony Morphology
 
-:::{.callout role="note" aria-label="Lab safety reminder"}
+:::{.safety-note role="note" aria-label="Lab safety reminder"}
 **Important:** We are working with live microbial isolates today — follow all safety protocols.
 :::
 
@@ -121,7 +117,7 @@ Knowledge
 :::
 
 :::{.column width="44%"}
-![Single-colony transfer onto a fresh TSA plate for streaking practice.](../images/PlateStreaking.png){fig-alt="Diagram showing a sterile loop transferring a single colony onto a fresh agar plate for streaking."}
+![Single-colony transfer onto a fresh TSA plate for streaking practice. Created with BioRender.com.](../images/PlateStreaking.png){fig-alt="Three-step plate-streaking diagram. Step 1: take a single colony from a plate with a sterile loop. Step 2: streak onto another plate. Step 3: gently streak back and forth in a tight zigzag pattern across the first quarter of the new plate."}
 :::
 :::
 
@@ -132,11 +128,11 @@ Knowledge
 - Write on the **bottom** of the plate with a permanent marker
 - Include **isolate name, class section, group number, and date**
 - Keep labels near the edge so they do not obscure the agar surface
-- Photograph the labeled bottom for your ELN record
+- Photograph the labeled bottom for your Electronic Lab Notebook (ELN) record
 :::
 
 :::{.column width="44%"}
-![Correct placement of labels on the bottom of a TSA plate.](../images/PlateLabeling.png){fig-alt="Diagram showing how to label the bottom of an agar plate with isolate name, class section, group number, and date."}
+![Correct placement of labels on the bottom of a TSA plate. Created with BioRender.com.](../images/PlateLabeling.png){fig-alt="Streaked agar plate with labels written along the bottom edge: isolate number, team number, initials, and the date as month, day, and year. A circle marks the area of the streak where discrete colonies form."}
 :::
 :::
 

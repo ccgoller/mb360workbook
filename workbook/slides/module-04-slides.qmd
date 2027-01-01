@@ -33,7 +33,7 @@ format:
 Biolog GEN III phenotypic characterization · Growth measurements · Metabolic interpretation
 
 - Evaluate bacterial growth across up to 94 chemical and environmental tests simultaneously
-- Adjust cell suspensions in IF-A inoculating fluid to 95% transmittance
+- Adjust cell suspensions in IF-A inoculating fluid to 95% transmittance (95%T)
 - Connect high-throughput metabolic phenotypes to the overall research question
 :::
 
@@ -51,20 +51,16 @@ Biolog GEN III phenotypic characterization · Growth measurements · Metabolic i
 
 :::{.columns}
 :::{.column}
-:::{.column-label}
-Skills
-:::
+### Skills {.column-label}
 
-- Follow PPE and microbial safety procedures
+- Follow personal protective equipment (PPE) and microbial safety procedures
 - Use Biolog plates and multichannel pipettors correctly
 - Adjust bacterial density with a turbidimeter
 - Analyze bacterial growth data from 96-well plates
 :::
 
 :::{.column}
-:::{.column-label}
-Knowledge
-:::
+### Knowledge {.column-label}
 
 - PPE requirements for microbial work
 - Phenotypic assays and growth assessment
@@ -78,11 +74,11 @@ Knowledge
 :::{.column width="50%"}
 - **BUG Agar** (Biolog Universal Growth agar with 5% sheep blood) standardizes isolate growth overnight at **33 °C**
 - **GEN III MicroPlates** use metabolic dye chemistry to report growth and biochemical activity across up to **94 tests**
-- Bacteria are swabbed from **BUG agar** (not TSA) into IF-A inoculating fluid and standardized with a turbidimeter
+- Bacteria are swabbed from **BUG agar** (not Tryptic Soy Agar, TSA) into IF-A inoculating fluid and standardized with a turbidimeter
 :::
 
 :::{.column width="50%"}
-![Biolog GEN III plate layout with carbon-source and control wells.](../images/module-04/biolog-geniii-layout.png){fig-alt="Biolog GEN III plate layout showing the distribution of test conditions across the wells."}
+![Biolog GEN III plate layout with carbon-source and control wells. Created with BioRender.com.](../images/module-04/biolog-geniii-layout.png){fig-alt="Grid of the 96 wells of a Biolog GEN III MicroPlate, each labeled with its test. Well A1 is the negative control and well A10 is the positive control. Columns 1 to 9 hold carbon-source tests such as sugars, amino acids, and organic acids. Shaded columns 10 to 12 hold chemical sensitivity tests such as pH, salt concentrations, and antibiotics."}
 :::
 :::
 
@@ -90,12 +86,12 @@ Knowledge
 
 :::{.columns}
 :::{.column}
-**Before Lab**
+### Before Lab
 
 - Wear lab coat, goggles, and gloves
 - Wipe benches and pipettors with 70% ethanol
 
-**During Lab**
+### During Lab
 
 - Treat all tips as potential biohazards
 - Handle glass IF-A tubes carefully
@@ -103,7 +99,7 @@ Knowledge
 :::
 
 :::{.column}
-**After Lab**
+### After Lab
 
 - Clean work areas and personal items with 70% ethanol
 - Dispose of liquids in bleach beaker; discard plates, gloves, and glass properly
@@ -113,7 +109,7 @@ Knowledge
 
 ## Methods: Turbidimeter Standardization
 
-1. Wipe an uninoculated glass **IF-A** tube clean of fingerprints, blank each tube individually, set the meter to **100%T**, and record the reading
+1. Wipe an uninoculated glass **IF-A** tube clean of fingerprints, blank each tube individually, set the meter to **100% transmittance (100%T)**, and record the reading
 2. Touch the swab gently to bacteria on the **BUG agar** plate (do not push through the agar) and submerge it in the IF-A tube
 3. Swirl the swab for **15 seconds**, cap the glass tube, and invert gently **3 times** (avoid bubbles)
 4. Add more bacteria with the swab as needed (new swab if it touched another surface) until transmittance reaches **95%T**
@@ -124,12 +120,12 @@ Knowledge
 :::{.column width="56%"}
 1. Pour the **95%T** suspension into a multichannel reservoir
 2. Load 8 tips and use the multichannel to add **100 µL** to each well of the GEN III MicroPlate (replace tips if any tip touches a well)
-3. Verify all **96 wells** contain liquid and replace the lid (apply Breathe-Easy film if used)
+3. Verify that all **96 wells** contain liquid and replace the lid (apply Breathe-Easy film if used)
 4. Incubate **1–2 days at 33 °C**: **600 nm** readings every **15 min** for 2 days in the heated **Agilent BioTek LogPhase 600**; your second plate incubates statically
 :::
 
 :::{.column width="44%"}
-![Loading a Biolog GEN III plate with a multichannel pipette.](../images/module-04/biolog-geniii-loading-pattern.png){fig-alt="Illustration showing a multichannel pipette transferring inoculum into a Biolog plate."}
+![Loading a Biolog GEN III plate with a multichannel pipette. Created with BioRender.com.](../images/module-04/biolog-geniii-loading-pattern.png){fig-alt="Eight multichannel pipette tips beside a 96-well Biolog plate. Labels read: use the multichannel pipette to transfer 100 microliters of bacterial solution to each well of the Biolog plate, and check that you are delivering the appropriate volume to all wells."}
 :::
 :::
 
@@ -139,11 +135,11 @@ Knowledge
 :::{.column width="56%"}
 - Save raw **600 nm** data and export the **Blank 600** table as a `.csv` (`Time` column + `A1`–`H12`, no header metadata rows)
 - Plot and compare growth curves across wells and isolates
-- Which wells changed color, and what carbon source was in each? Which wells showed no growth, and why?
+- Which wells changed color (purple), and what carbon source was in each? Which wells showed no growth, and why?
 :::
 
 :::{.column width="44%"}
-![Biolog GEN III plate after incubation with visible growth response.](../images/module-04/biolog-geniii-incubation-results.png){fig-alt="Illustration of a Biolog GEN III plate after incubation with visible color development in positive wells."}
+![Biolog GEN III plate after incubation with visible growth response. Created with BioRender.com.](../images/module-04/biolog-geniii-incubation-results.png){fig-alt="Biolog GEN III plate after incubation at 33 degrees Celsius for 1 to 2 days. A few scattered wells have turned purple, showing a positive response, while most wells remain colorless."}
 :::
 :::
 
