@@ -1,2 +1,7 @@
-.DS_Store/.quarto/
+.DS_Store
+.quarto/
 **/*.quarto_ipynb
+__pycache__/
+*.pyc
+/workbook/_book/
+/workbook/.quarto/
