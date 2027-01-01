@@ -68,9 +68,11 @@ Under CC BY 4.0, you are free to:
 ```bibtex
 @book{goller2026mb360,
   author    = {Goller, Carlos C. and Loyola, Camila},
-  title     = {{MB 360 Lab Workbook: Scientific Inquiry in Microbiology At the Bench | Microbial Metabolism and Genomics}},
+  title     = {{MB 360 Lab Workbook: Scientific Inquiry in Microbiology
+               At the Bench | Microbial Metabolism and Genomics}},
   year      = {2026},
-  publisher = {Department of Biological Sciences, North Carolina State University},
+  publisher = {Department of Biological Sciences,
+               North Carolina State University},
   url       = {https://ccgoller.github.io/mb360workbook/},
   note      = {Licensed under CC BY 4.0}
 }
