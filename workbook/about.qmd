@@ -18,7 +18,7 @@ about:
       href: https://bio.sciences.ncsu.edu/people/ccgoller/
     - icon: globe
       text: Website
-      href: https://ccgoller.com/
+      href: https://ccgoller.github.io/ccg/
     - icon: person-badge
       text: ORCID
       href: https://orcid.org/0000-0002-2013-0334
@@ -40,7 +40,7 @@ Carlos C. Goller, Ph.D., is a Teaching Professor in the **Department of Biologic
 - **Email:** [ccgoller@ncsu.edu](mailto:ccgoller@ncsu.edu)
 - **Phone:** [919-513-3311](tel:+19195133311)
 - **Faculty Profile:** [bio.sciences.ncsu.edu/people/ccgoller](https://bio.sciences.ncsu.edu/people/ccgoller/)
-- **Personal Website:** [ccgoller.com](https://ccgoller.com/)
+- **Personal Website:** [ccgoller.github.io/ccg](https://ccgoller.github.io/ccg/)
 - **ORCID:** [0000-0002-2013-0334](https://orcid.org/0000-0002-2013-0334)
 - **Workbook Repository & Feedback:** [github.com/ccgoller/mb360workbook](https://github.com/ccgoller/mb360workbook) (use GitHub Issues to report typos, accessibility issues, or adaptation suggestions)
 - **Co-Author / Graduate Teaching Assistant:** [Camila Loyola](about-camila.qmd), Master of Microbial Biotechnology, NC State University
