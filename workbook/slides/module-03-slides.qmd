@@ -33,8 +33,8 @@ format:
 Growth assays in 96-well plates · Biofilm formation · Kinetic measurements
 
 - Compare *Delftia acidovorans* SPH-1, *Delftia tsuruhatensis*, and student isolates
-- Measure 48 h kinetic **OD600** growth curves (lag, exponential, stationary phases)
-- Quantify surface-attached biofilm viability (**OD450**) with the Dojindo B603 WST assay
+- Measure 48 h growth curves (lag, exponential, stationary phases) as optical density at 600 nm (**OD~600~**)
+- Quantify surface-attached biofilm viability as absorbance at 450 nm (**OD~450~**) with the Dojindo B603 WST assay
 :::
 
 ## Learning Outcomes
@@ -51,22 +51,18 @@ Growth assays in 96-well plates · Biofilm formation · Kinetic measurements
 
 :::{.columns}
 :::{.column}
-:::{.column-label}
-Skills
-:::
+### Skills {.column-label}
 
 - Work safely with liquid cultures in 96-well plates
 - Document protocols and results clearly
 - Interpret growth-curve and biofilm data
-- Propagate bacteria in liquid culture
+- Propagate bacteria in liquid Tryptic Soy Broth (TSB) culture
 :::
 
 :::{.column}
-:::{.column-label}
-Knowledge
-:::
+### Knowledge {.column-label}
 
-- PPE requirements for microbial work
+- Personal protective equipment (PPE) requirements for microbial work
 - Propagation in liquid media
 - Seeding 96-well plates for growth and biofilm analyses
 :::
@@ -74,7 +70,7 @@ Knowledge
 
 ## Lab Safety
 
-- Wear the correct PPE (lab coat, goggles, gloves)
+- Wear the correct PPE (lab coat, goggles, and gloves)
 - Wipe the bench and pipettors with 70% ethanol before working with microorganisms
 - Treat all tips as potential biohazards
 - Pour liquids containing bacteria into the bleach-decontamination beaker; dispose of plates and gloves in biohazard bins
@@ -91,7 +87,7 @@ Knowledge
 :::
 
 :::{.column width="44%"}
-![Blank 96-well plate layout for planning growth-curve wells and controls.](../images/module-03/growth-curve-96well-layout.png){fig-alt="Blank 96-well plate diagram for organizing growth-curve and control conditions."}
+![Blank 96-well plate layout for planning growth-curve wells and controls. Created with BioRender.com.](../images/module-03/growth-curve-96well-layout.png){fig-alt="Blank 96-well plate diagram with columns numbered 1 to 12 and rows lettered A to H, for planning growth-curve and control wells."}
 :::
 :::
 
@@ -99,22 +95,22 @@ Knowledge
 
 :::{.columns}
 :::{.column width="56%"}
-1. Seed 96-well plate (**180 µL/well**: TSB in cols 1 & 12, SPH-1 in cols 2–6, isolate in cols 7–11); cover with **96-peg lid** and incubate **48 h at 30 °C**
-2. Wash the 96-peg lid by soaking it **gently** in **Plates 2 & 3** containing **200 µL sterile PBS/saline** (do not shake vigorously)
+1. Seed a 96-well plate (**180 µL/well**: TSB in columns 1 and 12, SPH-1 in columns 2–6, isolate in columns 7–11); cover with the **96-peg lid** and incubate **48 h at 30 °C**
+2. Wash the 96-peg lid by soaking it **gently** in **Plates 2 and 3**, each well holding **200 µL sterile saline or phosphate-buffered saline (PBS)** (do not shake vigorously)
 3. Mix **990 µL WST** + **110 µL Electron Mediator** + **20.9 mL TSB**; add **200 µL/well** to **Plate 4**
-4. Incubate peg lid on Plate 4 at **37 °C**, remove lid, and measure absorbance at **450 nm**
+4. Incubate the peg lid on Plate 4 at **37 °C**, remove the lid, and measure absorbance at **450 nm**
 :::
 
 :::{.column width="44%"}
-![Biofilm viability workflow using wash plates and detection reagent.](../images/module-03/biofilm-viability-workflow.png){fig-alt="Workflow diagram showing peg-lid washing in saline Plates 2 and 3 and detection reagent in Plate 4."}
+![Biofilm viability workflow using wash plates and detection reagent. Created with BioRender.com.](../images/module-03/biofilm-viability-workflow.png){fig-alt="Four-step biofilm viability workflow. The peg lid moves from Plate 1, which holds the bacteria, to Plate 2 and then Plate 3, which hold sterile physiological saline for washing, and finally to Plate 4, which holds the detection reagent."}
 :::
 :::
 
 ## Results & Discussion
 
-- Plot **OD600** growth curves for your plate and compare each well and isolate
-- Subtract mean TSB-control absorbance to obtain background-corrected **OD450** values
-- Calculate column means and standard deviations; plot mean **OD450** and compare growth across isolates
+- Plot **OD~600~** growth curves for your plate and compare each well and isolate
+- Subtract mean TSB-control absorbance to obtain background-corrected **OD~450~** values
+- Calculate column means and standard deviations; plot mean **OD~450~** and compare biofilm viability across isolates
 - Explain what the results mean and whether they match what was expected
 
 ## Discussion Questions

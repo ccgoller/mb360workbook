@@ -3,3 +3,9 @@ project:
   output-dir: ../_book/slides
   render:
     - "*.qmd"
+
+# Shared by every deck; deck-specific options stay in each deck's YAML header.
+format:
+  revealjs:
+    include-in-header: fonts.html
+    controls-back-arrows: visible

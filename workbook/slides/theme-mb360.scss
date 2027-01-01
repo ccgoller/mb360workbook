@@ -35,8 +35,6 @@ $borderRadius: 10px;
 
 /*-- scss:rules --*/
 
-@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,700&display=swap");
-
 .reveal,
 .reveal .slides,
 .reveal .slides section {
@@ -56,7 +54,7 @@ $borderRadius: 10px;
   padding: 0.35rem 0.9rem;
 }
 
-.reveal .slides section > :is(h1, h3, h4, p, ul, ol, blockquote, table, pre, .callout) {
+.reveal .slides section > :is(h1, h3, h4, p, ul, ol, blockquote, table, pre, .callout, .safety-note) {
   max-width: 42em;
 }
 
@@ -294,6 +292,12 @@ $borderRadius: 10px;
   color: $mb360-primary;
 }
 
+// Keep subscripts and superscripts (for example OD600) from stretching the line height.
+.reveal sub,
+.reveal sup {
+  line-height: 0;
+}
+
 .reveal em {
   color: $mb360-primary-bright;
 }
@@ -379,7 +383,8 @@ $borderRadius: 10px;
 }
 
 .reveal blockquote,
-.reveal .callout {
+.reveal .callout,
+.reveal .safety-note {
   margin: 0.7em 0;
   padding: 0.6em 0.85em;
   background: $mb360-surface;
@@ -390,7 +395,8 @@ $borderRadius: 10px;
   box-shadow: none;
 }
 
-.reveal .callout p {
+.reveal .callout p,
+.reveal .safety-note p {
   margin: 0;
 }
 
@@ -411,9 +417,11 @@ $borderRadius: 10px;
   }
 }
 
+// Column labels are real h3 headings so screen-reader users can navigate by heading.
 .reveal .columns .column-label {
   color: $mb360-primary;
   font-size: 0.9em;
+  line-height: 1.4;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -469,6 +477,7 @@ $borderRadius: 10px;
   }
 
   .callout,
+  .safety-note,
   blockquote {
     background: rgba(255, 255, 255, 0.12);
     border-left-color: $mb360-gold;
@@ -509,8 +518,8 @@ $borderRadius: 10px;
   background: rgba($mb360-white, 0.94);
   border: 1px solid rgba($mb360-border, 0.95);
   border-radius: 999px;
-  font-size: 0.44em;
-  padding: 0.14em 0.5em;
+  font-size: 0.5em;
+  padding: 0.25em 0.6em;
 }
 
 .reveal .progress {

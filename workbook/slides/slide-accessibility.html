@@ -40,7 +40,7 @@
         viewport.setAttribute("content", "width=device-width, initial-scale=1.0");
       }
 
-      document.querySelectorAll(".reveal .slide-number, .reveal .slide-logo").forEach((node) => {
+      document.querySelectorAll(".reveal .slide-logo").forEach((node) => {
         node.setAttribute("aria-hidden", "true");
         if (node.tagName === "IMG") {
           node.setAttribute("alt", "");
@@ -53,9 +53,27 @@
       });
     };
 
+    // The slide number is a focusable link, so name it instead of hiding it. The label
+    // keeps the visible "3 / 10" text so speech-input users can still target it.
+    const labelSlideNumber = () => {
+      const link = document.querySelector(".reveal .slide-number a");
+      if (!link) {
+        return;
+      }
+      const label = `Slide ${link.textContent.replace(/\s+/g, " ").trim()}`;
+      if (link.getAttribute("aria-label") !== label) {
+        link.setAttribute("aria-label", label);
+      }
+    };
+
     enhanceSlides();
+    labelSlideNumber();
     if (window.Reveal && typeof window.Reveal.on === "function") {
-      window.Reveal.on("ready", enhanceSlides);
+      window.Reveal.on("ready", () => {
+        enhanceSlides();
+        labelSlideNumber();
+      });
+      window.Reveal.on("slidechanged", () => setTimeout(labelSlideNumber, 0));
     }
 
     const observer = new MutationObserver(() => {

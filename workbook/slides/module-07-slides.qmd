@@ -32,7 +32,7 @@ format:
 :::{.overview-summary}
 Genome assembly · Annotation review · Comparative analysis · Phenotype connection
 
-- Submit a hybrid genome assembly and annotation job to BV-BRC
+- Submit a hybrid genome assembly and annotation job to the Bacterial and Viral Bioinformatics Resource Center (BV-BRC)
 - Compare isolate genomes against *Delftia acidovorans* SPH-1 and public genomes
 - Connect genomic features in SeqHub back to Biolog GEN III and growth phenotypes
 :::
@@ -50,9 +50,7 @@ Genome assembly · Annotation review · Comparative analysis · Phenotype connec
 
 :::{.columns}
 :::{.column}
-:::{.column-label}
-Skills
-:::
+### Skills {.column-label}
 
 - Perform sequence-read quality control (trimming/filtering)
 - Assemble microbial genomes
@@ -60,9 +58,7 @@ Skills
 :::
 
 :::{.column}
-:::{.column-label}
-Knowledge
-:::
+### Knowledge {.column-label}
 
 - Steps required to assemble a microbial genome
 - Tools for filtering, assembly, annotation, and metabolic modeling
@@ -76,11 +72,11 @@ Knowledge
 :::{.column width="50%"}
 - **BV-BRC Comprehensive Genome Analysis (CGA):** assembles long reads with **Flye**, evaluates assembly quality with **QUAST**, and annotates genes with **RASTtk**
 - **Comparative Genomics:** **Similar Genome Finder** computes **Mash** distances; **Genome Alignment** uses **progressiveMauve**
-- **SeqHub:** interactive gene, hypothetical protein, PPI network, and AI-agent exploration
+- **SeqHub:** interactive gene, hypothetical protein, Predicted Protein Interactions (PPI) network, and AI-agent exploration
 :::
 
 :::{.column width="50%"}
-![Sequencing-analysis pipeline for genome assembly and comparative interpretation.](../images/module-06/nanopore-sequencing-analysis-workflow.png){fig-alt="Workflow diagram showing how sequencing data move into assembly, annotation, and comparative analysis."}
+![Sequencing-analysis pipeline for genome assembly and comparative interpretation. Created with BioRender.com.](../images/module-06/nanopore-sequencing-analysis-workflow.png){fig-alt="Four-step workflow for nanopore sequencing of bacterial genomes. Step 1: nanopore sequencing of genomic DNA. Step 2: basecalling and quality control. Step 3: assembly of sequences into contigs and scaffolds. Step 4: genome exploration to characterize your isolate. This module covers steps 3 and 4."}
 :::
 :::
 
@@ -105,9 +101,7 @@ This is a **bioinformatics lab**.
 
 :::{.columns}
 :::{.column}
-:::{.column-label}
-BV-BRC CGA Report
-:::
+### BV-BRC CGA Report {.column-label}
 
 - Open the **annotation report** and record **coding sequences (CDS)** and genome features
 - Identify the most abundant **metabolic pathways**
@@ -116,12 +110,10 @@ BV-BRC CGA Report
 :::
 
 :::{.column}
-:::{.column-label}
-SeqHub Exploration
-:::
+### SeqHub Exploration {.column-label}
 
 - Inspect **low-confidence annotations** (possible novel genes) and **hypothetical genes**
-- Explore the **Predicted Protein Interactions (PPI)** network
+- Explore the **PPI** network
 - Query the **SeqHub AI Agent** about your isolate's metabolic potential
 - Identify candidate proteins for **protein folding** predictions
 :::

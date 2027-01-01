@@ -52,9 +52,7 @@ format:
 
 :::{.columns}
 :::{.column}
-:::{.column-label}
-Skills
-:::
+### Skills {.column-label}
 
 - Follow basic safety precautions with live bacterial organisms
 - Transfer liquid volumes reproducibly with pipettors
@@ -63,18 +61,16 @@ Skills
 :::
 
 :::{.column}
-:::{.column-label}
-Knowledge
-:::
+### Knowledge {.column-label}
 
 - Pipettor types and their volume ranges
-- PPE expectations for microbial work
+- Personal protective equipment (PPE) expectations for microbial work
 :::
 :::
 
 ## Lab Safety
 
-:::{.callout role="note" aria-label="Lab safety reminder"}
+:::{.safety-note role="note" aria-label="Lab safety reminder"}
 **Important:** Treat all tips as potential biohazards at all times.
 :::
 
@@ -93,7 +89,7 @@ Knowledge
 :::
 
 :::{.column width="44%"}
-![Micropipette volume display for introductory pipetting practice.](../images/module-01/micropipette-volume-display.png){fig-alt="Illustration of a micropipette with the volume display highlighted for reading the setting."}
+![Micropipette parts and volume display for introductory pipetting practice. Created with BioRender.com.](../images/module-01/micropipette-volume-display.png){fig-alt="Labeled micropipette showing the plunger, tip ejector, volume adjustment wheel, body, and shaft. An enlarged volume display on a 20 microliter pipette reads 2, 0, 0 from top to bottom for the tens, ones, and tenths places, which is 20.0 microliters."}
 :::
 :::
 
@@ -101,9 +97,7 @@ Knowledge
 
 :::{.columns}
 :::{.column width="48%"}
-:::{.column-label}
-Mixing With a Micropipette
-:::
+### Mixing With a Micropipette {.column-label}
 
 - Press only to the **first stop** when adding a second dye to a dot
 - Release slowly to draw the same volume back up
@@ -112,9 +106,7 @@ Mixing With a Micropipette
 :::
 
 :::{.column width="52%"}
-:::{.column-label}
-Dye Additions & Transfers (Dots A–F)
-:::
+### Dye Additions & Transfers (Dots A–F) {.column-label}
 
 1. Add **13.5 µL** blue (A), **17.5 µL** yellow (C), and **17 µL** red (E)
 2. Transfer **2 µL** A → F, **4.5 µL** C → B, and **3 µL** E → D
@@ -135,7 +127,7 @@ Dye Additions & Transfers (Dots A–F)
 :::
 
 :::{.column width="44%"}
-![Serial dilution overview showing stepwise dilution from a concentrated starting sample.](../images/module-01/serial-dilution-overview.jpg){fig-alt="Diagram showing a serial dilution sequence from a concentrated source through progressively diluted samples."}
+![Worked example of a 1:10 serial dilution in tubes; your crystal violet dilution uses the same stepwise logic at 1:2 in a microplate. Created with BioRender.com.](../images/module-01/serial-dilution-overview.jpg){fig-alt="Diagram of a 1:10 serial dilution. A concentrated culture is transferred stepwise, 0.1 milliliter at a time, through six tubes of 0.9 milliliter broth, giving dilutions from 1:10 to 1:1,000,000 that grow progressively lighter in color. A sample from each tube is spread on an agar plate, and colony counts fall from too many to count to zero."}
 :::
 :::
 

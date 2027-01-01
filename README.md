@@ -68,6 +68,7 @@ From the `workbook/` directory of the cloned repository:
 - Open a generated deck from `_book/slides/`, for example `_book/slides/module-01-slides.html`
 - The shared accessible RevealJS theme (using **Roboto** and the accessible NC State brand palette) lives in `workbook/slides/theme-mb360.scss`
 - The shared PDF typography and color header (loading the TeX Live `roboto` package and accessible `#990000` / `#1a1a1a` palette) lives in `workbook/pdf-brand-header.tex`
+- Options shared by every deck (the Roboto web font in `workbook/slides/fonts.html` and always-visible navigation arrows) are set in `workbook/slides/_quarto.yml`
 - The title slide for every deck is generated from `workbook/slides/title-slide.html` (module title, logo, subtitle, authors); set the module title in each deck's YAML `title`
 
 If you want a CI-equivalent full render that includes the downloadable PDF output, install TinyTeX (`quarto install tinytex --no-prompt`), system Roboto fonts (`sudo apt-get install -y fonts-roboto`), update the TeX Live package manager (`~/.TinyTeX/bin/*/tlmgr update --self`), and install the TeX Live `roboto` package (`~/.TinyTeX/bin/*/tlmgr install roboto`).
@@ -81,6 +82,7 @@ Quick checks for each deck and PDF:
 - Confirm the first visible slide is the white title slide showing the module title, red accent bar, and MB 360 logo
 - Tab through links and slide controls to verify visible focus indicators
 - Verify dark-background slides keep high-contrast text and informative image alt text
+- In slide decks, write sub-headings as `###` headings (add `{.column-label}` for column labels) rather than bold text, expand abbreviations at first use, and keep each slide's content above the footer
 
 ## Publishing
 
