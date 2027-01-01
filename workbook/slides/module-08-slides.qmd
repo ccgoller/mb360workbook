@@ -49,7 +49,7 @@ format:
 
 - **List** safety considerations for working with microbial isolates
 - **Review** techniques, concepts, and experiments from the course
-- **Repeat** experiments to improve consistency and reproducibility
+- **Practice** repeating experiments to improve consistency and reproducibility
 - **Describe** the purpose, methods, and results of your team's designed experiment
 - **Interpret** genomic data, gene annotations, and protein interaction predictions
 - **Revise** the draft for your individual and group projects
@@ -120,14 +120,14 @@ Summarize for your team's notebook:
 **During Lab**
 
 - Treat all tips as potential biohazards
-- Remove PPE when leaving the lab
-- Minimize use of personal devices
+- Remove PPE if leaving the lab
+- Keep personal item use (computers, phones) to a minimum
 :::
 
 :::{.column}
 **After Lab**
 
-- Wipe station and touched personal items with 70% ethanol
+- Wipe your station and any touched personal items with 70% ethanol
 - Dispose of gloves, plates, liquids, and glass correctly
 - Return reusable materials, remove PPE, and wash hands
 :::
@@ -168,9 +168,9 @@ Write your methods so **another group could reproduce the experiment**, includin
 :::
 :::
 
-## Reflection Questions
+## Discussion Questions
 
 1. What did you learn from exploring your genome assembly and annotation with **BV-BRC** and **SeqHub**?
 2. Were you able to conduct and repeat your proposed experiment at least once? Why or why not?
-3. What findings did you obtain, and what are their broader implications?
-4. What experiment would you perform next, and why?
+3. What findings did you obtain, and what are their implications?
+4. What experiment would you do next, and why?

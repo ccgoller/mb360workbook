@@ -78,11 +78,8 @@ Knowledge
 **Important:** Treat all tips as potential biohazards at all times.
 :::
 
-- **Before lab:** Wear lab coat, goggles, and gloves
-- **During lab:**
-  - Clean the bench before and after each session with 70% ethanol
-  - Dispose of cultures and plates using designated biohazard procedures
-- **After lab:** Remove PPE and decontaminate any personal items touched during lab
+- Clean the bench before and after each session with 70% ethanol
+- Dispose of cultures and plates using the designated biohazard procedures
 
 ## Methods: Pipetting Practice
 
@@ -92,7 +89,7 @@ Knowledge
 - Have each group member test at least two different volumes
 - Practice recovering the entire drop without leaving liquid behind
 - Compare several **5 µL** drops for visual uniformity
-- Combine **four 4 µL additions** into one spot (**16 µL total**) and test full recovery
+- Combine **four 4 µL additions** into one spot, predict the total volume (**16 µL**), and test full recovery
 :::
 
 :::{.column width="44%"}
@@ -121,8 +118,8 @@ Dye Additions & Transfers (Dots A–F)
 
 1. Add **13.5 µL** blue (A), **17.5 µL** yellow (C), and **17 µL** red (E)
 2. Transfer **2 µL** A → F, **4.5 µL** C → B, and **3 µL** E → D
-3. Mix **6 µL** E → F, **3.5 µL** A → B, and **5 µL** C → D
-4. Calculate the predicted final volume on each dot A–F
+3. Calculate the volume now present on each dot
+4. Mix **6 µL** E → F, **3.5 µL** A → B, and **5 µL** C → D
 :::
 :::
 
@@ -131,9 +128,9 @@ Dye Additions & Transfers (Dots A–F)
 :::{.columns}
 :::{.column width="56%"}
 1. Add **50 µL water** across Row A of a 96-well plate; add **50 µL crystal violet** to **A1**
-2. Mix gently at the **first stop** and transfer **50 µL** serially A1 → A12 (**1:2 dilution** per step)
-3. After mixing **A12**, draw **50 µL** and discard into waste
-4. Repeat across Rows B, C, and D with partner swaps; add **100 µL water** to **H12** (negative control)
+2. Mix gently (plunger to the **first stop**) and transfer **50 µL** serially A1 → A12 (**1:2 dilution** per step)
+3. After mixing **A12**, draw **50 µL** and dispense it into waste
+4. Repeat in Rows B, C, and D (partners alternate rows); add **100 µL water** to **H12** (negative control)
 5. Compare rows visually and measure absorbance on the plate reader
 :::
 
@@ -148,8 +145,9 @@ Dye Additions & Transfers (Dots A–F)
 - Compare predicted well shading against the observed color gradient in Rows A–D
 - Verify whether quantitative plate-reader absorbance matches your visual observations
 
-## Reflection Questions
+## Discussion Questions
 
-1. Why is reproducibility important when setting up 96-well plate assays?
-2. What is the dilution factor per step in the 96-well crystal violet serial dilution?
-3. Did your plate-reader readings match your visual shading predictions, and why?
+1. Did you make bubbles while mixing? What caused them?
+2. Was any liquid left on the card, or was there air space in the tip after transfer?
+3. Based on your results, how would you rate your pipetting skill?
+4. What is the dilution factor for the crystal violet serial dilution, and did the plate-reader data match your visual observations?

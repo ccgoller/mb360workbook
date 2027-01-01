@@ -30,7 +30,7 @@ format:
 ## Overview {.overview-slide}
 
 :::{.overview-summary}
-**Weeks 13–14** · Genome assembly · Annotation review · Comparative analysis · Phenotype connection
+Genome assembly · Annotation review · Comparative analysis · Phenotype connection
 
 - Submit a hybrid genome assembly and annotation job to BV-BRC
 - Compare isolate genomes against *Delftia acidovorans* SPH-1 and public genomes
@@ -86,7 +86,7 @@ Knowledge
 
 ## Lab Safety
 
-This is a **bioinformatics lab** — no live organisms or chemicals are used today.
+This is a **bioinformatics lab**.
 
 ## Methods: Genome Assembly (BV-BRC)
 
@@ -99,7 +99,7 @@ This is a **bioinformatics lab** — no live organisms or chemicals are used tod
 ## Methods: Genome Comparisons
 
 - **Similar Genome Finder:** compare your isolate against **Reference & Representative Genomes** and all **Public Genomes**; save result tables and pie-chart images
-- **Genome Alignment:** align your isolate's assembled genome against closely related *Delftia* genomes identified above to inspect synteny, rearrangements, and unique regions
+- **Genome Alignment:** compare your isolate's genome to one or more similar genomes identified in the previous step
 
 ## Methods: Annotation Review & SeqHub
 
@@ -129,12 +129,14 @@ SeqHub Exploration
 
 ## Results & Discussion
 
-- Summarize assembly quality metrics (number of contigs, contig sizes, completeness) and compare genome size across class isolates
-- Explain how your isolate compares genetically with *Delftia acidovorans* SPH-1
+- Summarize assembly quality metrics (number of contigs, contig sizes, and other relevant information) and compare genome size across class isolates
+- Explain how your isolate differs from the SPH-1 reference and how well the genomic data match the phenotype
 - Connect predicted metabolic genes, resistance determinants, or PPI networks directly to your phenotypic behavior data
 
-## Reflection Questions
+## Discussion Questions
 
-1. How did BV-BRC assemble your genome, and what metrics indicate how "good" the assembly is?
-2. What biological or technical factors affect assembly quality and relative genome size?
-3. Beyond basic research, what applications use gene prediction, annotation, and PPI networks?
+1. How did BV-BRC assemble your genome, and how "good" was your assembly?
+2. What factors affect assembly quality? Is your genome larger than other sequenced isolates?
+3. Apart from research, what other applications exist for gene prediction and annotation?
+4. What can the PPI network contribute to your research?
+5. Identify one protocol change, intentional or accidental — how did or could it affect your results?
