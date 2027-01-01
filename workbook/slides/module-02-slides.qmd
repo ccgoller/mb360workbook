@@ -85,7 +85,8 @@ Knowledge
 
 - Treat all tips as potential biohazards
 - Remove PPE when leaving the lab
-- Discard samples and disposables correctly
+- Discard samples and disposables in the correct containers
+- Keep personal item use to a minimum
 :::
 
 :::{.column}
@@ -106,19 +107,17 @@ Knowledge
 - Obtain a Tryptic Soy Agar (TSA) plate containing colonies of your isolate
 - Observe colony appearance **without opening the plate**
 - Record: color, size range, shape, edges, texture or sheen, and other observations
-- Photograph the plate against a black background and compare with your partner
+- Photograph the plate against a black background (if provided) and compare observations with your partner
 
 ## Methods: Streak Plating
 
 :::{.columns}
 :::{.column width="56%"}
-1. Sterilize the inoculation loop in the flame until glowing red
-2. Cool the loop briefly on the unused edge of the agar
-3. Pick a single colony from the original plate
-4. Streak zone 1 (≈ 5 parallel lines) across one-quarter of a fresh TSA plate
-5. Sterilize the loop; rotate the plate 90°; streak zone 2 from the end of zone 1
-6. Repeat to create zone 3 and zone 4 for maximum dilution
-7. Invert, label, and incubate at **30 °C for 48 h**
+1. Obtain a sterile loop; do not touch it to any other surface
+2. Open the plate slightly and pick a single colony
+3. Streak onto a fresh TSA plate
+4. Close and label the plate with your name, class, and date
+5. Label plates with enough information to show what is growing and since when
 :::
 
 :::{.column width="44%"}
@@ -137,7 +136,7 @@ Knowledge
 :::
 
 :::{.column width="44%"}
-![Correct placement of labels on the bottom of a TSA plate.](../images/PlateLabeling.png){fig-alt="Diagram showing how to label the bottom of an agar plate with isolate name, class section, and date."}
+![Correct placement of labels on the bottom of a TSA plate.](../images/PlateLabeling.png){fig-alt="Diagram showing how to label the bottom of an agar plate with isolate name, class section, group number, and date."}
 :::
 :::
 
@@ -145,18 +144,17 @@ Knowledge
 
 1. Obtain sterile TSB and label three culture tubes (with date and your initials):
    - **TSB Control**, **your isolate**, and ***Delftia acidovorans* SPH-1**
-2. Pick one well-isolated colony with a sterile loop and swirl in TSB (keep control sterile)
-3. Cap to the **first stop** so tubes jiggle slightly without coming off
-4. Incubate at **30 °C with shaking** for **24 hours**; repeat statically next session to compare
+2. Use a sterile loop to pick a colony and swirl it in the TSB (the control stays sterile); avoid touching any surface and do not leave the TSB exposed
+3. Cap to the **first stop** so caps jiggle slightly without coming off
+4. Incubate at **30 °C with shaking** for **24 hours**; next session, repeat without shaking to compare
 
 ## Results & Discussion
 
-- Compare colony morphology on TSA to your initial description
-- Describe turbidity of the liquid culture (clear, slightly turbid, very turbid)
-- Record any unexpected observations or contamination events
+- Paste images of the original TSA plate, streaked TSA plate, and liquid culture tubes with short captions
+- Describe colony morphology: color, size range, shape, edges, and texture or sheen
+- Explain whether your results matched what was expected
 
-## Reflection Questions
+## Discussion Questions
 
-1. Why do we sterilize the loop between zones during streak plating?
-2. What is the difference between a pure culture and a mixed culture?
-3. How does liquid culture growth differ visually from growth on solid media?
+1. If a student touched the agar with a thumb and unexpected colonies appeared later, what was the likely source of contamination and how could it have been prevented?
+2. What differences would you predict between static and shaking liquid growth?

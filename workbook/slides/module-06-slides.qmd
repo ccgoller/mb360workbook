@@ -30,7 +30,7 @@ format:
 ## Overview {.overview-slide}
 
 :::{.overview-summary}
-**Weeks 11–12** · DNA isolation · Quantification · Sequencing preparation · Early genome analysis
+DNA isolation · Quantification · Sequencing preparation · Early genome analysis
 
 - Connect phenotype to genotype by sequencing the isolate genome
 - Use the NO-MISS workflow for high-molecular-weight DNA extraction
@@ -76,20 +76,20 @@ Knowledge
 :::{.column width="50%"}
 - **NO-MISS extraction:** yields intact high-molecular-weight genomic DNA using CTAB + Monarch Spin Columns
 - **Qubit dsDNA HS:** quantifies double-stranded DNA yield prior to barcoding
-- **ONT SQK-RBK114 + BV-BRC + SeqHub:** converts sequence reads into assembled, annotated genomes
+- **ONT SQK-RBK114 + BV-BRC + SeqHub:** rapid-barcoding library prep, then assembly, annotation, and exploration of the genome
 :::
 
 :::{.column width="50%"}
-![Nanopore sequencing and downstream analysis workflow.](../images/module-06/nanopore-sequencing-analysis-workflow.png){fig-alt="Workflow diagram showing nanopore sequencing followed by basecalling, assembly, and genome exploration."}
+![Nanopore sequencing and downstream analysis workflow.](../images/module-06/nanopore-sequencing-analysis-workflow.png){fig-alt="Workflow diagram showing nanopore sequencing, assembly, and downstream analysis steps."}
 :::
 :::
 
 ## Lab Safety
 
 - Wear lab coat, goggles, and gloves
-- Clean benches and pipettors with 70% ethanol before and after work
-- Treat all culture-associated materials as biohazards
-- Decontaminate liquids with bleach; discard plates, gloves, and glass correctly
+- Wipe benches and pipettors with 70% ethanol before working with microorganisms
+- Treat all tips as potential biohazards
+- Pour liquids containing bacteria into the bleach beaker; discard plates, gloves, and glass correctly
 
 ## Methods: DNA Extraction (NO-MISS)
 
@@ -107,7 +107,7 @@ Knowledge
 :::{.column width="56%"}
 1. Prepare **199 µL** of 1X Qubit **dsDNA HS** working mix per tube
 2. Add **1 µL** of eluted gDNA sample to the 199 µL mix
-3. Read on the Qubit fluorometer alongside calibration standards
+3. Read on the Qubit fluorometer
 4. Record concentration (expected **~15–20 ng/µL**, **DIN ~9**)
 5. Store eluted DNA at **4 °C or -20 °C** until library preparation
 :::
@@ -122,7 +122,7 @@ Knowledge
 :::{.columns}
 :::{.column width="56%"}
 - Follow **NO-MISS** rapid barcoding (**SQK-RBK114**) using **10 µL** DNA containing **≥ 200 ng** total gDNA
-- Concatenate isolate reads in the shared **BV-BRC** workspace
+- Obtain concatenated reads for your isolate from the shared **BV-BRC** workspace
 - Run **Comprehensive Genome Analysis** (Nanopore single reads + paired Illumina **R1/R2** reads; auto parameters)
 - Upload the assembled genome FASTA file to **SeqHub** for annotation exploration
 :::
@@ -135,11 +135,11 @@ Knowledge
 ## Results & Discussion
 
 - Record Qubit concentration, total DNA yield, and whether ≥ **200 ng** in **10 µL** was met
-- Evaluate factors affecting yield (lysis completeness, 2:1 binding homogenization, 60 °C elution)
-- Discuss what makes Oxford Nanopore sequencing different from short-read sequencing platforms
+- Describe factors that may have affected DNA recovery and what you would change next time
+- Discuss whether the sequencing-related results matched expectations
 
-## Reflection Questions
+## Discussion Questions
 
-1. Why is high-molecular-weight DNA important for long-read nanopore sequencing?
-2. What role does the CTAB buffer play in the NO-MISS extraction workflow?
-3. Identify one protocol variation or accident — how did or could it impact your DNA yield or assembly?
+1. In which ways are genome assembly and annotation tools beneficial for research?
+2. What other sequencing tools do you know? What makes nanopore sequencing different?
+3. Identify one protocol change, intentional or accidental — how did or could it affect your results?
