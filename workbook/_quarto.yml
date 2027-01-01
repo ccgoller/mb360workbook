@@ -162,6 +162,9 @@ format:
     include-after-body: a11y-enhancements.html
     lightbox: true
   pdf:
+    pdf-engine: lualatex
+    # Tagged PDF (PDF/UA-2): structure tree, image alt text, language, document title
+    pdf-standard: ua-2
     documentclass: scrreprt
     fontsize: 12pt
     geometry: margin=1in

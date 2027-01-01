@@ -10,7 +10,11 @@
 \definecolor{mb360surface}{HTML}{F8F4F4}
 \definecolor{mb360border}{HTML}{D4D4D4}
 
-\AtBeginDocument{\color{mb360ink}}
+% Make the ink color the document default so page numbers, running heads,
+% and table-of-contents entries use it too (not just the main text block).
+\makeatletter
+\AtBeginDocument{\color{mb360ink}\global\let\default@color\current@color}
+\makeatother
 
 \addtokomafont{disposition}{\color{mb360red}\bfseries}
 \addtokomafont{title}{\color{mb360red}\bfseries}
@@ -18,3 +22,16 @@
 \addtokomafont{author}{\color{mb360muted}}
 \addtokomafont{date}{\color{mb360muted}}
 \addtokomafont{captionlabel}{\color{mb360red}\bfseries}
+
+% Callout frames follow the website style sheet (brand-red accent border)
+\makeatletter
+\AtBeginDocument{%
+  \colorlet{quarto-callout-color-frame}{mb360red}%
+  \colorlet{quarto-callout-note-color-frame}{mb360red}%
+  \colorlet{quarto-callout-tip-color-frame}{mb360red}%
+  \colorlet{quarto-callout-important-color-frame}{mb360red}%
+  \colorlet{quarto-callout-warning-color-frame}{mb360red}%
+  \colorlet{quarto-callout-caution-color-frame}{mb360red}%
+  \@ifpackageloaded{tcolorbox}{\tcbset{colupper=mb360ink}}{}%
+}
+\makeatother

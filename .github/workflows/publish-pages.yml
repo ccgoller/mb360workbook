@@ -32,7 +32,7 @@ jobs:
       - name: Install Roboto fonts
         run: |
           sudo apt-get update
-          sudo apt-get install -y fonts-roboto
+          sudo apt-get install -y fonts-roboto poppler-utils
           ~/.TinyTeX/bin/*/tlmgr update --self
           ~/.TinyTeX/bin/*/tlmgr install roboto
 
@@ -52,6 +52,10 @@ jobs:
           done
           test -s "workbook/_book/MB-360-Lab-Workbook.pdf"
           test -s "workbook/_book/appendix-supplies-reagents.pdf"
+          for pdf in MB-360-Lab-Workbook.pdf appendix-supplies-reagents.pdf; do
+            pdfinfo "workbook/_book/${pdf}" | grep -q "^Tagged: *yes"
+            pdffonts "workbook/_book/${pdf}" | grep -q "Roboto-Regular"
+          done
           test -s "workbook/_book/glossary.html"
           test -s "workbook/_book/listen-player.js"
           test -s "workbook/_book/audio/manifest.json"

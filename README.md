@@ -62,7 +62,7 @@ A [Quarto](https://quarto.org/) book for the MB 360 laboratory course at North C
 From the `workbook/` directory of the cloned repository:
 
 - Render the book HTML, PDF, EPUB, and DOCX: `quarto render` (or `quarto render --to html` for HTML only)
-- Render the standalone Appendix A downloads: `quarto render appendix-supplies-reagents.qmd --to pdf,docx`
+- Regenerate the standalone Appendix A PDF download (run from the repository root): `scripts/render_appendix_pdf.sh`
 - Render the slide decks into `_book/slides/`: `quarto render slides`
 - Preview an individual slide deck while editing: `quarto preview slides/module-01-slides.qmd`
 - Open a generated deck from `_book/slides/`, for example `_book/slides/module-01-slides.html`
@@ -77,6 +77,7 @@ If you want a CI-equivalent full render that includes the downloadable PDF outpu
 Quick checks for each deck and PDF:
 
 - Confirm the website, slides, and PDFs render in **Roboto** with the branded accessible palette (`#990000` primary red, `#1a1a1a` body ink, `#595959` muted text on `#ffffff`/`#f8f4f4`)
+- Confirm the PDFs are tagged for assistive technology (`pdf-standard: ua-2` in `workbook/_quarto.yml`): `pdfinfo` should report `Tagged: yes`, `pdffonts` should list embedded Roboto faces, and, when [veraPDF](https://verapdf.org/) is available, the PDF/UA-2 profile should pass
 - Confirm the first visible slide is the white title slide showing the module title, red accent bar, and MB 360 logo
 - Tab through links and slide controls to verify visible focus indicators
 - Verify dark-background slides keep high-contrast text and informative image alt text
